@@ -1,26 +1,5 @@
 [
   {
-    "internalName": "AcikTV",
-    "name": "AcikTV",
-    "version": 1002,
-    "url": "https://raw.githubusercontent.com/merb2y/cloudstream-tr-repo/main/plugins/AcikTV.cs3",
-    "fileHash": "sha256-9fb997192ca334f1acb21124cb193a2544f918e84bcbe3f4f3b8c0d3f38e1a06",
-    "fileSize": 22034,
-    "status": 1,
-    "apiVersion": 1,
-    "language": "tr",
-    "authors": [
-      "merby",
-      "keyiflerolsun"
-    ],
-    "description": "Açık TV - iptv-org Türkiye kanal listesi (172 kanal)",
-    "tvTypes": [
-      "Live"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=iptv-org.github.io&sz=%size%",
-    "repositoryUrl": "https://raw.githubusercontent.com/merb2y/cloudstream-tr-repo/main"
-  },
-  {
     "name": "ArdaSpor",
     "internalName": "ArdaSpor",
     "version": 12,
@@ -168,45 +147,24 @@
     "apiVersion": 1
   },
   {
-    "internalName": "CanliTV",
-    "name": "CanliTV",
-    "version": 1012,
-    "url": "https://raw.githubusercontent.com/merb2y/cloudstream-tr-repo/main/plugins/CanliTV.cs3",
-    "fileHash": "sha256-e127062c81bf34dd70186f2eefd10f24b520311035f878248ac6e7377db4b3cd",
-    "fileSize": 21439,
-    "status": 1,
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-958f7e4a79bdcd3352f7f969588c88efa8eede53982c8feb3ec05e21c5681e42",
     "apiVersion": 1,
-    "language": "tr",
-    "authors": [
-      "Adippe",
-      "keyiflerolsun"
-    ],
-    "description": "Canlı TV",
-    "tvTypes": [
-      "Live"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=tr.canlitv.team&sz=%size%",
-    "repositoryUrl": "https://raw.githubusercontent.com/merb2y/cloudstream-tr-repo/main"
-  },
-  {
-    "internalName": "CanliYayinKanallari",
-    "name": "CanliYayinKanallari",
-    "version": 4,
-    "url": "https://raw.githubusercontent.com/merb2y/cloudstream-tr-repo/main/plugins/CanliYayinKanallari.cs3",
-    "fileHash": "sha256-bd796121bbd9bc30350a06c8505e4a95e70206667df8c1c897115ed905e628ff",
-    "fileSize": 14208,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 223946,
     "status": 1,
-    "apiVersion": 1,
     "language": "tr",
     "authors": [
       "F0Rextasy"
     ],
-    "description": "CanliYayinKanallari — Türkçe canlı TV (seçilmiş HLS)",
     "tvTypes": [
       "Live"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=tr.canlitv.team&sz=%size%",
-    "repositoryUrl": "https://raw.githubusercontent.com/merb2y/cloudstream-tr-repo/main"
+    "version": 15,
+    "internalName": "CanliTV",
+    "description": "CanliTV — Türkçe canlı TV: seçilmiş HLS kanalları, iptv-org Türkiye listesi ve canlı yayın akışları",
+    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/CanliTV.cs3",
+    "name": "CanliTV"
   },
   {
     "name": "Catcast TV",
@@ -292,27 +250,6 @@
     "fileSize": 171289,
     "fileHash": "sha256-a458f3331ff41fd1191a3ba07a5aaeabde10dc4b6aff953a8687abc2e1a0622c",
     "apiVersion": 1
-  },
-  {
-    "internalName": "DunyaTV",
-    "name": "DunyaTV",
-    "version": 1002,
-    "url": "https://raw.githubusercontent.com/merb2y/cloudstream-tr-repo/main/plugins/DunyaTV.cs3",
-    "fileHash": "sha256-0614ebf117a767651ba92217fed316abafaf0b941b3be8169157dbf1c9c22d50",
-    "fileSize": 22035,
-    "status": 1,
-    "apiVersion": 1,
-    "language": "tr",
-    "authors": [
-      "merby",
-      "keyiflerolsun"
-    ],
-    "description": "Dünya TV - Türkçe yayın yapan uluslararası kanallar (iptv-org)",
-    "tvTypes": [
-      "Live"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=iptv-org.github.io&sz=%size%",
-    "repositoryUrl": "https://raw.githubusercontent.com/merb2y/cloudstream-tr-repo/main"
   },
   {
     "url": "https://raw.githubusercontent.com/aytzey/cs-kraptor/builds/GinikoCanli.cs3",
@@ -591,10 +528,10 @@
     "name": "Kanal7Canli"
   },
   {
-    "fileHash": "sha256-8a1231d621f5ed9453144ac3f0ec02b0d268669da9520debfd0a8c2a6a228bbe",
+    "fileHash": "sha256-fddb0d130c7a0598d38fedd4916dcbd336ff1bcdf4d3841db76edaff46ffde96",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/Kayracs3/Kayra",
-    "fileSize": 24045,
+    "fileSize": 33977,
     "status": 3,
     "language": "tr",
     "authors": [
@@ -603,9 +540,9 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 8,
+    "version": 17,
     "internalName": "KayraLive",
-    "description": "Kullanıcının yetkili M3U/M3U8 listeleri için canlı TV sağlayıcısı",
+    "description": "Yetkili M3U/M3U8 ve Xtream Player API kaynakları için canlı TV sağlayıcısı",
     "url": "https://raw.githubusercontent.com/Kayracs3/Kayra/builds/KayraLive.cs3",
     "name": "KayraLive"
   },
@@ -882,26 +819,6 @@
     "hash": "ecf2693227c62a7509f61bd909b6dfd19b367c87063d6d1eac2b212b8b48462a"
   },
   {
-    "internalName": "NetSpor",
-    "name": "NetSpor",
-    "version": 5,
-    "url": "https://raw.githubusercontent.com/merb2y/cloudstream-tr-repo/main/plugins/NetSpor.cs3",
-    "fileHash": "sha256-619719ae517c09a02042025870847ef7defd8f881d82e7f4b0a33a20117058e5",
-    "fileSize": 20647,
-    "status": 1,
-    "apiVersion": 1,
-    "language": "tr",
-    "authors": [
-      "merby"
-    ],
-    "description": "NetSpor & MahsunSports - 1080p beIN Sports 1-5 ve CanlÄ± Spor YayÄ±nlarÄ±",
-    "tvTypes": [
-      "Live"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/merb1y/cloudstream-tr-repo/main/assets/logos/bein3.png",
-    "repositoryUrl": "https://raw.githubusercontent.com/merb2y/cloudstream-tr-repo/main"
-  },
-  {
     "name": "NetVGold",
     "internalName": "NetVGold",
     "version": 3,
@@ -1065,7 +982,7 @@
     "fileHash": "sha256-1031d2c3fb301ac4017913c250bc264fba1751dc90368472685d0fddce89755b"
   },
   {
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/FeroxxKekik_RecTV_v118.cs3",
+    "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/RecTV.cs3",
     "status": 1,
     "version": 118,
     "name": "RecTV",
@@ -1109,7 +1026,7 @@
     ],
     "iconUrl": "https://rectv.org.tr/wp-content/uploads/2024/11/rectv-modified.webp",
     "apiVersion": 1,
-    "fileHash": "sha256-668aaccf187489569aae6464d7ed5eae1a9b1cef578fc5f5a654db1721b45e16"
+    "fileHash": "sha256-7a76b52a04748fb01bdf3d6a8c1a635659286b726f9282e6159125dfe685aeae"
   },
   {
     "iconUrl": "https://rectv.org.tr/wp-content/uploads/2024/11/rectv-modified.webp",
@@ -1132,26 +1049,6 @@
     "description": "RecTV BC - Canlı kanallar, spor yayınları, film ve diziler (API tabanlı).",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/RecTVBC.cs3",
     "name": "RecTVBC"
-  },
-  {
-    "internalName": "SelcukSporLive",
-    "name": "SelcukSporLive",
-    "version": 1003,
-    "url": "https://raw.githubusercontent.com/merb2y/cloudstream-tr-repo/main/plugins/SelcukSporLive.cs3",
-    "fileHash": "sha256-748bb504db2a57b4fe7a3a2e205b63fc4e2ce69915db65bc8b98d1e6c9bf8176",
-    "fileSize": 20041,
-    "status": 1,
-    "apiVersion": 1,
-    "language": "tr",
-    "authors": [
-      "merby"
-    ],
-    "description": "SporExtra - Domates/PatronSkor + MahsunSports çoklu sunucu ile beIN Sports 1-5, S Sport 1-2, Tivibu Spor 1-3, Smart Spor, Tabii Spor canlı maç yayınları",
-    "tvTypes": [
-      "Live"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/merb1y/cloudstream-tr-repo/main/assets/logos/bein1.png",
-    "repositoryUrl": "https://raw.githubusercontent.com/merb2y/cloudstream-tr-repo/main"
   },
   {
     "name": "SelcukSports",
@@ -1443,15 +1340,15 @@
     "fileHash": "sha256-cc2a0bdc3476df31149cf868351ac12ac0da55829157d663763c9f2757c79162"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=trtbelgesel.com.tr&sz=%size%",
-    "fileHash": "sha256-47e753bec8c98cc35bd84a2c774a2527654f4d76c39782b6bbfe35e6668e25bf",
+    "iconUrl": "https://www.trtbelgesel.com.tr/favicon.ico",
+    "fileHash": "sha256-1cbfff083075a941b670001f91e44f2c5c43aee4290c4f5794620805d4e7bdfe",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/JustSadY/Cloudstream-Lykia",
-    "fileSize": 15664,
+    "repositoryUrl": "https://github.com/altigenay/cloudstream-eklentiler",
+    "fileSize": 15548,
     "status": 1,
     "language": "tr",
     "authors": [
-      "JustSadY"
+      "altigenay"
     ],
     "tvTypes": [
       "TvSeries",
@@ -1460,29 +1357,29 @@
     ],
     "version": 1,
     "internalName": "TrtBelgesel",
-    "description": "TRT Belgesel - Resmî belgesel programları, bölümleri ve canlı yayını",
-    "url": "https://raw.githubusercontent.com/JustSadY/Cloudstream-Lykia/builds/TrtBelgesel.cs3",
+    "description": "TRT Belgesel: resmi sitedeki programlar ve bölümler (TRT'nin resmi YouTube videoları) ile resmi canlı yayın",
+    "url": "https://raw.githubusercontent.com/altigenay/cloudstream-eklentiler/builds/TrtBelgesel.cs3",
     "name": "TrtBelgesel"
   },
   {
-    "internalName": "TRTCanli",
-    "name": "TRTCanli",
-    "version": 1,
-    "url": "https://raw.githubusercontent.com/merb2y/cloudstream-tr-repo/main/plugins/TRTCanli.cs3",
-    "fileHash": "sha256-45944ab2962a580fc5483dda09d74c5216be368f3abca6814519a5eb9948e169",
-    "fileSize": 10183,
-    "status": 1,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=trt1.com.tr&sz=%size%",
+    "fileHash": "sha256-426e053f5a603bf53abe33768ad39925b3a9ef161ce6b332da80e3fe8c0fcd93",
     "apiVersion": 1,
+    "repositoryUrl": "https://github.com/JustSadY/Cloudstream-Lykia",
+    "fileSize": 9611,
+    "status": 1,
     "language": "tr",
     "authors": [
-      "merby"
+      "JustSadY"
     ],
-    "description": "TRT Canlı - Resmi TRT 1, TRT 2, TRT Spor, TRT Spor Yıldız, TRT Haber, TRT Belgesel, TRT Çocuk ve Diğer TRT Kanalları",
     "tvTypes": [
       "Live"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/merb1y/cloudstream-tr-repo/main/assets/logos/trtspor.png",
-    "repositoryUrl": "https://raw.githubusercontent.com/merb2y/cloudstream-tr-repo/main"
+    "version": 1,
+    "internalName": "TRTCanli",
+    "description": "TRT'nin resmî canlı TV kanallarını tek listede izleyin",
+    "url": "https://raw.githubusercontent.com/JustSadY/Cloudstream-Lykia/builds/TRTCanli.cs3",
+    "name": "TRTCanli"
   },
   {
     "url": "https://raw.githubusercontent.com/hrtestingx/hrcsrepofull/builds/TrtCocuk.cs3",
@@ -1554,25 +1451,23 @@
     "fileHash": "sha256-59ed9c4f560eadbb92bbbab56f572eb6265ace16cbdfa922e8a874df92556749"
   },
   {
-    "internalName": "TurkiyeTV",
-    "name": "TurkiyeTV",
-    "version": 1002,
-    "url": "https://raw.githubusercontent.com/merb2y/cloudstream-tr-repo/main/plugins/TurkiyeTV.cs3",
-    "fileHash": "sha256-433d89cee9e8c0f2aad0d5574119d61538904fcfab0df5034ec7acb9c22f8454",
-    "fileSize": 22059,
-    "status": 1,
+    "fileHash": "sha256-75efe917d508687f65e6ba3cbbe34b3ac246d7c3c80edc8bbace005dcdc2e662",
     "apiVersion": 1,
-    "language": "tr",
+    "repositoryUrl": "https://github.com/Eikosa/tv",
+    "fileSize": 44089,
+    "status": 1,
     "authors": [
-      "merby",
-      "keyiflerolsun"
+      "Eikosa"
     ],
-    "description": "Türkiye TV - TRT ve ulusal kanalların canlı yayın listesi (Free-TV)",
     "tvTypes": [
-      "Live"
+      "Live",
+      "TvSeries"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=trt1.com.tr&sz=%size%",
-    "repositoryUrl": "https://raw.githubusercontent.com/merb2y/cloudstream-tr-repo/main"
+    "version": 8,
+    "internalName": "TurkiyeTV",
+    "description": "Türkiye ulusal televizyon kanallarını CloudStream üzerinden izleyin.",
+    "url": "https://raw.githubusercontent.com/Eikosa/tv/builds/TurkiyeTV.cs3",
+    "name": "TurkiyeTV"
   },
   {
     "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSpor_TurkSpor_v6.cs3",
@@ -1778,26 +1673,6 @@
     "fileHash": "sha256-390973708658c0debebe7f76d6d7f6be3b788dc57d4d2ef18789aa45b71dfd63",
     "filesize": 219051,
     "hash": "390973708658c0debebe7f76d6d7f6be3b788dc57d4d2ef18789aa45b71dfd63"
-  },
-  {
-    "internalName": "ZirveSpor",
-    "name": "ZirveSpor",
-    "version": 1,
-    "url": "https://raw.githubusercontent.com/merb2y/cloudstream-tr-repo/main/plugins/ZirveSpor.cs3",
-    "fileHash": "sha256-65d61fbc420d2ee096361640639822b650ec7ca8d23dbaab16a91f83530ea916",
-    "fileSize": 16915,
-    "status": 1,
-    "apiVersion": 1,
-    "language": "tr",
-    "authors": [
-      "merby"
-    ],
-    "description": "ZirveSpor - Canlı beIN Sports 1-5, Max 1-2, S Sport, Tivibu Spor, Smart Spor ve Günlük Maç Yayınları",
-    "tvTypes": [
-      "Live"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/merb1y/cloudstream-tr-repo/main/assets/logos/bein1.png",
-    "repositoryUrl": "https://raw.githubusercontent.com/merb2y/cloudstream-tr-repo/main"
   },
   {
     "name": "ZLive Spor",
