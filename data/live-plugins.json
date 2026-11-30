@@ -1113,29 +1113,6 @@
     "name": "SporPaketi"
   },
   {
-    "name": "Sports Replay",
-    "internalName": "SportsReplay",
-    "version": 2,
-    "description": "Sports Replay · Formula 1, MotoGP, Futbol, NFL ve Spor Arşivi maç ve yarış tekrarları.",
-    "authors": [
-      "Wiojelt"
-    ],
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/SportsReplay.cs3?v=bdb446fce3fc",
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/assets/sportsreplay.png",
-    "tvTypes": [
-      "Live",
-      "TvSeries",
-      "Movie"
-    ],
-    "language": "tr",
-    "status": 1,
-    "fileSize": 140623,
-    "fileHash": "sha256-bdb446fce3fcb4e5f2b4cbbd75e24f209ecfc5a2bf92d1917589b664910153c5",
-    "apiVersion": 1,
-    "hash": "bdb446fce3fcb4e5f2b4cbbd75e24f209ecfc5a2bf92d1917589b664910153c5"
-  },
-  {
     "iconUrl": "https://raw.githubusercontent.com/PobloMert/PobloStream/master/assets/ikonlar/SporTV.png",
     "fileHash": "sha256-f3627f674b840141622fc76ae5cc7f9e91a11d727246f352e066eabc1752731a",
     "apiVersion": 1,

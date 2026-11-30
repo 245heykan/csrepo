@@ -1173,11 +1173,11 @@
     "fileHash": "sha256-4918bbc2cf171d5146a27e6684ed72e2b6aa7bb270503ca26493fec03dee4ab1"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=ddizibox.click&sz=%size%",
-    "fileHash": "sha256-2fe3ca4d012c583dcc3c3fc3c9976d884784c25dd663773140b7f5cf2e3b0bce",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=ddizibox.org&sz=%size%",
+    "fileHash": "sha256-13b352ca5eeb62ea056554fd88a709d033f57c08dcd6d3983699944ace1b8c9d",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 165317,
+    "fileSize": 165315,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1187,9 +1187,9 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 4,
+    "version": 5,
     "internalName": "DDiziBox",
-    "description": "DDiziBox — Türkçe altyazılı ve dublajlı dizi ve film arşivi (ddizibox.click)",
+    "description": "DDiziBox — Türkçe altyazılı ve dublajlı dizi ve film arşivi (ddizibox.org)",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DDiziBox.cs3",
     "name": "DDiziBox"
   },
@@ -2538,7 +2538,7 @@
     "name": "Filmgecesi"
   },
   {
-    "url": "https://raw.githubusercontent.com/blackhope01/cloudstream-plugins/builds/FilmHane.cs3",
+    "url": "https://raw.githubusercontent.com/UmayTrade/MyTV/builds/FilmHane.cs3",
     "status": 1,
     "version": 1,
     "name": "FilmHane",
@@ -2548,7 +2548,7 @@
     ],
     "description": "Trend olan tüm yabancı yerli filmleri Hd ve 720p 1080p kalitesinde kesintisiz indirmeden izleyebilirsiniz, Online film sitemizde Türkçe dublaj olarak izleyebilirsiniz.",
     "fileSize": 22379,
-    "repositoryUrl": "https://github.com/blackhope01/cloudstream-plugins",
+    "repositoryUrl": "https://github.com/UmayTrade/MyTV",
     "language": "tr",
     "tvTypes": [
       "Movie",
@@ -2556,7 +2556,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=https://www.filmhane.shop&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-795a96520644a3a5f85da35e92904e02e51990cab36c860a4feef2b06a235e6a"
+    "fileHash": "sha256-a7829eaddf7699162d5bb9116562fb4ec88b637d5ed113804c1e1d433887a4be"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=filmifullizle.news&sz=%size%",
@@ -3374,24 +3374,26 @@
     "fileHash": "sha256-069398ea9a445846acffd586f497c29471779632d26901e59238fa504761a467"
   },
   {
-    "iconUrl": "https://hdkore1.com/storage/logos/image/darkhdkorelogo_698f2cdb704b8.png.perf2-logo.webp",
-    "fileHash": "sha256-9d71309fe89dcb8c1c3c229bd569b5d8a720426f673b5938b53a59c2fde124f3",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=hdkore1.com&sz=%size%",
+    "fileHash": "sha256-ba47208d891ba8d8a5c961ee4b3717ca89efa8283b42f440341bd6ff8895dbf8",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 166607,
+    "repositoryUrl": "https://github.com/Jung1330/StreamTest",
+    "fileSize": 26017,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Jung1330",
+      "StreamTest",
+      "AI-Assistant"
     ],
     "tvTypes": [
-      "AsianDrama",
-      "TvSeries"
+      "TvSeries",
+      "Movie"
     ],
-    "version": 4,
+    "version": 5,
     "internalName": "Hdkore",
-    "description": "HDKore Türkçe altyazılı ve dublajlı Kore ve Asya mini dizi arşivi",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Hdkore.cs3",
+    "description": "StreamTest - HDKore Güncel Kore/Çin Dizi & Film Eklentisi (doğrudan 1080p MP4 + altyazı desteği).",
+    "url": "https://raw.githubusercontent.com/Jung1330/StreamTest/builds/Hdkore.cs3",
     "name": "Hdkore"
   },
   {
@@ -3906,24 +3908,25 @@
     "apiVersion": 1
   },
   {
-    "url": "https://raw.githubusercontent.com/liberta09/Kekik-cloudstream/builds/JetFilmizle.cs3",
+    "url": "https://raw.githubusercontent.com/hrtestingx/hrcsrepofull/builds/JetFilmizle.cs3",
     "status": 1,
-    "version": 47,
+    "version": 60,
     "name": "JetFilmizle",
     "internalName": "JetFilmizle",
     "authors": [
-      "csprofesor"
+      "kraptor",
+      "ByAyzen"
     ],
     "description": "Binlerce Film İzleme Seçeneğiyle En İyi Film İzleme Sitesi",
-    "fileSize": 18698,
-    "repositoryUrl": "https://github.com/liberta09/Kekik-cloudstream",
+    "fileSize": 61952,
+    "repositoryUrl": "https://github.com/hrtestingx/hrcsrepofull",
     "language": "tr",
     "tvTypes": [
       "Movie"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=https://jetfilmizle.de&sz=%size%",
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://jetfilmizle.de&size=128",
     "apiVersion": 1,
-    "fileHash": "sha256-1472a4fd418b77e82a5f21a15d838bc8a0a6b4a9c8189611c53c07df3dc916b9"
+    "fileHash": "sha256-834376fc45083f40847fafc3ec7ad42305e12a3e74ec67545253fe356350898f"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/KacakSpor.cs3?v=7932cf040989",
@@ -4532,6 +4535,27 @@
     "description": "Milliyet TV'nin haber videolarını Dailymotion üzerinden izleyin",
     "url": "https://raw.githubusercontent.com/JustSadY/Cloudstream-Lykia/builds/MilliyetTV.cs3",
     "name": "MilliyetTV"
+  },
+  {
+    "iconUrl": "https://minidiziizle.com/wp-content/uploads/2026/07/minidiziizle-1.png",
+    "fileHash": "sha256-84ba7037fd19632fc008477f1d36c8b536e03af6ffef8d09e0eef56827012699",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 158438,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "F0Rextasy"
+    ],
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "version": 3,
+    "internalName": "MiniDiziIzle",
+    "description": "MiniDiziIzle Türkçe altyazılı ve dublajlı dikey mini dizi arşivi",
+    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/MiniDiziIzle.cs3",
+    "name": "MiniDiziIzle"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=minikacocuk.com.tr&sz=%size%",
@@ -5964,29 +5988,6 @@
     "description": "Türkiye Canlı Spor Paketi (Süper Lig, beIN SPORTS, S Sport, Tivibu, Spor Smart, Exxen, Tabii, Ulusal & Kulüp Kanalları)",
     "url": "https://raw.githubusercontent.com/miskin1702/aslan-pub/main/SporPaketi.cs3",
     "name": "SporPaketi"
-  },
-  {
-    "name": "Sports Replay",
-    "internalName": "SportsReplay",
-    "version": 2,
-    "description": "Sports Replay · Formula 1, MotoGP, Futbol, NFL ve Spor Arşivi maç ve yarış tekrarları.",
-    "authors": [
-      "Wiojelt"
-    ],
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/SportsReplay.cs3?v=bdb446fce3fc",
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/assets/sportsreplay.png",
-    "tvTypes": [
-      "Live",
-      "TvSeries",
-      "Movie"
-    ],
-    "language": "tr",
-    "status": 1,
-    "fileSize": 140623,
-    "fileHash": "sha256-bdb446fce3fcb4e5f2b4cbbd75e24f209ecfc5a2bf92d1917589b664910153c5",
-    "apiVersion": 1,
-    "hash": "bdb446fce3fcb4e5f2b4cbbd75e24f209ecfc5a2bf92d1917589b664910153c5"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/PobloMert/PobloStream/master/assets/ikonlar/SporTV.png",
