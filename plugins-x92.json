@@ -24,10 +24,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/aniarsiv.png",
-    "fileHash": "sha256-56aafc93cf18f82413c3d4babedff9af98bfa202979b7d36a342cc1331548750",
+    "fileHash": "sha256-508f3a680e5c643a3b981fa3298687a0a76fe0ef2a633f7b7180a16287e54816",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 139293,
+    "fileSize": 150965,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -89,10 +89,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/animetr.png",
-    "fileHash": "sha256-c45a1fbdd871f7e86982af760220b492877846c53ec6407e9ba91bf5aca58751",
+    "fileHash": "sha256-abf0cad2362763f3682fb96edd346cd40d39a23e03d051c0bc900f3fa65a958b",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 138387,
+    "fileSize": 149961,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -148,7 +148,7 @@
     "fileHash": "sha256-14388a4ef912b6d910dd14396fee59948e3e5470b9f70fc30e5f1deafd2d7140"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/AnizmProvider.cs3",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSinema_AnizmProvider_v24.cs3",
     "status": 1,
     "version": 24,
     "name": "AnizmProvider",
@@ -191,24 +191,25 @@
     "fileHash": "sha256-3dc7cbe56a0c4907ccd352a788bcf0a45c0198e32086ea89861634713ce99330"
   },
   {
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSpor_ArdaSpor_v12.cs3",
+    "status": 3,
+    "version": 12,
     "name": "ArdaSpor",
     "internalName": "ArdaSpor",
-    "version": 12,
-    "description": "ğŸŸ¢ Kaynak: ArdaSpor Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â· @wiojelt",
     "authors": [
       "Wiojelt"
     ],
-    "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "url": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/spor/ArdaSpor.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/spor/icons/ArdaSpor.png",
+    "description": "🟢 Kaynak: ArdaSpor · Emeği için teşekkürler ♥ · @wiojelt",
+    "fileSize": 182830,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSpor",
+    "language": "tr",
     "tvTypes": [
       "Live"
     ],
-    "language": "tr",
-    "status": 1,
-    "fileSize": 182830,
-    "fileHash": "sha256-2944961cee6655da0dacfd17feb7dd52a0739e5fcba1367c03766bae0a1843de",
-    "apiVersion": 1
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/ArdaSpor.png",
+    "apiVersion": 1,
+    "filesize": 182830,
+    "fileHash": "sha256-2944961cee6655da0dacfd17feb7dd52a0739e5fcba1367c03766bae0a1843de"
   },
   {
     "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSpor_AslanTV_v13.cs3",
@@ -253,10 +254,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/asyadizi.png",
-    "fileHash": "sha256-776a957c7d89e9c26fd22f4b85b5eeff8259477d331ca56845f5af7080022e95",
+    "fileHash": "sha256-f6222eb3c591614676af8f6be3916b674f2c0b2930b970ca76f0ee5277ae8d76",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 145647,
+    "fileSize": 158263,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -273,10 +274,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/asyadizileriizle.png",
-    "fileHash": "sha256-c57452b83e03e5886fd67c9831ba0d80b3638aae39baf579f2b8ede5855de826",
+    "fileHash": "sha256-aa75d144158c9b30db18bd202185f545e8f5c3f7a09f1c8312fe8e13542ef2d6",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 145218,
+    "fileSize": 157680,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -293,10 +294,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/asyafanatikleri.png",
-    "fileHash": "sha256-a578280d96ca208c689598116123dca65703f79b6425b9a06d39bb7a669532de",
+    "fileHash": "sha256-85e16e7dcef29d312f578c4cfddac19d8b53709163789e4aea65f6222ac0c69b",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 145648,
+    "fileSize": 158414,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -305,7 +306,7 @@
     "tvTypes": [
       "AsianDrama"
     ],
-    "version": 11,
+    "version": 12,
     "internalName": "AsyaFanatikleri",
     "description": "Asya Fanatikleri — Kore/Çin/Japon/Tayland/Tayvan/Filipin dizileri ve filmleri",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaFanatikleri.cs3",
@@ -334,10 +335,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/asyafilmizle.png",
-    "fileHash": "sha256-38fc7f297b39bf5e23ec2e2053e5c0523e00ce3560b96a1996a35cfbccaeb2db",
+    "fileHash": "sha256-6c1da020b8e09d1f6e54daad8e43946d5e7a78f7cf7b299854a3c74054cf9f59",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 136219,
+    "fileSize": 147482,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -355,10 +356,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/asyamax.png",
-    "fileHash": "sha256-8caebb0b6a0ee1904ee305dfa00d0dd07196aadddca19f3aefda15363ef44bd8",
+    "fileHash": "sha256-ac6d6449db5c194dbb6cdcf56e46dda7003be527c98dd828f8149d947982aae8",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 139984,
+    "fileSize": 151488,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -436,10 +437,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/atv.png",
-    "fileHash": "sha256-7a704df99b5716d7c983ec8f881ab04400d96fd75c07c6b68328a05809970ce0",
+    "fileHash": "sha256-7b6463c4992ded3d1c0a69033ef596f447914b6e2027f10dc96b0c6130919673",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 138953,
+    "fileSize": 150391,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -604,11 +605,32 @@
     "name": "BeyazTV"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/birasyadizi.png",
-    "fileHash": "sha256-00eeeee9a50c591f9be6d6d90b013745ede09561cf4d17e7f869dcf6b68f984d",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-3e3f061282c871cb67ea19dc444abfd86721fce94a75ba46f837ca06b75b1e3d",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 147322,
+    "fileSize": 175883,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "F0Rextasy"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 2,
+    "internalName": "BigBullPremium",
+    "description": "BigBullApp Premium — 4K, 1080p ve 720p orijinal dil ve otomatik Türkçe altyazılı film ve dizi arşivi",
+    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BigBullPremium.cs3",
+    "name": "BigBullPremium"
+  },
+  {
+    "iconUrl": "https://bigbullapp.github.io/assets/icons/birasyadizi.png",
+    "fileHash": "sha256-98ec51deb986d79103efa4ed4cde44e003a6fbba9a8939dd565a392eadf09e76",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 159975,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -622,6 +644,26 @@
     "description": "BirAsyaDizi — Türkçe içerik",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BirAsyaDizi.cs3",
     "name": "BirAsyaDizi"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSpor_BirdirbirIPTV_v28.cs3",
+    "status": 3,
+    "version": 28,
+    "name": "BirdirbirIPTV",
+    "internalName": "BirdirbirIPTV",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "v10 IPTV: yerel ve dünya canlı kanalları, seçili 17 listeyle güncellenmiş yayın alternatifleri.",
+    "fileSize": 238394,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSpor",
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "apiVersion": 1,
+    "filesize": 238394,
+    "fileHash": "sha256-a57408a2254d21cabdfa52c8c08b051d7b2745e1cc54397a3f936741addf1a58"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=bloomberght.com&sz=%size%",
@@ -644,9 +686,9 @@
     "name": "BloombergHT"
   },
   {
-    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v103.cs3",
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v104.cs3",
     "status": 1,
-    "version": 103,
+    "version": 104,
     "name": "BOAT",
     "internalName": "BOAT",
     "authors": [
@@ -666,14 +708,14 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/logos/boat_v2.png",
     "apiVersion": 1,
-    "fileHash": "sha256-d609e1df3b8b91e1457b13a7aa5da1512e8f20af527c1e8e7d3d462ea1fdc415"
+    "fileHash": "sha256-502cb2e50e8601c24ed3a3bbf0b59051bfec71140be82c559b176fd7378ec75a"
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/buzfilmizle3.png",
-    "fileHash": "sha256-9b13889eae63defd89396b32d4d18c506257575871564913529f56e9fe09b878",
+    "fileHash": "sha256-e32d9c7820e76bd594dda4a5c165893b2a08b7db591805eb9fdd6c1279677fcd",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 141887,
+    "fileSize": 153346,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -690,10 +732,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/canlidizi.png",
-    "fileHash": "sha256-8f591562e324e71db59dfdb8a9adb33cf0bd30b440fe65a0a8c17ff73acc7764",
+    "fileHash": "sha256-51c88e9e87b0eea830e30db27f6a8d2ecfb093a5d03e29d6967d95d790cf95d0",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 146014,
+    "fileSize": 158422,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -710,10 +752,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-7c0ed25f178149730686fbf6d98cd77141295faace7a2f547171763815acd087",
+    "fileHash": "sha256-a3c6e7e27f0e5192b5df2355c8c8fe03ea3c52caf265ec594dd79136dea66c83",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 212057,
+    "fileSize": 275510,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -722,14 +764,14 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 21,
+    "version": 24,
     "internalName": "CanliTV",
     "description": "CanliTV — Türkçe canlı TV: seçilmiş HLS kanalları, iptv-org Türkiye listesi ve canlı yayın akışları",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/CanliTV.cs3",
     "name": "CanliTV"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/Catcast.cs3",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSinema_Catcast_v3.cs3",
     "status": 1,
     "version": 3,
     "name": "Catcast",
@@ -925,10 +967,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/cizgisite.png",
-    "fileHash": "sha256-8b3feeefd3e7149d0f9e576feec4d43ee9d6abe8255e1f1bd4cff97234749d5a",
+    "fileHash": "sha256-aab7b72ee81492a008132bf9cc78c6b109c5342e0e36678e76e7bdbcbee00117",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 142457,
+    "fileSize": 154160,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1163,7 +1205,7 @@
     "fileHash": "sha256-a6a26820edeb5a7e79256fa169b2f873ca3113c8aaf7292f2aa17ba03356e313"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/DDiziAlternatif.cs3",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSinema_DDiziAlternatif_v8.cs3",
     "status": 3,
     "version": 8,
     "name": "DDiziAlternatif",
@@ -1187,10 +1229,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/ddizibox.png",
-    "fileHash": "sha256-a74ee461bdd1d723c4c799a4ed6a3364c88958a4207f73517a57a445b766c0a3",
+    "fileHash": "sha256-97ef323c697e2f2a5f79a1ef4830800ef4e43ef81073123c82cb21c1c2c45f32",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 140181,
+    "fileSize": 151317,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1208,10 +1250,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/ddizimag.png",
-    "fileHash": "sha256-f53182f71974912aacfb164bcb7e62d28efea28a65c46dc37d8bdf3fbdd3206a",
+    "fileHash": "sha256-551d047bb7726babb965ed22144072c172acdd746a6804f37eb48ee30ca577b6",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 139964,
+    "fileSize": 151024,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1272,6 +1314,27 @@
     "fileHash": "sha256-84b89555038d99ed47d7cf37857928a0ef9f7a876c97fb1f80aad207a73468bd"
   },
   {
+    "iconUrl": "https://dizci.net/icon1.png",
+    "fileHash": "sha256-bfe4be68ae391760a67b16a86aa9a0f2da2cb425812389f26591927d3aa642d6",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Bymesut1/Kartaloglu-cs",
+    "fileSize": 23167,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Bymesut1"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "Dizci",
+    "description": "Dızcı - Türkçe dublaj ve altyazılı film/dizi",
+    "url": "https://raw.githubusercontent.com/Bymesut1/Kartaloglu-cs/builds/Dizci.cs3",
+    "name": "Dizci"
+  },
+  {
     "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/Dizi77_v2.cs3",
     "status": 1,
     "version": 2,
@@ -1295,10 +1358,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/diziabi.png",
-    "fileHash": "sha256-cb81ba3d37bfab1e1f6d72ad1cc313fb18329359cc3f3d8890f5e4e345f0231b",
+    "fileHash": "sha256-25f411d47da8b03f979f2b13c37a952cc67058825d52c9efc73aa415f5cfea47",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 146077,
+    "fileSize": 158468,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1357,10 +1420,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizibaba.png",
-    "fileHash": "sha256-6a33c7e9434240b3e2cad9f230e445922977a936263e1fe3d1f163a91b68ff3f",
+    "fileHash": "sha256-21f67cebbbea57ec706c08cd73152860b61336c857395b4e069a6dfcb6dc0d24",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 133191,
+    "fileSize": 145066,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1376,11 +1439,31 @@
     "name": "Dizibaba"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/dizibal.png",
-    "fileHash": "sha256-72899fd7f579939be4a29c70762ff3ac5bd7f5dc95481502ed9796cf55a7cbad",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-326f572ba97d36b2b5a2857328ade95ef59894f229e388019222f17527e43391",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 146398,
+    "fileSize": 169074,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "F0Rextasy"
+    ],
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "DiziBak",
+    "description": "DiziBak Türkçe altyazılı yabancı ve Asya dizi arşivi",
+    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziBak.cs3",
+    "name": "DiziBak"
+  },
+  {
+    "iconUrl": "https://bigbullapp.github.io/assets/icons/dizibal.png",
+    "fileHash": "sha256-5eb04e97c07970a4b60b4119c69c5eac220dd1ca64c9ffc9a9650041a70ccc43",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 158694,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1398,10 +1481,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizibol.png",
-    "fileHash": "sha256-acffc7bd0c65fb1b0f2eaab0780610d818193471cfae91724d5991a0debd6123",
+    "fileHash": "sha256-b87fe4ab7ddd4d44b2f3a3f45d4e97bd37a545ac672c042d556ac6136366d8d6",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 146161,
+    "fileSize": 158305,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1439,10 +1522,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/diziboxizle.png",
-    "fileHash": "sha256-a91c9d8999d903e8cd7e367ee5f0539879b35edacc836a9972f76e02739b7670",
+    "fileHash": "sha256-ce92b39c32090e0fd2c4f6072ddcc51111c2cc74015e78866ddd66ba145cebcd",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 141066,
+    "fileSize": 152617,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1459,10 +1542,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizican.png",
-    "fileHash": "sha256-575312522033fb03723f246315b7acabc1135e588dc3b8eee2d98bf584269e3a",
+    "fileHash": "sha256-962e08d4c6796e51dcc00e88bbe1506add3d4d60ccdc7faccfac993f3b93330e",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 149701,
+    "fileSize": 162061,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1479,10 +1562,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizicehennemi.png",
-    "fileHash": "sha256-a576cf16d44bee82f6518d46961d2a45477e4a430420267f65dd1206eb1def6c",
+    "fileHash": "sha256-3b55fed48006f13122141aa80dc74b58846bcb4a6aa93872cf35cf94166e43e4",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 147756,
+    "fileSize": 160459,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1501,10 +1584,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizidad.png",
-    "fileHash": "sha256-1fb878df1fce63ce303ef4bbb47b6f4d5497a5ed61a1f8cf71f617e08d6cff8c",
+    "fileHash": "sha256-a61863de4b264406585423114d63d5547d7ca683625848600ec12afc8cc0891a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 138639,
+    "fileSize": 149608,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1563,10 +1646,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizifon.png",
-    "fileHash": "sha256-67f39ca35af4396cd6cc948e8b5b74dd752a1f23f5f0556c5d29b92b64c96055",
+    "fileHash": "sha256-6cf27980486196994f86664cf036f8a21e4b82bc0088481c4e1d3cb3c3f8222c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 146142,
+    "fileSize": 158573,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1583,10 +1666,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizigecesi.png",
-    "fileHash": "sha256-8752d94fe9c3c152d819e714221071b8bed6708940110337c83fd1de5991388b",
+    "fileHash": "sha256-9eee62a59cf825909cf20e616fcb87d63a869e47f5f8d230d9ff6d74ea50c20a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 158250,
+    "fileSize": 170187,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1624,10 +1707,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/diziizle.png",
-    "fileHash": "sha256-56bc3c66e97340dd02eaf4a8c580ed5aba52e84ab5d7dbfe7d4b4798509acdbc",
+    "fileHash": "sha256-56feb6fb1964d8f8a2b99cb18375b3a138c2e837c110907e66fd2301edc4a4d9",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 139357,
+    "fileSize": 150686,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1666,10 +1749,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizikorea3.png",
-    "fileHash": "sha256-dcf7eccb486c928b8842b9be81a1d5eb2fb2fc5071783e57aeb36e40ebcda0e7",
+    "fileHash": "sha256-fb8affa6827eb0ce8b04e7cc8b876b83c58bd583d609b80caaa984b56f096394",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 143220,
+    "fileSize": 155060,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1678,7 +1761,7 @@
     "tvTypes": [
       "AsianDrama"
     ],
-    "version": 16,
+    "version": 17,
     "internalName": "Dizikorea3",
     "description": "Dizikorea3 — Kore/Asya dizileri ve filmleri",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizikorea3.cs3",
@@ -1706,10 +1789,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizikutusu.png",
-    "fileHash": "sha256-b3c1acf7c108b07b4dba05d7bc13f1f094138703a99bbb3a5274636c8a484ed2",
+    "fileHash": "sha256-f3bfb2aace7a124f6167721e1f89e2f6be91f00c1c3ff8811b77e2792ee63872",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 139096,
+    "fileSize": 150331,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1726,10 +1809,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizilab.png",
-    "fileHash": "sha256-10d559f759ce44afddab57106561f8f44e522df062308a2ea706737309478764",
+    "fileHash": "sha256-fcc1c491558c965dbf966a9dfa2b3950bc9ad3e31b36bd3b4e4bab2552d74e15",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 133355,
+    "fileSize": 145230,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1768,24 +1851,25 @@
     "fileHash": "sha256-f59cf16fb13c420e69b3bcef50212ac63334b308ebd6efde8859e8fad3b4267c"
   },
   {
-    "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/Dizilla.cs3",
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/Dizilla_v98.cs3",
     "status": 1,
     "version": 98,
     "name": "Dizilla",
     "internalName": "Dizilla",
     "authors": [
-      "keyiflerolsun"
+      "keyiflerolsun",
+      "Dr.Octagon"
     ],
     "description": "Dizilla tüm yabancı dizileri ücretsiz olarak Türkçe Dublaj ve altyazılı seçenekleri ile 1080P kalite izleyebileceğiniz yeni nesil yabancı dizi izleme siteniz.",
-    "fileSize": 35951,
-    "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
+    "fileSize": 59347,
+    "repositoryUrl": "https://github.com/dr-octagon/Cloudstream-BronzeCloud",
     "language": "tr",
     "tvTypes": [
       "TvSeries"
     ],
-    "iconUrl": "https://dizilla.now/favicon.ico",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=dizilla.club&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-90c83dabcc7721f82b09af6ca9342f7a213dfacea64b07bbb45c9908f04e6adf"
+    "fileHash": "sha256-f1c84740d7d604d43799fc624d7cb4e215a9581f6e2222d32e1f905ffd4829ce"
   },
   {
     "url": "https://raw.githubusercontent.com/sanjarkola-collab/cloudstream-turkce-dist/main/plugins/DizillaProvider.cs3",
@@ -1832,10 +1916,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizimanya.png",
-    "fileHash": "sha256-199c1284a8cb1148704864fc7cf81a3ee7b110a655e5dae304b61218d1986f2a",
+    "fileHash": "sha256-2b49681fb9e512371503d6dd80e1c98c1086d944738e433f5bcf3b7ed5fe485c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 143261,
+    "fileSize": 155093,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1851,24 +1935,25 @@
     "name": "Dizimanya"
   },
   {
-    "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/DiziMom.cs3",
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/DiziMom_v64.cs3",
     "status": 1,
     "version": 64,
     "name": "DiziMom",
     "internalName": "DiziMom",
     "authors": [
-      "keyiflerolsun"
+      "keyiflerolsun",
+      "Dr.Octagon"
     ],
     "description": "Binlerce yerli yabancı dizi arşivi, tüm sezonlar, kesintisiz bölümler. Sadece dizi izle, Dizimom heryerde seninle!",
-    "fileSize": 34839,
-    "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
+    "fileSize": 40539,
+    "repositoryUrl": "https://github.com/dr-octagon/Cloudstream-BronzeCloud",
     "language": "tr",
     "tvTypes": [
       "TvSeries"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=www.dizimom.plus&sz=%size%",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=www.dizimom.diy&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-95ca49def313d96c75ff8f8ff7882a669e74c91e14f1bdcfa347d4e36c42f3f9"
+    "fileHash": "sha256-6837a55226cbcfe9190664a9ede25f5437efbbf88568ae58ab99eac5bbf38e43"
   },
   {
     "url": "https://raw.githubusercontent.com/sanjarkola-collab/cloudstream-turkce-dist/main/plugins/DiziMomProvider.cs3",
@@ -1946,7 +2031,7 @@
       "Wiojelt"
     ],
     "description": "[TurkSinema Yedek Alternatifi] DiziPal Eklentisi.",
-    "fileSize": 236781,
+    "fileSize": 244879,
     "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
     "language": "tr",
     "tvTypes": [
@@ -1957,7 +2042,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/DiziPal.png",
     "apiVersion": 1,
-    "fileHash": "sha256-bb14abc358aa1dfb6c1778aecf4f713e10effe500884a03ec9a9f04e9dec33a9"
+    "fileHash": "sha256-355b9580b0106544f117a284b1204bbe76f977bb9662238b7c4c9669a35d3cdf"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=https://dizipal2142.com&sz=%size%",
@@ -2092,10 +2177,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizipod.png",
-    "fileHash": "sha256-863f7c26822e2878b062f04556693baf475728966f6ab5a85b32475c9b4a1db6",
+    "fileHash": "sha256-a667b8162659c1156d889e4464cafef7b683c4778dde6fad1891113879424f76",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 156312,
+    "fileSize": 168785,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2105,7 +2190,7 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 14,
+    "version": 15,
     "internalName": "DiziPod",
     "description": "DiziPod — Türkçe altyazılı yabancı dizi & film arşivi",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziPod.cs3",
@@ -2113,10 +2198,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizirella.png",
-    "fileHash": "sha256-f56e6494eb22423a79382ce96ac26e6c0fb285784d399eb3d99462e6c1060282",
+    "fileHash": "sha256-8908376b93772c47c40270c68bcd6276fa9999faa6a74bddac3631c49697698a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 142493,
+    "fileSize": 154081,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2133,10 +2218,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/diziroll.png",
-    "fileHash": "sha256-fcef9b3ca1fa9be51f874e72628b3742244792ab6e50b83102eafc5b8be89f97",
+    "fileHash": "sha256-290724abf86f50cfaadea51d7921aa784f7e74b2475d48f38a7807311a549c0c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 139993,
+    "fileSize": 151344,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2173,27 +2258,28 @@
     "name": "DiziSol"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/dizist.png",
-    "fileHash": "sha256-673263e09c2c141bf6f92ea714080963e2e1dd14de7b5bc0b9762ba2abec8c16",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 145843,
+    "url": "https://raw.githubusercontent.com/hrtestingx/hrcsrepofull/builds/Dizist.cs3",
     "status": 1,
-    "language": "tr",
+    "version": 17,
+    "name": "Dizist",
+    "internalName": "Dizist",
     "authors": [
-      "F0Rextasy"
+      "kraptor"
     ],
+    "description": "Dizist film ve dizi içerikleri sağlayıcısı.",
+    "fileSize": 21184,
+    "repositoryUrl": "https://github.com/hrtestingx/hrcsrepofull",
+    "language": "tr",
     "tvTypes": [
+      "Movie",
       "TvSeries"
     ],
-    "version": 15,
-    "internalName": "Dizist",
-    "description": "Dizist — (Türkçe altyazılı yabancı dizi)",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizist.cs3",
-    "name": "Dizist"
+    "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.dizist.com&size=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-416e79b7a2b5c91eec5cd69d30b79681b8297ab76c2e3b0ba3733055dcacd4a7"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/DiziWatch.cs3",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSinema_DiziWatch_v12.cs3",
     "status": 1,
     "version": 12,
     "name": "DiziWatch",
@@ -2256,10 +2342,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dmax.png",
-    "fileHash": "sha256-96a4809f99f1cfd7aac49d7027b0ebd091af3b5a008b21fb7ddfdede4df38665",
+    "fileHash": "sha256-6a8bf4b5fa6d436a4aa55a23ae17db81eb11c029bfc939e8e96fc401fc861088",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 141816,
+    "fileSize": 153302,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2381,10 +2467,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dramadunyam.png",
-    "fileHash": "sha256-eabb9b508814acadbbdca6e00f0c4f76e9682eb6a0cc63a82084e756d021d46c",
+    "fileHash": "sha256-3b1f578a118ddbb0e045aedb5db4fdfe1b625b90ca4cac169fcdea275e1926b6",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 136056,
+    "fileSize": 147272,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2402,10 +2488,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dramavakti.png",
-    "fileHash": "sha256-7eaa85cffac8c1d066a97f35c8f6a2774ad11b49f33e1f77016ff63716a49c09",
+    "fileHash": "sha256-979a4b5d486ae77ad2479b5b8592bbb7151f33a8dc071cf5a91959e77d7a3af9",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 132519,
+    "fileSize": 144336,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2423,10 +2509,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/filmburada.png",
-    "fileHash": "sha256-f5c42fa28d092b475c025126e326ae3b0c79d80a0d731f6a1d281eceb5f6bc14",
+    "fileHash": "sha256-7156d008636e8906c4e6dda95c334021e61d66b3d1fe88a5a0e20e2d353a631f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 145074,
+    "fileSize": 157161,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2444,10 +2530,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/filmcibaba.png",
-    "fileHash": "sha256-8389942e1596304bd4a0734d6a34a5b3a810448eb679c8d12139779a9cb093b7",
+    "fileHash": "sha256-46d9f35fbd3248be68b28d712e1acd95bbbdb18dca1060f88664ece74ad8b675",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 138358,
+    "fileSize": 149423,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2489,10 +2575,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/filmdozu.png",
-    "fileHash": "sha256-ec8ae7e7ef5d1fe7b8a5b6b54c3a2e6a263651b5b37a5f383997fe36f90f8d80",
+    "fileHash": "sha256-2e7e38f469697f6418b49b0fc14aa162881ae09ba726681910f3f36275f58a79",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 133823,
+    "fileSize": 145707,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2530,10 +2616,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/filmgecesi.png",
-    "fileHash": "sha256-4a370f358e23b171e0fc2606c6732002529f32700a60987f01d8cb357dd59bca",
+    "fileHash": "sha256-f455903714876d7acb0c8d2fd7653bd1261785706be453fa1f224cc19fa0b8de",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 142263,
+    "fileSize": 153802,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2572,10 +2658,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/filmifullizle.png",
-    "fileHash": "sha256-c73b612c7c92e21880ac6a6356bd76903b076cfff22c6e356326922377e76ed6",
+    "fileHash": "sha256-d6279fdd2a67063b34014b965008e9e4cff0a0eb7b150213e6eb0737259b8db9",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 137021,
+    "fileSize": 148267,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2592,10 +2678,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-2aa49f229b7bb83ab6cd5ceee1abd9677359686c78d28b6d72a48d2d6580b37a",
+    "fileHash": "sha256-ba47be444802a88042dbd7ce5311df3c9813f01c12d8f484ede6c1c9b0a11736",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 137595,
+    "fileSize": 148490,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2674,10 +2760,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/filmizyon.png",
-    "fileHash": "sha256-e2d30c0b5bd1e734155af80875d56279bfebf496fab735bbe4ec4ca749109da6",
+    "fileHash": "sha256-24cafff42fafb984af98e92f5b3d00e80ed3f438e4efe766d406be126153a1db",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 143191,
+    "fileSize": 154814,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2718,10 +2804,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/filmkovasi.png",
-    "fileHash": "sha256-c799a22ec4d09f4b8c993b9f02a4cc9fac6a4e4fe76e5e3e4554ffe8bef680a7",
+    "fileHash": "sha256-074e07e3d6e25ee0ebca2b3e98cbcfc5f3f4b350d56eceff1b1c9adac2dbd739",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 142665,
+    "fileSize": 154453,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2780,11 +2866,33 @@
     "fileHash": "sha256-f059f48b876e03423ad2081ca8d69b510c68d249feee78b9e942c61253993357"
   },
   {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=filmakinesi.cafe&sz=%size%",
+    "fileHash": "sha256-61838c4912be72b1b18d10cc9faf5559dcee55f2a6e652180361f6e06c92f4c9",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Bymesut1/Kartaloglu-cs",
+    "fileSize": 51386,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Bymesut1"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "version": 14,
+    "internalName": "FilmMakinesiCafe",
+    "description": "FilmMakinesiCafe - Film, Dizi, Anime (TMDB bilgileriyle)",
+    "url": "https://raw.githubusercontent.com/Bymesut1/Kartaloglu-cs/builds/FilmMakinesiCafe.cs3",
+    "name": "FilmMakinesiCafe"
+  },
+  {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/filmmirasim.png",
-    "fileHash": "sha256-9ec3ee075c4459a63204e25c022c9c08306ae273be3c91c1337cf29318e12563",
+    "fileHash": "sha256-5c639f1930072413a7f44bd323bf976ddbc10b03f709068f79961f6c2f36996e",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 132468,
+    "fileSize": 144407,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2939,7 +3047,7 @@
     "name": "Flix"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/FlixNetwork.cs3",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSinema_FlixNetwork_v7.cs3",
     "status": 3,
     "version": 7,
     "name": "FlixNetwork",
@@ -3232,10 +3340,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/hdfilmdiziizle.png",
-    "fileHash": "sha256-171c26c1e5a83ae8b8498d02bcdcea2833f0a94ef7907effd1be3308c742a4d8",
+    "fileHash": "sha256-f97dbdd4793c30b4b7ca726ddb2df1f55245060cfdd8937d2308f15b1c26ecc7",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 157583,
+    "fileSize": 169406,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -3273,10 +3381,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/hdfilmizlebest.png",
-    "fileHash": "sha256-6dbb16a9b05110ca0a1659d03a657dcf229bfdfe08a8b1f81ff6fabead5eb236",
+    "fileHash": "sha256-53be898575dc1a088f0f7d919959ad1d7090f52bd6ab610686818e55a0379415",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 148743,
+    "fileSize": 161525,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -3339,6 +3447,27 @@
     "fileHash": "sha256-448c6c4044a4932aeceaeea6826951c6bb215ada7e2bdb0b60dc724161984345"
   },
   {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmkedisi.com&sz=%size%",
+    "fileHash": "sha256-fa94b221aa13df39b237baf37637b384004ced9acef273757fd049926cc6500b",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Bymesut1/Kartaloglu-cs",
+    "fileSize": 39045,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Bymesut1"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 2,
+    "internalName": "HDFilmKedisi",
+    "description": "HD Film Kedisi - Türkçe dublaj ve altyazılı film/dizi (Kedi Player)",
+    "url": "https://raw.githubusercontent.com/Bymesut1/Kartaloglu-cs/builds/HDFilmKedisi.cs3",
+    "name": "HDFilmKedisi"
+  },
+  {
     "url": "https://raw.githubusercontent.com/liberta09/Kekik-cloudstream/builds/HDFilmSitesi.cs3",
     "status": 1,
     "version": 19,
@@ -3360,10 +3489,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/hdkore.png",
-    "fileHash": "sha256-fa216a5cf5fa1a50713abc48f5224485da4cd904ad270400b34a8945b0117fdb",
+    "fileHash": "sha256-fef8ac31af8b3f75d649235e20470cbd2a42909c2626d99afa2de12620e57410",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 141208,
+    "fileSize": 152744,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -3723,10 +3852,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-f121507520be79add485d845d76e4a9fe0741b73f9106ce800e3c490be117589",
+    "fileHash": "sha256-6e5a4a0f315a1570e9ef2f6e0e2c9c849f3a946f6516dcccf7e2fa633662ecc5",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 213581,
+    "fileSize": 226302,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -3807,33 +3936,11 @@
     "name": "InternetHaber"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/InterSporTV.cs3?v=edb8f888196e",
-    "status": 3,
-    "version": 10,
-    "name": "InterSporTV",
-    "internalName": "InterSporTV",
-    "authors": [
-      "Wiojelt"
-    ],
-    "description": "🔴 Kaynak: InterSporTV · Emeği için teşekkürler ♥ · @wiojelt",
-    "fileSize": 219034,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSpor",
-    "language": "tr",
-    "tvTypes": [
-      "Live"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/InterSporTV.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-edb8f888196e357a04edc46ef115f9b129ba7f68719ff41f8ebc0bd2d05b10f1",
-    "filesize": 219034,
-    "hash": "edb8f888196e357a04edc46ef115f9b129ba7f68719ff41f8ebc0bd2d05b10f1"
-  },
-  {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/izle7.png",
-    "fileHash": "sha256-64efd8f1d763e224a59c1b4d8d6e43776095ff6ac759d9c4a1311ec0a843fa26",
+    "fileHash": "sha256-8e18f6895f7f33c7d45c3320c82aafc81da31d22de38e0ee09861b22c91f3857",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 137518,
+    "fileSize": 148708,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -3851,10 +3958,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/izlefilm.png",
-    "fileHash": "sha256-51d00636bbfd7ca790d5fa3ef46578dfa4fe401c79e9543f4a1bd3624eb405db",
+    "fileHash": "sha256-5dc2565457c79822244b0929b1342e869bb3d2f8d20923b9750f4fc872734829",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 133759,
+    "fileSize": 145669,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -3870,7 +3977,7 @@
     "name": "IzleFilm"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/IzleOyna.cs3",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSinema_IzleOyna_v3.cs3",
     "status": 1,
     "version": 3,
     "name": "IzleOyna",
@@ -3975,10 +4082,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/kanald.png",
-    "fileHash": "sha256-995b9ad660726f4fe9b96268c35bf98ca045c639c7ee59ac1785457e66bc7491",
+    "fileHash": "sha256-bfef262fcbf11b43a224ba208113b6d502f20c7a35f64c5490c10964a34458fe",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 137830,
+    "fileSize": 148823,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -4077,7 +4184,7 @@
     "name": "KisaDiziler"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/Konflix.cs3",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSinema_Konflix_v1.cs3",
     "status": 1,
     "version": 1,
     "name": "Konflix",
@@ -4120,10 +4227,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/koreanturk.png",
-    "fileHash": "sha256-4a3ce18e7c949d78c0e506353d522c1abf8333124d701cdd4361c00621f73499",
+    "fileHash": "sha256-f0b7005aa88d648cc984c433d6b3f5dea119bff9a8572d5e118414475b493089",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 135555,
+    "fileSize": 146969,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -4140,10 +4247,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/kralfilmizle.png",
-    "fileHash": "sha256-0cdccc8e777a037cb9ecf267a1546d9eb861deea646e06a43ad6d27cae196d6a",
+    "fileHash": "sha256-2d7c77ff16365aeb9bf8d96cae93c07c680ffd45e3734add51da9f9175245727",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 136199,
+    "fileSize": 147350,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -4271,10 +4378,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/liderfilm.png",
-    "fileHash": "sha256-d78b642aeea0fe9b01452af8f1d5d5b9a02c5abc481fd1752315b25d02f7acc5",
+    "fileHash": "sha256-f8dc459331bd5f282ddca8bb49b271e099065264e2323b9ea9a319082bab6623",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 142799,
+    "fileSize": 154412,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -4357,10 +4464,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/lovefilm.png",
-    "fileHash": "sha256-c11626737fe797be088adabfce39b7b8d2e896e4e4699c81a0be105960273b24",
+    "fileHash": "sha256-3b2174e874e3fd675ee5c31b9170edbb555de594a6c00f0d5003ba0a3be26128",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 142018,
+    "fileSize": 153693,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -4540,10 +4647,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/minidiziizle.png",
-    "fileHash": "sha256-0529ce25f2e5452a9b5edccc21b3c41b7afb2079bb2bca1520b92ff6284cd81e",
+    "fileHash": "sha256-6a96b610d88a0c81847ce1e3f1a4a38208f76442e0b3796fc2a41d9dc81d1d84",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 133068,
+    "fileSize": 144787,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -4561,10 +4668,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/minikacocuk.png",
-    "fileHash": "sha256-e7b7c0434272f2ed6e17c7ff5c25329df282f240a89d3cc1e918de2f7e428fe3",
+    "fileHash": "sha256-74d6f93dd945a2b207b6418df6ac891a263d82ea11bb2886a1c6e09c48df4b47",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 133655,
+    "fileSize": 145483,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -4581,10 +4688,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/minikago.png",
-    "fileHash": "sha256-a5bef66930a60374c453d07d49d2609a8072e4ae3e25eb1f3e201f2fa0f32e60",
+    "fileHash": "sha256-833603b3bc3fc9c6e2faaede24ee095c4cdd0a388c73d745063ed0c6f8c90633",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 133515,
+    "fileSize": 145413,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -4807,10 +4914,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/netfilmizle.png",
-    "fileHash": "sha256-555aaadfbc493d97d024fc420decec9edde011618c68488f9f4276d408fa61f9",
+    "fileHash": "sha256-09d710ac630e5bfc1803928d91cc9cc185a72c48e18187fd3890338cb4c7fb31",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 136026,
+    "fileSize": 147476,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -4909,31 +5016,32 @@
     "name": "Newtv"
   },
   {
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSpor_NewTVLive_v4.cs3",
+    "status": 3,
+    "version": 4,
     "name": "NewTVLive",
     "internalName": "NewTVLive",
-    "version": 4,
-    "description": "NewTV Live · Canlı TV, Türk kanalları, spor, sinema & ulusal yayınlar. PIN korumalı yetişkin bölümü.",
     "authors": [
       "Wiojelt"
     ],
-    "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "url": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/spor/NewTVLive.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/spor/icons/NewTVLive.png",
+    "description": "NewTV Live · Canlı TV, Türk kanalları, spor, sinema & ulusal yayınlar.",
+    "fileSize": 180632,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSpor",
+    "language": "tr",
     "tvTypes": [
       "Live"
     ],
-    "language": "tr",
-    "status": 1,
-    "fileSize": 180632,
-    "fileHash": "sha256-8c6a381eb8c02bb98feab240f9fa40df467443a656d8537728ee061219112b82",
-    "apiVersion": 1
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/newtvlive.png",
+    "apiVersion": 1,
+    "filesize": 180632,
+    "fileHash": "sha256-8c6a381eb8c02bb98feab240f9fa40df467443a656d8537728ee061219112b82"
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/nowtv.png",
-    "fileHash": "sha256-95a378b198d06f0be851dde880bc559a1c979f76ae7344f546c9d485aeccb997",
+    "fileHash": "sha256-e1d14490e5b891dac24278db64b1e4190ebc9837fc2f3cf7c8772b0c24686e38",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 139189,
+    "fileSize": 150258,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -5052,10 +5160,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/onlinedizi.png",
-    "fileHash": "sha256-04f979910049d3208c5f024464abf4489e08d87cbc6b7fccb7e2b1b2d506035d",
+    "fileHash": "sha256-c9bf7981908f21a47117ca46eeb33ba03ef84c766cd4be638a7caabecde77e13",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 139886,
+    "fileSize": 151152,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -5072,10 +5180,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/onlinefilmizle.png",
-    "fileHash": "sha256-9bd82f4fbe82d5453584af4ec93cae91e462c4ff765cc4cf07a9918c102db1ef",
+    "fileHash": "sha256-276fbc34aaaf0b00bdba93f4995b1d5b803712afed1950aaf63e1a9b2d3dd1d5",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 132437,
+    "fileSize": 144200,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -5135,10 +5243,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/p720pizle.png",
-    "fileHash": "sha256-997bfa59cf7a0b012fd9bd15e587fdf4acac206245716ebd1564fc4ca72c687a",
+    "fileHash": "sha256-fa7ae3d5907a53e55c057798b900bc036c8b736d08db67da0d48e999690c07e9",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 147061,
+    "fileSize": 159923,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -5302,10 +5410,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/puhutv.png",
-    "fileHash": "sha256-b7a99211c395b89a9c3de08d8f1dfbdb5d36c29bb426b91c9e7cb30afe00bc94",
+    "fileHash": "sha256-1134b60e152741268be9343b2f121df3322144ebe75b2dc386e12e9d22fc2ddf",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 141016,
+    "fileSize": 152517,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -5322,7 +5430,7 @@
     "name": "PuhuTV"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/RareFilmm.cs3",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSinema_RareFilmm_v7.cs3",
     "status": 3,
     "version": 7,
     "name": "RareFilmm",
@@ -5345,7 +5453,7 @@
     "fileHash": "sha256-164d52bbfcd15eff6d7ada84a752274dccab4e58f175623c35836bdd56048e25"
   },
   {
-    "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/RecTV.cs3",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/FeroxxKekik_RecTV_v118.cs3",
     "status": 1,
     "version": 118,
     "name": "RecTV",
@@ -5389,7 +5497,7 @@
     ],
     "iconUrl": "https://rectv.org.tr/wp-content/uploads/2024/11/rectv-modified.webp",
     "apiVersion": 1,
-    "fileHash": "sha256-2fc9c37bb86c9cf1ade468c59938105d523f5d36393b3f05b0382f1c9574a7bf"
+    "fileHash": "sha256-75ff9c5c4a8472245d57eccb30294549837fc8b8fa45a1379bb1f007e2add824"
   },
   {
     "iconUrl": "https://rectv.org.tr/wp-content/uploads/2024/11/rectv-modified.webp",
@@ -5414,25 +5522,24 @@
     "name": "RecTVBC"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/roketdizi.png",
-    "fileHash": "sha256-0d8f7f41c5e555f80ee86e4520bcc58685485c4a5d0dd97fbf8f0c667e0d7452",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=roketdizi.life&sz=64",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 143930,
+    "repositoryUrl": "https://github.com/nikyokki/nik-cloudstream",
+    "fileSize": 37404,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "nikyokki"
     ],
     "tvTypes": [
-      "TvSeries",
-      "Movie"
+      "TvSeries"
     ],
-    "version": 7,
+    "version": 15,
     "internalName": "RoketDizi",
-    "description": "RoketDizi — yabancı dizi & film, Türkçe dublaj/altyazı",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/RoketDizi.cs3",
-    "name": "RoketDizi"
+    "description": "RoketDizi için topluluk eklentisi. Güncel alan adıyla uyumluluk doğrulanmadı.",
+    "url": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/builds/RoketDizi.cs3",
+    "name": "RoketDizi",
+    "fileHash": "sha256-ada2797ede62883020247feaa94dc7ea4d9862a4aa52e2950ed77fe5639080b8"
   },
   {
     "url": "https://raw.githubusercontent.com/aytzey/cs-kraptor/builds/SeiCode.cs3",
@@ -5457,15 +5564,15 @@
     "fileHash": "sha256-f1ebdac5ecf627f57bcf2ff07b331ea04d131f24e5f5dcde070b26c4a8420ad3"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?sz=128&domain=selcukflix.app",
-    "fileHash": "sha256-b01f1350cc54f2281f37244191885d5b6df81e7904697214dc2aa4f058dc1362",
+    "iconUrl": "https://bigbullapp.github.io/assets/icons/selcukflix.png",
+    "fileHash": "sha256-3a387e6574cdb4550a628b94ad86ba3173740ca66d249c8526cc2e1385abc635",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/berr49300/cloudstream-film-repo",
-    "fileSize": 72313,
-    "status": 3,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 168782,
+    "status": 1,
     "language": "tr",
     "authors": [
-      "berr49300"
+      "F0Rextasy"
     ],
     "tvTypes": [
       "Movie",
@@ -5473,29 +5580,29 @@
     ],
     "version": 16,
     "internalName": "SelcukFlix",
-    "description": "SelcukFlix v16: tüm source_content kayıtları ve çözücü yedeği",
-    "url": "https://raw.githubusercontent.com/berr49300/cloudstream-film-repo/builds/SelcukFlix.cs3",
+    "description": "Selcukflix — Türkçe dublaj & altyazılı film ve dizi arşivi",
+    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/SelcukFlix.cs3",
     "name": "SelcukFlix"
   },
   {
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSpor_SelcukSports_v12.cs3",
+    "status": 3,
+    "version": 12,
     "name": "SelcukSports",
     "internalName": "SelcukSports",
-    "version": 12,
-    "description": "ğŸŸ¢ Kaynak: SelÃ§ukSports Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â· @wiojelt",
     "authors": [
       "Wiojelt"
     ],
-    "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "url": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/spor/SelcukSports.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/spor/icons/SelcukSports.png",
+    "description": "🟢 Kaynak: SelçukSports · Emeği için teşekkürler ♥ · @wiojelt",
+    "fileSize": 174401,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSpor",
+    "language": "tr",
     "tvTypes": [
       "Live"
     ],
-    "language": "tr",
-    "status": 1,
-    "fileSize": 174401,
-    "fileHash": "sha256-2c7813632c35dc645d652c03923124455b8acde7a8454cc922e65670b6ecf4b8",
-    "apiVersion": 1
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/SelcukSports.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-2c7813632c35dc645d652c03923124455b8acde7a8454cc922e65670b6ecf4b8"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=www.setfilmizle.ltd&sz=%size%",
@@ -5541,26 +5648,26 @@
     "fileHash": "sha256-690d272708201c66ea3bf25dda20d9ce7ee04fa2dab8969b0619c9c0dde78cd4"
   },
   {
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSpor_SeyirTURK_v13.cs3",
+    "status": 3,
+    "version": 13,
     "name": "SeyirTURK",
     "internalName": "SeyirTURK",
-    "version": 13,
-    "description": "SeyirTURK Â· Yerli ve yabancÄ± filmler, diziler ve canlÄ± TV kanallarÄ±",
     "authors": [
       "Wiojelt"
     ],
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSinema_SeyirTURK_v13.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/assets/seyirturk.png",
+    "description": "SeyirTURK · Yerli ve yabancı filmler, diziler ve canlı TV kanalları.",
+    "fileSize": 261847,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSpor",
+    "language": "tr",
     "tvTypes": [
       "Movie",
       "TvSeries",
       "Live"
     ],
-    "language": "tr",
-    "status": 1,
-    "fileSize": 219696,
     "apiVersion": 1,
-    "fileHash": "sha256-eb79546afa084edc1881087bd7abf45ade7335965db61a245e2b4103b5b61ee3"
+    "filesize": 261847,
+    "fileHash": "sha256-d67d136d887adfb38463a402ed2bb9890cc4226200d74002def1aa16f30290d4"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=sezonlukdizi.cc&sz=%size%",
@@ -5625,10 +5732,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/shortizle.png",
-    "fileHash": "sha256-2a21ed3fcdceda155980996fdbded1b313ccea340f304767e8644c0436ae3312",
+    "fileHash": "sha256-78dfef75fe70b103ad965a7250d074948f33542405ce56983fd8947b8f66ebda",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 138413,
+    "fileSize": 149628,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -5697,10 +5804,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/showtv.png",
-    "fileHash": "sha256-237c057eed5daa3a85d7205c6dcd6a4b3972b8f50694811e0a4c887b6d0903a0",
+    "fileHash": "sha256-168a848488c4e3a6d20c50e3b759318fde72df536223131c440b35e5246d7325",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 132988,
+    "fileSize": 144959,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -5778,7 +5885,7 @@
     "fileHash": "sha256-33af1a8f2239fca075a6d6575e0452735c6703f91188080871707b1df70ee6b2"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/SinemaGG.cs3",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSinema_SinemaGG_v2.cs3",
     "status": 3,
     "version": 2,
     "name": "SinemaGG",
@@ -5823,10 +5930,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/sinemakolik.png",
-    "fileHash": "sha256-53c51e1cb5218e79eda4ee107970ffaada2ce0d9069acbdca4b8ab908183ed92",
+    "fileHash": "sha256-5bca96f33de475d33e802f5bc6c60cecab1fac2ffc24c4d02968795a156f3cfb",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 138101,
+    "fileSize": 149373,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -5843,10 +5950,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/sinemetrik.png",
-    "fileHash": "sha256-e6f66ba088f4ef2e785c4329dffafb4f79fa290f5eec7ac19507e5a3b3194b87",
+    "fileHash": "sha256-0f30d6440c8729fb20ccd62e0d2bb0765c0c6a93d425df297d5a98ded9381a19",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 147676,
+    "fileSize": 161618,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -5856,7 +5963,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 6,
+    "version": 7,
     "internalName": "Sinemetrik",
     "description": "Sinemetrik — Türkçe film/dizi platformu (kendi player'ı, TR altyazı)",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Sinemetrik.cs3",
@@ -5930,10 +6037,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/sonanime.png",
-    "fileHash": "sha256-7a1f3188d916dc3d6a7da46d9a432758bb6afdbd9d9569047590f511e2ca408f",
+    "fileHash": "sha256-b9ca98151ca926e9e280ee8e65b5191e443d69cfccdd77adddd145a07cadfd86",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 146229,
+    "fileSize": 158831,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -6034,10 +6141,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/startv.png",
-    "fileHash": "sha256-6507825e7b068bf0e6fd08c75fd7775a068b0f1cc6467e92785cf832c3aa007f",
+    "fileHash": "sha256-5c3bde4276a225c8b6c90260f233da6a4747c4c700432a75a1d3d578b447b688",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 135660,
+    "fileSize": 147046,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -6116,10 +6223,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/streamimdb.png",
-    "fileHash": "sha256-d0102c64175a0240f1c98be5f287cfc24267c0278e69d77385c18196a3e177b0",
+    "fileHash": "sha256-d93f6ea389e6a7be4c05aa303d8d112a214136c3332df73d47f9cb4d0838e567",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 148543,
+    "fileSize": 161477,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -6200,24 +6307,25 @@
     "name": "TabiiProvider"
   },
   {
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSpor_Taraftarium24_v14.cs3",
+    "status": 3,
+    "version": 14,
     "name": "Taraftarium24",
     "internalName": "Taraftarium24",
-    "version": 14,
-    "description": "ğŸ”´ Kaynak: Taraftarium24 Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â· @wiojelt",
     "authors": [
       "Wiojelt"
     ],
-    "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "url": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/spor/Taraftarium24.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/spor/icons/Taraftarium24.png",
+    "description": "🔴 Kaynak: Taraftarium24 · Emeği için teşekkürler ♥ · @wiojelt",
+    "fileSize": 175648,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSpor",
+    "language": "tr",
     "tvTypes": [
       "Live"
     ],
-    "language": "tr",
-    "status": 1,
-    "fileSize": 175648,
-    "fileHash": "sha256-e56f19bb0defe1e321e964a5b30fc72759c5351c169fdfc8d476ffca858c4d69",
-    "apiVersion": 1
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/Taraftarium24.png",
+    "apiVersion": 1,
+    "filesize": 175648,
+    "fileHash": "sha256-e56f19bb0defe1e321e964a5b30fc72759c5351c169fdfc8d476ffca858c4d69"
   },
   {
     "iconUrl": "https://www.tekfullfilmizle6.com/wp-content/themes/keremiya/images/icon/favicon-32x32.png",
@@ -6321,33 +6429,32 @@
     "name": "TLC"
   },
   {
-    "iconUrl": "https://raw.githubusercontent.com/PobloMert/PobloStream/master/assets/ikonlar/TLCtr.png",
-    "fileHash": "sha256-d7f495798af6bf09995fba4363c149517a9bf083b19792fa77e0538dd081a4ca",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/PobloMert/PobloStream",
-    "fileSize": 73154,
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/TLCtr_v21.cs3",
     "status": 1,
-    "language": "tr",
+    "version": 21,
+    "name": "TLCtr",
+    "internalName": "TLCtr",
     "authors": [
       "keyiflerolsun",
-      "feroxx",
-      "Ahmet"
+      "Dr.Octagon"
     ],
+    "description": "TLC tr",
+    "fileSize": 22221,
+    "repositoryUrl": "https://github.com/dr-octagon/Cloudstream-BronzeCloud",
+    "language": "tr",
     "tvTypes": [
       "Movie"
     ],
-    "version": 21,
-    "internalName": "TLCtr",
-    "description": "TLC tr",
-    "url": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/TLCtr.cs3",
-    "name": "TLCtr"
+    "iconUrl": "https://www.google.com/s2/favicons?domain=www.tlctv.com.tr&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-91790f6d96999f177dafcd51cb89884172816d3139ee308162008ddcf43d1ea4"
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/toruko.png",
-    "fileHash": "sha256-ab9339deeebcdd8fef8005fd74061a7e0536f5e28c54927dd63231416f4aad76",
+    "fileHash": "sha256-c52459b4739cd2aa0d647cde81d6edae73cd69704941f83a16a8924483881886",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 141221,
+    "fileSize": 152967,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -6363,7 +6470,7 @@
     "name": "Toruko"
   },
   {
-    "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/TRanimaci.cs3",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/FeroxxKekik_TRanimaci_v19.cs3",
     "status": 1,
     "version": 19,
     "name": "TRanimaci",
@@ -6424,24 +6531,25 @@
     "name": "TrDiziIzle"
   },
   {
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSpor_TRGoals_v3.cs3",
+    "status": 3,
+    "version": 3,
     "name": "TRGoals",
     "internalName": "TRGoals",
-    "version": 3,
-    "description": "TRGoals dinamik spor kanallarÄ± ve alan gÃ¼ncelleme ekranÄ±",
     "authors": [
       "Wiojelt"
     ],
-    "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "url": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/spor/TRGoals.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/spor/icons/TRGoals.png",
+    "description": "TRGoals dinamik spor kanalları ve alan güncelleme ekranı",
+    "fileSize": 232719,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSpor",
+    "language": "tr",
     "tvTypes": [
       "Live"
     ],
-    "language": "tr",
-    "status": 1,
-    "fileSize": 232719,
-    "fileHash": "sha256-b6fd54dc05d497e55c6476e00e7a594cdb69df610d2ba5c58e5ab378904c7dbd",
-    "apiVersion": 1
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/TRGoals.png",
+    "apiVersion": 1,
+    "filesize": 232719,
+    "fileHash": "sha256-b6fd54dc05d497e55c6476e00e7a594cdb69df610d2ba5c58e5ab378904c7dbd"
   },
   {
     "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSpor_TRLive_v1.cs3",
@@ -6465,7 +6573,7 @@
     "fileHash": "sha256-cc2a0bdc3476df31149cf868351ac12ac0da55829157d663763c9f2757c79162"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/TRSesliKitap.cs3",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSinema_TRSesliKitap_v1.cs3",
     "status": 1,
     "version": 1,
     "name": "TRSesliKitap",
@@ -6487,10 +6595,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/trt1.png",
-    "fileHash": "sha256-9ac6c8a9bc783fff97e7142ee1c9ce20f7664604e2088392a429b3648ce0e8f3",
+    "fileHash": "sha256-d8614ee20e004b4dce4a0b69edf534920006b4952b073edc86bd83c4ff5ca751",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 140806,
+    "fileSize": 152343,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -6590,10 +6698,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/turkanimetv.png",
-    "fileHash": "sha256-33fd91cdd76d012e864c62a0ec8011cbfe67c2f400b52d34737ff1e8f5a7c4c8",
+    "fileHash": "sha256-323ed7998413a6c970e352e0d17883fe3dbe7fba55900a71d84601a29c1d6a97",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 145161,
+    "fileSize": 157189,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -6611,10 +6719,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/turkcecizgifilmarsivi.png",
-    "fileHash": "sha256-ae7fc309ece60645b8d3fc8bec2c0baa1a17d5823e3d2ab3ad9c00c4a30aa8d9",
+    "fileHash": "sha256-3cc2ab2e1ba17d6f5bbcb31aa336a191b57a437194b00f0ee8cbaf82d019ab67",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 146385,
+    "fileSize": 158803,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -6632,10 +6740,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/turkcedizi.png",
-    "fileHash": "sha256-191347832c5748d9ff7e8f31828c4cc876c156150e6d5fdd3131004946943c7e",
+    "fileHash": "sha256-f0de3bc22f03cfc8e15fc955e969edf2b2118216300aab4d1a4aa787d55b5d78",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 153291,
+    "fileSize": 165559,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -6825,10 +6933,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/tv2.png",
-    "fileHash": "sha256-570154db12bcb4367c422f347c869ba6bba592af30e5049f7359fe5082c82519",
+    "fileHash": "sha256-7b7705c49e9788e769b5ce18ae6027a3e7ff03043e540363ada92cf3469b58b7",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 138447,
+    "fileSize": 149424,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -6846,10 +6954,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/tv8.png",
-    "fileHash": "sha256-56a981971d73031936759d992c570f035fe5e1a6b708a97fec73240892fe1ff2",
+    "fileHash": "sha256-0c5c71fa5b5966ea5a898b07cc36c2f9c7d7e68aad7562f746e3cea2da6544ea",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 135210,
+    "fileSize": 146755,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -7008,26 +7116,6 @@
     "name": "UltraFilmizle"
   },
   {
-    "name": "v10 Spor",
-    "internalName": "BirdirbirIPTV",
-    "version": 28,
-    "description": "v10 Spor / IPTV - 17 seÃ§ili canlÄ± liste, beIN, S Sport, Tivibu, tabii, Exxen, ulusal ve dÃ¼nya kanallarÄ±",
-    "authors": [
-      "Wiojelt"
-    ],
-    "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "url": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/spor/BirdirbirIPTV.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/spor/icons/BirdirbirIPTV.png",
-    "tvTypes": [
-      "Live"
-    ],
-    "language": "tr",
-    "status": 1,
-    "fileSize": 238394,
-    "fileHash": "sha256-a57408a2254d21cabdfa52c8c08b051d7b2745e1cc54397a3f936741addf1a58",
-    "apiVersion": 1
-  },
-  {
     "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/Vavoo_v10.cs3",
     "status": 1,
     "version": 10,
@@ -7068,10 +7156,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-e0f4df752d212b46b6682b986f0002c5b8d21333f0fd3f32556710e73edc60db",
+    "fileHash": "sha256-b0f814f6fa29415c9f58fbf62eed22c336893e1d2655eaf71a64c21ba0933e70",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 141949,
+    "fileSize": 153817,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -7198,10 +7286,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/webdramaturkey2.png",
-    "fileHash": "sha256-4759c7c52c192f97040ca7e86c58446c1f8aa11a65026701841ea646f3c25dd0",
+    "fileHash": "sha256-c014f36801e601687c7c3d3ba339ed657cf7b69c3353a3b458de5a42875c0159",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 146061,
+    "fileSize": 158364,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -7219,10 +7307,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/webfilmizle.png",
-    "fileHash": "sha256-b30604f8c0b6d89b6c3270f7d3ab47ca47fec0945d594cb4d95d0195d99d2b9f",
+    "fileHash": "sha256-75b4d19a347a9da8c4e12e5ad6b85fe56708e69e4869024337ca174eb3b7e92c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 133383,
+    "fileSize": 145362,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -7239,10 +7327,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/weboo.png",
-    "fileHash": "sha256-80a6521fc1f35422da738de2d327e1679597f86bb0e749a8586cc2246979deeb",
+    "fileHash": "sha256-9e6eec51fcc1e87deb57b4e0f4f4e0acf3b6d95b9e6ae4d09d87f76892a5c9ce",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 144566,
+    "fileSize": 156479,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -7280,7 +7368,7 @@
     "fileHash": "sha256-cdfa54fcb567d500705525c1c7d2764d1522c751383e3ed2c9b3e6097918e7fc"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/Wfilmizle.cs3",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSinema_Wfilmizle_v1.cs3",
     "status": 3,
     "version": 1,
     "name": "Wfilmizle",
@@ -7321,24 +7409,25 @@
     "fileHash": "sha256-83734ae25c622b8abe09773ba562bb6804c216b71aabfa27d0e19065e8c0b702"
   },
   {
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSpor_WioSpor_v59.cs3",
+    "status": 3,
+    "version": 59,
     "name": "WioSpor",
     "internalName": "WioSpor",
-    "version": 59,
-    "description": "WioSpor · Tek eklenti ile tüm spor sağlayıcıları, canlı skorlar ve kanallar.",
     "authors": [
       "Wiojelt"
     ],
-    "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "url": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/spor/WioSpor.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/PobloMert/PobloStream/master/assets/logo.png",
+    "description": "Tüm canlı TV ve spor kanalları tek eklentide. Renk grupları ve alternatif yayın kaynakları.",
+    "fileSize": 846406,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSpor",
+    "language": "tr",
     "tvTypes": [
       "Live"
     ],
-    "language": "tr",
-    "status": 1,
-    "fileSize": 837265,
-    "fileHash": "sha256-9f820774e1ff9e9b3dda8d12e5037a29050ab308f9481948805643c16cf503df",
-    "apiVersion": 1
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioSpor/main/assets/logo.png?v=3",
+    "apiVersion": 1,
+    "filesize": 846406,
+    "fileHash": "sha256-fb6a4caa5b38bf5fede57b5a5cf60f8ff9ecf81aeede488d5094024ea8b6534e"
   },
   {
     "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSpor_WioSync_v2.cs3",
@@ -7383,10 +7472,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/yabancidizi.png",
-    "fileHash": "sha256-c64a0cec070909a663cdaaa5b36ce86a83dd0f3bc2131489a940f98ce113a7c8",
+    "fileHash": "sha256-a7c85d9e2f532d6c8f7ea3860b47487d2d9938933d59f6fdbe8efe49624c2d57",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 148602,
+    "fileSize": 161435,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -7396,7 +7485,7 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 18,
+    "version": 19,
     "internalName": "Yabancidizi",
     "description": "Yabancıdizi — (dizi, film, anime)",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Yabancidizi.cs3",
@@ -7447,10 +7536,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/yerlidiziler.png",
-    "fileHash": "sha256-b934f09079721c762d19dc1b154479ee01f067ecc2f0d185e40182c43d4ff28e",
+    "fileHash": "sha256-7dd8181d0a820a4c9f1faf816ae04dff89c4d64f419f0c74d35d58901b7cb0c6",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 144942,
+    "fileSize": 157322,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -7549,10 +7638,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/youtubedizifilm.png",
-    "fileHash": "sha256-d8e3ac917f618336dcdc48f572090a0176a4fb33ccf48046066571602d5d8eed",
+    "fileHash": "sha256-92f5ffc94e39481c953f3ffd46dd620c853e1eac6f8f9569f0f55b04fbae76e0",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 149107,
+    "fileSize": 161863,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -7658,32 +7747,11 @@
     "hash": "390973708658c0debebe7f76d6d7f6be3b788dc57d4d2ef18789aa45b71dfd63"
   },
   {
-    "iconUrl": "https://raw.githubusercontent.com/Bymesut1/Kartaloglu-cs/main/Zdizi/zd-icon.png",
-    "fileHash": "sha256-c308be5c4a8fef47cf3c2bb7429fbf29ab6743f0458dc95eec3f35272e8454f2",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Bymesut1/Kartaloglu-cs",
-    "fileSize": 108829,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Bymesut1"
-    ],
-    "tvTypes": [
-      "TvSeries",
-      "Movie"
-    ],
-    "version": 18,
-    "internalName": "Zdizi",
-    "description": "Zdizi: yabancı dizi ve film izle (Türkçe altyazı / dublaj)",
-    "url": "https://raw.githubusercontent.com/Bymesut1/Kartaloglu-cs/builds/Zdizi.cs3",
-    "name": "Zdizi"
-  },
-  {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/zipfilmizle.png",
-    "fileHash": "sha256-911522534f10824128260b72e8cf422bb743d38bfae1d64cd2762302da42b264",
+    "fileHash": "sha256-3d28f2a212fd8a421656d9a335f6b1cb4b14f3e2a2011e6104c7cd061f0a462f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 141764,
+    "fileSize": 153334,
     "status": 1,
     "language": "tr",
     "authors": [
