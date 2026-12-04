@@ -901,9 +901,9 @@
     "fileHash": "sha256-975d43e40715019f3c83cff247d5b9873d52cfffe634818cdae530364d91cf49"
   },
   {
-    "url": "https://raw.githubusercontent.com/hrtestingx/hrcsrepofull/builds/CizgiMax.cs3",
+    "url": "https://raw.githubusercontent.com/aytzey/cs-kraptor/builds/CizgiMax.cs3",
     "status": 1,
-    "version": 33,
+    "version": 37,
     "name": "CizgiMax",
     "internalName": "CizgiMax",
     "authors": [
@@ -911,15 +911,37 @@
       "ByAyzen"
     ],
     "description": "ÇizgiMax ile Çizgi Film izlemek artık daha kolay, donmadan full hd ve reklamsız bir sitedir, içerisinde 700 den fazla çizgi film olan, Bu site bu işi profesyonelce yapıyor.",
-    "fileSize": 40875,
-    "repositoryUrl": "https://github.com/hrtestingx/hrcsrepofull",
+    "fileSize": 47530,
+    "repositoryUrl": "https://github.com/aytzey/cs-kraptor",
     "language": "tr",
     "tvTypes": [
       "Cartoon"
     ],
     "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cizgimax.online",
     "apiVersion": 1,
-    "fileHash": "sha256-71a7d7866e295ee11c9dd7ae13fbea603dfba53e423b54d071c88f6a1c03d73d"
+    "fileHash": "sha256-b99aa1c2b6c1c73264c4769786a15bba41c9fb6444a2ce18bab60a809a785161"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sanjarkola-collab/cloudstream-turkce-dist/main/plugins/CizgiMaxProvider.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "CizgiMaxProvider",
+    "internalName": "CizgiMaxProvider",
+    "authors": [
+      "sanjarkola",
+      "BTcozum",
+      "keyiflerolsun"
+    ],
+    "description": "[ÇizgiMax | Türkçe Çizgi Dizi] 700'den fazla nostaljik ve güncel çizgi dizi & animasyon serisi donmadan full HD Türkçe dublaj ile.",
+    "fileSize": 132588,
+    "repositoryUrl": "https://github.com/sanjarkola-collab/cloudstream-turkce-dist",
+    "language": "tr",
+    "tvTypes": [
+      "Cartoon"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=cizgimax.online&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-7a6b6885ee72a136aaab8e14caf30ff3774374e5d47e55af0780556a2ffa6b88"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/CizgiPortal.cs3",
@@ -1293,10 +1315,10 @@
   },
   {
     "iconUrl": "https://dizci.net/icon1.png",
-    "fileHash": "sha256-bfe4be68ae391760a67b16a86aa9a0f2da2cb425812389f26591927d3aa642d6",
+    "fileHash": "sha256-4e4b495a4a1cb8214a22b994a5664c118212cfe0f6a3706544170fb8595811ba",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/Bymesut1/Kartaloglu-cs",
-    "fileSize": 23167,
+    "fileSize": 47431,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1306,7 +1328,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "Dizci",
     "description": "Dızcı - Türkçe dublaj ve altyazılı film/dizi",
     "url": "https://raw.githubusercontent.com/Bymesut1/Kartaloglu-cs/builds/Dizci.cs3",
@@ -1831,25 +1853,24 @@
     "fileHash": "sha256-f59cf16fb13c420e69b3bcef50212ac63334b308ebd6efde8859e8fad3b4267c"
   },
   {
-    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/Dizilla_v98.cs3",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/FeroxxKekik_Dizilla_v98.cs3",
     "status": 1,
     "version": 98,
     "name": "Dizilla",
     "internalName": "Dizilla",
     "authors": [
-      "keyiflerolsun",
-      "Dr.Octagon"
+      "keyiflerolsun"
     ],
     "description": "Dizilla tüm yabancı dizileri ücretsiz olarak Türkçe Dublaj ve altyazılı seçenekleri ile 1080P kalite izleyebileceğiniz yeni nesil yabancı dizi izleme siteniz.",
-    "fileSize": 59347,
-    "repositoryUrl": "https://github.com/dr-octagon/Cloudstream-BronzeCloud",
+    "fileSize": 35951,
+    "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
     "language": "tr",
     "tvTypes": [
       "TvSeries"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=dizilla.club&sz=%size%",
+    "iconUrl": "https://dizilla.now/favicon.ico",
     "apiVersion": 1,
-    "fileHash": "sha256-f1c84740d7d604d43799fc624d7cb4e215a9581f6e2222d32e1f905ffd4829ce"
+    "fileHash": "sha256-90c83dabcc7721f82b09af6ca9342f7a213dfacea64b07bbb45c9908f04e6adf"
   },
   {
     "url": "https://raw.githubusercontent.com/sanjarkola-collab/cloudstream-turkce-dist/main/plugins/DizillaProvider.cs3",
@@ -1915,25 +1936,24 @@
     "name": "Dizimanya"
   },
   {
-    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/DiziMom_v64.cs3",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/FeroxxKekik_DiziMom_v64.cs3",
     "status": 1,
     "version": 64,
     "name": "DiziMom",
     "internalName": "DiziMom",
     "authors": [
-      "keyiflerolsun",
-      "Dr.Octagon"
+      "keyiflerolsun"
     ],
     "description": "Binlerce yerli yabancı dizi arşivi, tüm sezonlar, kesintisiz bölümler. Sadece dizi izle, Dizimom heryerde seninle!",
-    "fileSize": 40539,
-    "repositoryUrl": "https://github.com/dr-octagon/Cloudstream-BronzeCloud",
+    "fileSize": 34839,
+    "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
     "language": "tr",
     "tvTypes": [
       "TvSeries"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=www.dizimom.diy&sz=%size%",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=www.dizimom.plus&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-6837a55226cbcfe9190664a9ede25f5437efbbf88568ae58ab99eac5bbf38e43"
+    "fileHash": "sha256-95ca49def313d96c75ff8f8ff7882a669e74c91e14f1bdcfa347d4e36c42f3f9"
   },
   {
     "url": "https://raw.githubusercontent.com/sanjarkola-collab/cloudstream-turkce-dist/main/plugins/DiziMomProvider.cs3",
@@ -2739,6 +2759,27 @@
     "name": "Filmizletv"
   },
   {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=filmizleyim.com&sz=%size%",
+    "fileHash": "sha256-e9bc9e276a12d91e64681ac54ab540e2769b27b79b7324dbbf792d1752fb9916",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Bymesut1/Kartaloglu-cs",
+    "fileSize": 33312,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Kartaloglu"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 3,
+    "internalName": "FilmIzleyim",
+    "description": "Filmizleyim.com film ve dizi eklentisi (TMDB destekli)",
+    "url": "https://raw.githubusercontent.com/Bymesut1/Kartaloglu-cs/builds/FilmIzleyim.cs3",
+    "name": "FilmIzleyim"
+  },
+  {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/filmizyon.png",
     "fileHash": "sha256-24cafff42fafb984af98e92f5b3d00e80ed3f438e4efe766d406be126153a1db",
     "apiVersion": 1,
@@ -2801,6 +2842,26 @@
     "description": "Filmkovası — Türkçe dublaj & altyazılı film arşivi",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmKovasi.cs3",
     "name": "FilmKovasi"
+  },
+  {
+    "iconUrl": "https://filmkutusu.com/favicon.ico",
+    "fileHash": "sha256-b2d1168772af2aa703f2520163d1ac368926e736278ec33ae80cb7732f21994f",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Kayracs3/Kayra",
+    "fileSize": 22466,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Kayracs3"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 1,
+    "internalName": "FilmKutusu",
+    "description": "FilmKutusu film arşivi, arama ve film bilgileri",
+    "url": "https://raw.githubusercontent.com/Kayracs3/Kayra/builds/FilmKutusu.cs3",
+    "name": "FilmKutusu"
   },
   {
     "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/FilmMakinesi_v74.cs3",
@@ -5478,7 +5539,7 @@
     ],
     "iconUrl": "https://rectv.org.tr/wp-content/uploads/2024/11/rectv-modified.webp",
     "apiVersion": 1,
-    "fileHash": "sha256-75ff9c5c4a8472245d57eccb30294549837fc8b8fa45a1379bb1f007e2add824"
+    "fileHash": "sha256-63509f2b62cdf3c0898d3c4b6f32290ea317bf012575d29fb5041bc3931aeb5d"
   },
   {
     "iconUrl": "https://rectv.org.tr/wp-content/uploads/2024/11/rectv-modified.webp",
@@ -6102,24 +6163,24 @@
     "fileHash": "sha256-917fec572c32daf5ac0b94b1f2fda9e5a4bb8ea56efcf905846afcc57cd79762"
   },
   {
-    "iconUrl": "https://raw.githubusercontent.com/PobloMert/PobloStream/master/assets/ikonlar/SporTV.png",
-    "fileHash": "sha256-f3627f674b840141622fc76ae5cc7f9e91a11d727246f352e066eabc1752731a",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/PobloMert/PobloStream",
-    "fileSize": 88247,
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/BTVault_SporTV_v2.cs3",
     "status": 1,
-    "language": "tr",
+    "version": 2,
+    "name": "SporTV",
+    "internalName": "SporTV",
     "authors": [
-      "Ahmet"
+      "BTcozum"
     ],
+    "description": "SporTV - Canli spor kanallari (TRT Spor, beIN Sports, Eurosport, NBA TV ve daha fazlasi)",
+    "fileSize": 13715,
+    "repositoryUrl": "https://github.com/baristomruk-max/BTVault",
+    "language": "tr",
     "tvTypes": [
       "Live"
     ],
-    "version": 4,
-    "internalName": "SporTV",
-    "description": "Spor kanallarının kendi sitelerinden ücretsiz yayınladığı canlı yayınlar: TRT Spor, TRT Spor Yıldız, A Spor, HT Spor, TRT 1, TV8, TJK TV, TAY TV. Kanal listesi depodaki JSON'dan okunur. Son değişiklik (28.11.2026): TRT 1 (milli maçlar) ve TV8 (Avrupa kupası maçları) eklendi; \"Maç Yayınlayan Kanallar\" grubu.",
-    "url": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/SporTV.cs3",
-    "name": "SporTV"
+    "iconUrl": "https://www.google.com/s2/favicons?domain=trtspor.com.tr&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-c18a5b7cdc05e67eaaa312e6bbb63ba9ced6eb329f1554960b7b64b6184f999b"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/StardustTV.cs3",
@@ -6203,26 +6264,6 @@
     "fileHash": "sha256-1580e234f1abc0085041633e9be89d6cc93982741f497074e6370380bf59328f",
     "filesize": 149897,
     "hash": "1580e234f1abc0085041633e9be89d6cc93982741f497074e6370380bf59328f"
-  },
-  {
-    "name": "Streamed",
-    "internalName": "Streamed",
-    "version": 3,
-    "description": "ğŸŸ¢ Kaynak: Streamed â€¢ @Kraptor123 | @kekikanime Â· Futbol, Basketbol, Tenis, Kriket, DÃ¶vÃ¼ÅŸ ve daha fazlasÄ±.",
-    "authors": [
-      "Wiojelt"
-    ],
-    "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "url": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/spor/Streamed.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/spor/icons/Streamed.png",
-    "tvTypes": [
-      "Live"
-    ],
-    "language": "tr",
-    "status": 1,
-    "fileSize": 169440,
-    "fileHash": "sha256-779e29401bfa0617bce8094d3ab5dfff85dfea354e79d88a70e24ed9fa4614b0",
-    "apiVersion": 1
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/streamimdb.png",
@@ -7768,5 +7809,23 @@
     "description": "ZipFilmizle Türkçe dublaj ve altyazılı film arşivi",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/ZipFilmizle.cs3",
     "name": "ZipFilmizle"
+  },
+  {
+    "name": "ZLive Spor",
+    "internalName": "ZLive",
+    "version": 1,
+    "tvTypes": [
+      "Live"
+    ],
+    "lang": "tr",
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/assets/zlive.png",
+    "description": "ZLive Spor · Canlı spor ve dünya kanalları (beIN Sports, TRT, Sky Sports, DAZN).",
+    "authors": [
+      "Wiojelt"
+    ],
+    "status": 1,
+    "fileSize": 155998,
+    "fileHash": "sha256-8c16b26fdfd602f26b559f4ea62d3a30e80cd6aefaf937a593008eeaccb0c3cc",
+    "url": "https://raw.githubusercontent.com/Wiojelt/test/builds/ZLive.cs3?v=8c16b26fdfd6"
   }
 ]
