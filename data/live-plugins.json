@@ -1699,23 +1699,5 @@
     "fileHash": "sha256-390973708658c0debebe7f76d6d7f6be3b788dc57d4d2ef18789aa45b71dfd63",
     "filesize": 219051,
     "hash": "390973708658c0debebe7f76d6d7f6be3b788dc57d4d2ef18789aa45b71dfd63"
-  },
-  {
-    "name": "ZLive Spor",
-    "internalName": "ZLive",
-    "version": 1,
-    "tvTypes": [
-      "Live"
-    ],
-    "lang": "tr",
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/assets/zlive.png",
-    "description": "ZLive Spor · Canlı spor ve dünya kanalları (beIN Sports, TRT, Sky Sports, DAZN).",
-    "authors": [
-      "Wiojelt"
-    ],
-    "status": 1,
-    "fileSize": 155998,
-    "fileHash": "sha256-8c16b26fdfd602f26b559f4ea62d3a30e80cd6aefaf937a593008eeaccb0c3cc",
-    "url": "https://raw.githubusercontent.com/Wiojelt/test/builds/ZLive.cs3?v=8c16b26fdfd6"
   }
 ]
