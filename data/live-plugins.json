@@ -209,10 +209,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-d2f61a2a2e4f1326db1005865e242c998d3657d0d556fdb7830d0e230a05fd00",
+    "fileHash": "sha256-2e0ecae421b58e2be584f477c81592fd501d2fe48f7447dda91ccc8e5c90e959",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 282729,
+    "fileSize": 296852,
     "status": 1,
     "language": "tr",
     "authors": [
