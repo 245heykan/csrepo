@@ -210,9 +210,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-082a76c5901d9427e2bc549fb034ac1fefe413eaf0229d7747f0655de5ac922a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 296852,
+    "fileSize": 299106,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -221,33 +222,31 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 24,
+    "version": 25,
     "internalName": "CanliTV",
-    "description": "🟢 [TR Doğrudan Açık: https://canli.edessatv.com] CanliTV — Türkçe canlı TV: seçilmiş HLS kanalları, iptv-org Türkiye listesi ve canlı yayın akışları",
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/CanliTV.cs3?v=24_2e0ecae4",
-    "name": "CanliTV",
-    "fileHash": "sha256-2e0ecae421b58e2be584f477c81592fd501d2fe48f7447dda91ccc8e5c90e959"
+    "description": "CanliTV — Türkçe canlı TV: seçilmiş HLS kanalları, iptv-org Türkiye listesi ve canlı yayın akışları",
+    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/CanliTV.cs3",
+    "name": "CanliTV"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/Catcast.cs3?v=5a332e04a042",
-    "status": 3,
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/Catcast.cs3",
+    "status": 1,
     "version": 3,
-    "name": "Catcast TV",
+    "name": "Catcast",
     "internalName": "Catcast",
     "authors": [
       "Wiojelt"
     ],
     "description": "Catcast TV · Sadece Türkçe Canlı Kanallar (Ulusal, Haber, Sinema, Dizi, Spor, Müzik, Çocuk, Belgesel)",
-    "fileSize": 123479,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
+    "fileSize": 129464,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
     "language": "tr",
     "tvTypes": [
       "Live"
     ],
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/assets/catcast.png",
     "apiVersion": 1,
-    "fileHash": "sha256-5a332e04a042d061baf516bc240e945cb3e93953653d95b48e5a557a317c9684",
-    "hash": "5a332e04a042d061baf516bc240e945cb3e93953653d95b48e5a557a317c9684"
+    "fileHash": "sha256-402ec976101d70a8c89f9e0bd2407e99342ad3da18590675ce2202480d965253"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/Crex.cs3?v=1d9ba5e74323",
@@ -1039,7 +1038,7 @@
     ],
     "iconUrl": "https://rectv.org.tr/wp-content/uploads/2024/11/rectv-modified.webp",
     "apiVersion": 1,
-    "fileHash": "sha256-261f65740133fe96501de00b73b663ea84f29da2050d3f113467e984b7b27b79"
+    "fileHash": "sha256-e3d9ad34b270405ba3d440948f85691852041c8003b606db74510589c0a37beb"
   },
   {
     "iconUrl": "https://rectv.org.tr/wp-content/uploads/2024/11/rectv-modified.webp",
@@ -1124,28 +1123,6 @@
     "description": "Türkiye Canlı Spor Paketi (Süper Lig, beIN SPORTS, S Sport, Tivibu, Spor Smart, Exxen, Tabii, Ulusal & Kulüp Kanalları)",
     "url": "https://raw.githubusercontent.com/miskin1702/aslan-pub/main/SporPaketi.cs3",
     "name": "SporPaketi"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/SportsReplay.cs3",
-    "status": 1,
-    "version": 2,
-    "name": "SportsReplay",
-    "internalName": "SportsReplay",
-    "authors": [
-      "Wiojelt"
-    ],
-    "description": "Sports Replay · Formula 1, MotoGP, Futbol, NFL ve Spor Arşivi maç ve yarış tekrarları.",
-    "fileSize": 145474,
-    "repositoryUrl": "https://github.com/Wiojelt/test",
-    "language": "tr",
-    "tvTypes": [
-      "Live",
-      "TvSeries",
-      "Movie"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/sports.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-917fec572c32daf5ac0b94b1f2fda9e5a4bb8ea56efcf905846afcc57cd79762"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/PobloMert/PobloStream/master/assets/ikonlar/SporTV.png",
