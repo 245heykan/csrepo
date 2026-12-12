@@ -1037,7 +1037,7 @@
     ],
     "iconUrl": "https://rectv.org.tr/wp-content/uploads/2024/11/rectv-modified.webp",
     "apiVersion": 1,
-    "fileHash": "sha256-986c09404e1210a335edb07e6f104a0a20a1d3be46f695918dedd41e2499d77d"
+    "fileHash": "sha256-cd238f384a390bf7cb2c8adace5ec4a1dae56fedb968809b3d24fdf6d2f58e99"
   },
   {
     "iconUrl": "https://rectv.org.tr/wp-content/uploads/2024/11/rectv-modified.webp",
@@ -1147,10 +1147,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/PobloMert/PobloStream/master/assets/ikonlar/SporTV.png",
-    "fileHash": "sha256-c0fd281276fdf1b500a3aa8a9de490a550dd76da376c685c1d4f124226c8a1c7",
+    "fileHash": "sha256-aa79a992cb82760e08c325b97dbe0628da4121b7caff9c2f8b525814fe49ebb1",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/PobloMert/PobloStream",
-    "fileSize": 90465,
+    "fileSize": 94099,
     "status": 1,
     "language": "tr",
     "authors": [
