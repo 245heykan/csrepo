@@ -193,7 +193,7 @@
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 317341,
+    "fileSize": 317368,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -202,19 +202,19 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 31,
+    "version": 34,
     "internalName": "CanliTV",
     "description": "🟢 [TR Doğrudan Açık: https://canli.edessatv.com] Türkiye canlı TV kanalları.",
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/CanliTV.cs3?v=31_4023aa39",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/CanliTV.cs3?v=34_0bc2e8e2",
     "name": "CanliTV",
-    "fileHash": "sha256-4023aa3919a08f8637af8c93ba044fb0e4a33cae4b59b55430e6af2ca71853da"
+    "fileHash": "sha256-0bc2e8e22478a0a89abcadc5988dd0c651d2a1dd0315fdf352b1ea78e97eb791"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=canlitv.diy&sz=128",
-    "fileHash": "sha256-1d8f91bf002cb08589ef3570651e4f8eb1461a078aa40313fb785a302673cf67",
+    "fileHash": "sha256-91048a29b4b01c02b0018cf1452e32b0e24e92c6db1df38051698aac3f08831f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/nojen-tv/pevek-deneme",
-    "fileSize": 298350,
+    "fileSize": 315483,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -223,7 +223,7 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 24001,
+    "version": 26001,
     "internalName": "CanlitvCom",
     "description": "Canlitv.com (canlitv.diy) — Pêvek ile üretildi · Pêvek ile yapılmıştır",
     "url": "https://raw.githubusercontent.com/nojen-tv/pevek-deneme/builds/CanlitvCom.cs3",
@@ -231,10 +231,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=amp.tvfrekanslar.com&sz=128",
-    "fileHash": "sha256-8b21b5e3f6f9b64bca42eff2d6eaad7a6b08edf54becd54b5f2b8ff91f2c5515",
+    "fileHash": "sha256-059cff76dd474d9ceba85afdd2a104c9d33bd10584c0f260a42a6a28c0be534c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/nojen-tv/pevek-eklentileri",
-    "fileSize": 297931,
+    "fileSize": 315033,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -243,7 +243,7 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 24001,
+    "version": 26001,
     "internalName": "CanliTVWatch",
     "description": "CanliTV.Watch (amp.tvfrekanslar.com) — Pêvek ile üretildi · Pêvek ile yapılmıştır",
     "url": "https://raw.githubusercontent.com/nojen-tv/pevek-eklentileri/builds/CanliTVWatch.cs3",
@@ -640,27 +640,6 @@
     ]
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/KralSporHD.cs3?v=62c6cd0bd055",
-    "status": 3,
-    "version": 5,
-    "name": "KralSporHD",
-    "internalName": "KralSporHD",
-    "authors": [
-      "Wiojelt"
-    ],
-    "description": "👑 Kaynak: KralSporHD · Emeği için teşekkürler ♥ · @wiojelt",
-    "fileSize": 176010,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSpor",
-    "language": "tr",
-    "tvTypes": [
-      "Live"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/KralSporHD.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-62c6cd0bd05570fa39c84f529de619ac61fe2b2d7fab83603311ab4af35ebb29",
-    "hash": "62c6cd0bd05570fa39c84f529de619ac61fe2b2d7fab83603311ab4af35ebb29"
-  },
-  {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/LeoTV.cs3?v=dbce2939ae71",
     "status": 3,
     "version": 2,
@@ -724,26 +703,6 @@
     "apiVersion": 1,
     "fileHash": "sha256-be1fa09cd281b1f0187b084daa3da4a0c9b881679043c9865eba081d71c88437",
     "hash": "be1fa09cd281b1f0187b084daa3da4a0c9b881679043c9865eba081d71c88437"
-  },
-  {
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/MahsunSports.cs3?v=25e1f1d1f863",
-    "status": 3,
-    "version": 10,
-    "name": "MahsunSports",
-    "internalName": "MahsunSports",
-    "authors": [
-      "Wiojelt"
-    ],
-    "description": "ğŸŸ¢ Kaynak: MahsunSports Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â· @wiojelt",
-    "fileSize": 178888,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "language": "tr",
-    "tvTypes": [
-      "Live"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/MahsunSports.jpg",
-    "apiVersion": 1,
-    "fileHash": "sha256-25e1f1d1f863015e5c530db2be18148158281e4663e845bc46eea7be0306ded6"
   },
   {
     "name": "Matchora Live",
@@ -973,30 +932,6 @@
     "url": "https://raw.githubusercontent.com/Wiojelt/test/builds/OnDemand.cs3?v=1c33d5cb777c"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=4kdizi.com&sz=128",
-    "fileHash": "sha256-56b4e6c8b0cf013160102e85e4a9b3786b414bb60de753e2d44ba09a26ecaa5b",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/sevgisizufuk/pevek-eklentileri",
-    "fileSize": 132378,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "sevgisizufuk"
-    ],
-    "tvTypes": [
-      "Movie",
-      "Anime",
-      "TvSeries",
-      "Documentary",
-      "Live"
-    ],
-    "version": 12008,
-    "internalName": "P4kDizi",
-    "description": "4kDizi (4kdizi.com) — Pêvek ile üretildi",
-    "url": "https://raw.githubusercontent.com/sevgisizufuk/pevek-eklentileri/builds/P4kDizi.cs3",
-    "name": "P4kDizi"
-  },
-  {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/PatronHD.cs3?v=ee04166393f2",
     "status": 3,
     "version": 17,
@@ -1105,7 +1040,7 @@
     ],
     "iconUrl": "https://rectv.org.tr/wp-content/uploads/2024/11/rectv-modified.webp",
     "apiVersion": 1,
-    "fileHash": "sha256-eb34a7512924bf4f6fabab3d947f375fc2b75ef28338619f650d244dad2bbc18"
+    "fileHash": "sha256-dc806762165bff1111d63b612aa61d501f4b7d105a7e3fd1d67088d2a509d350"
   },
   {
     "iconUrl": "https://rectv.org.tr/wp-content/uploads/2024/11/rectv-modified.webp",
@@ -1618,10 +1553,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=tv.vin&sz=128",
-    "fileHash": "sha256-60cf63e4f96ac291f453456a38b5debc50041c46b559f29dc895025ddf26025f",
+    "fileHash": "sha256-55125263b01d6c47d742a925ad0d2bd10bd420a19b163a17ae79775af51e7149",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/nojen-tv/pevek-deneme",
-    "fileSize": 297788,
+    "fileSize": 314906,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1630,7 +1565,7 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 24001,
+    "version": 26001,
     "internalName": "TvVin",
     "description": "tv.vin (tv.vin) — Pêvek ile üretildi · Pêvek ile yapılmıştır",
     "url": "https://raw.githubusercontent.com/nojen-tv/pevek-deneme/builds/TvVin.cs3",
@@ -1696,6 +1631,26 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=iptv-org.github.io&sz=%size%",
     "apiVersion": 1,
     "fileHash": "sha256-3ac42de28edf9d6c53b9ddb81d27b418be04ba2eee1e9f14a978076e7c3cd20e"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=file.garden&sz=128",
+    "fileHash": "sha256-ad929c10ebe4cd68d6c19752e5142dfafcbe87c1e60242c9c7ed58fc58c4aba9",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yavuzcan441/pevek-eklentileri",
+    "fileSize": 291422,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "yavuzcan441"
+    ],
+    "tvTypes": [
+      "Live"
+    ],
+    "version": 23001,
+    "internalName": "WatchedDeaTHLesSIptv",
+    "description": "Watched DeaTHLesS Iptv (file.garden) — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+    "url": "https://raw.githubusercontent.com/yavuzcan441/pevek-eklentileri/builds/WatchedDeaTHLesSIptv.cs3",
+    "name": "WatchedDeaTHLesSIptv"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/WioSpor.cs3?v=e4302eff29c9",
