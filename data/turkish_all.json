@@ -13,7 +13,7 @@
         "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/plugins.json",
         "reachable": true,
         "count": 139,
-        "updated_at": "2026-12-15T07:51:51Z",
+        "updated_at": "2026-12-16T04:44:34Z",
         "source_repository": "F0Rextasy/bigbullapp-cs",
         "languages": {
           "tr": 139
@@ -36,16 +36,17 @@
     "plugin_source_repositories": [
       "F0Rextasy/bigbullapp-cs"
     ],
-    "last_repo_push": "2026-12-15T07:52:37Z",
+    "last_repo_push": "2026-12-16T04:45:14Z",
     "last_manifest_update": "2026-11-28T16:50:01Z",
-    "last_plugins_update": "2026-12-15T07:51:51Z",
+    "last_plugins_update": "2026-12-16T04:44:34Z",
     "discovered_by": [
+      "code-search:filename:repo.json \"pluginLists\" \"Türkçe\"",
       "owner-expand:F0Rextasy",
       "registry",
       "repo-search:cloudstream Turkish in:name,description",
       "repo-search:cloudstream Türkçe in:name,description"
     ],
-    "checked_at": "2026-12-15T09:44:28Z",
+    "checked_at": "2026-12-16T05:42:31Z",
     "turkish": {
       "is_turkish": true,
       "score": 215,
@@ -77,7 +78,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 139,
-        "freshness_days": 0.1,
+        "freshness_days": 0.0,
         "github_stars": 39,
         "github_forks": 3,
         "fork": false,
@@ -116,7 +117,7 @@
     "plugin_count": 118,
     "declared_down_count": 0,
     "declared_status_count": 118,
-    "github_stars": 40,
+    "github_stars": 39,
     "github_forks": 4,
     "status": "active",
     "archived": false,
@@ -126,15 +127,16 @@
     "plugin_source_repositories": [
       "Wiojelt/TurkSinema"
     ],
-    "last_repo_push": "2026-12-15T08:27:23Z",
+    "last_repo_push": "2026-12-15T23:28:27Z",
     "last_manifest_update": "2026-12-09T19:45:02Z",
     "last_plugins_update": "2026-12-15T08:27:22Z",
     "discovered_by": [
+      "code-search:filename:repo.json \"pluginLists\" \"Türkçe\"",
       "owner-expand:Wiojelt",
       "registry",
       "seed"
     ],
-    "checked_at": "2026-12-15T09:44:41Z",
+    "checked_at": "2026-12-16T05:42:43Z",
     "turkish": {
       "is_turkish": true,
       "score": 380,
@@ -153,22 +155,22 @@
     "short_addresses": [
       "!turksinema"
     ],
-    "repo_score": 94.7,
+    "repo_score": 94.6,
     "repo_score_details": {
-      "score": 94.7,
+      "score": 94.6,
       "components": {
         "declared_health": 30.0,
         "freshness": 25.0,
         "originality": 15.0,
-        "github_popularity": 10.1,
+        "github_popularity": 10.0,
         "coverage": 10.0,
         "turkish_focus": 4.6
       },
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 118,
-        "freshness_days": 0.1,
-        "github_stars": 40,
+        "freshness_days": 0.3,
+        "github_stars": 39,
         "github_forks": 4,
         "fork": false,
         "self_contained": true
@@ -214,7 +216,7 @@
     "plugin_source_repositories": [
       "Wiojelt/TurkSpor"
     ],
-    "last_repo_push": "2026-12-14T19:50:34Z",
+    "last_repo_push": "2026-12-15T23:28:14Z",
     "last_manifest_update": "2026-12-05T21:00:29Z",
     "last_plugins_update": "2026-12-14T19:50:32Z",
     "discovered_by": [
@@ -222,7 +224,7 @@
       "registry",
       "seed"
     ],
-    "checked_at": "2026-12-15T09:44:41Z",
+    "checked_at": "2026-12-16T05:42:43Z",
     "turkish": {
       "is_turkish": true,
       "score": 375,
@@ -255,7 +257,7 @@
       "metrics": {
         "declared_down_count": 1,
         "plugin_count": 46,
-        "freshness_days": 0.6,
+        "freshness_days": 0.3,
         "github_stars": 34,
         "github_forks": 1,
         "fork": false,
@@ -305,12 +307,13 @@
     "last_manifest_update": "2026-11-14T19:47:54Z",
     "last_plugins_update": "2026-12-14T19:51:35Z",
     "discovered_by": [
+      "code-search:filename:repo.json \"pluginLists\" \"Türkçe\"",
       "owner-expand:Wiojelt",
       "registry",
       "repo-search:cloudstream Türkçe in:name,description",
       "seed"
     ],
-    "checked_at": "2026-12-15T09:44:44Z",
+    "checked_at": "2026-12-16T05:42:46Z",
     "turkish": {
       "is_turkish": true,
       "score": 390,
@@ -344,9 +347,101 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 43,
-        "freshness_days": 0.6,
+        "freshness_days": 1.4,
         "github_stars": 15,
         "github_forks": 0,
+        "fork": false,
+        "self_contained": true
+      }
+    }
+  },
+  {
+    "name": "MRC - CloudStream Türkçe Eklenti Deposu",
+    "description": "CloudStream 3 için Türkçe dizi, film ve anime eklentileri.",
+    "icon_url": null,
+    "repository": "lepotane/MRC-builds",
+    "repository_url": "https://github.com/lepotane/MRC-builds",
+    "repo_url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
+    "manifest_branch": "builds",
+    "manifest_version": 1,
+    "plugin_lists": [
+      {
+        "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/plugins.json",
+        "reachable": true,
+        "count": 73,
+        "updated_at": "2026-12-16T05:20:18Z",
+        "source_repository": "lepotane/MRC-builds",
+        "languages": {
+          "en": 5,
+          "it": 1,
+          "mx": 2,
+          "tr": 65
+        },
+        "turkish_language_count": 65,
+        "declared_down_count": 6,
+        "declared_status_count": 73
+      }
+    ],
+    "plugin_count": 73,
+    "declared_down_count": 6,
+    "declared_status_count": 73,
+    "github_stars": 18,
+    "github_forks": 1,
+    "status": "active",
+    "archived": false,
+    "fork": false,
+    "parent": null,
+    "self_contained": true,
+    "plugin_source_repositories": [
+      "lepotane/MRC-builds"
+    ],
+    "last_repo_push": "2026-12-16T05:20:19Z",
+    "last_manifest_update": "2026-10-22T10:48:00Z",
+    "last_plugins_update": "2026-12-16T05:20:18Z",
+    "discovered_by": [
+      "code-search:filename:repo.json \"pluginLists\" \"Türkçe\"",
+      "owner-expand:lepotane",
+      "registry",
+      "repo-search:cloudstream Türkçe in:name,description",
+      "seed"
+    ],
+    "checked_at": "2026-12-16T05:43:18Z",
+    "turkish": {
+      "is_turkish": true,
+      "score": 355,
+      "tr_language_count": 65,
+      "language_total": 73,
+      "tr_share": 0.8904,
+      "reasons": [
+        "trusted-seed",
+        "trusted-turkish-owner",
+        "plugins-language-tr:65/73",
+        "explicit-turkish-repo:türk,türkçe",
+        "turkish-content-markers:belgesel,cizgi,dizi,dizipal,eklenti,izle,türk,yayın",
+        "turkish-search-hit"
+      ]
+    },
+    "short_addresses": [
+      "https://tinyurl.com/mrc-cs",
+      "!mrc-cs"
+    ],
+    "repo_score": 89.3,
+    "repo_score_details": {
+      "score": 89.3,
+      "components": {
+        "declared_health": 27.5,
+        "freshness": 25.0,
+        "originality": 15.0,
+        "github_popularity": 7.3,
+        "coverage": 10.0,
+        "turkish_focus": 4.5
+      },
+      "metrics": {
+        "declared_down_count": 6,
+        "plugin_count": 73,
+        "freshness_days": 0.0,
+        "github_stars": 18,
+        "github_forks": 1,
         "fork": false,
         "self_contained": true
       }
@@ -390,7 +485,7 @@
     "plugin_source_repositories": [
       "feroxx/Kekik-cloudstream"
     ],
-    "last_repo_push": "2026-12-15T06:33:46Z",
+    "last_repo_push": "2026-12-16T04:16:27Z",
     "last_manifest_update": "2026-12-12T21:02:10Z",
     "last_plugins_update": "2026-12-12T21:02:10Z",
     "discovered_by": [
@@ -398,7 +493,7 @@
       "registry",
       "seed"
     ],
-    "checked_at": "2026-12-15T09:45:16Z",
+    "checked_at": "2026-12-16T05:43:12Z",
     "turkish": {
       "is_turkish": true,
       "score": 375,
@@ -451,7 +546,7 @@
         "url": "https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/plugins.json?t=1796504452",
         "reachable": true,
         "count": 29,
-        "updated_at": "2026-12-14T19:52:20Z",
+        "updated_at": "2026-12-15T13:23:04Z",
         "source_repository": "Wiojelt/WioSpor",
         "languages": {
           "en": 2,
@@ -475,15 +570,15 @@
     "plugin_source_repositories": [
       "Wiojelt/WioSpor"
     ],
-    "last_repo_push": "2026-12-14T19:52:23Z",
+    "last_repo_push": "2026-12-15T13:23:05Z",
     "last_manifest_update": "2026-12-05T21:00:52Z",
-    "last_plugins_update": "2026-12-14T19:52:20Z",
+    "last_plugins_update": "2026-12-15T13:23:04Z",
     "discovered_by": [
       "owner-expand:Wiojelt",
       "registry",
       "seed"
     ],
-    "checked_at": "2026-12-15T09:44:45Z",
+    "checked_at": "2026-12-16T05:42:46Z",
     "turkish": {
       "is_turkish": true,
       "score": 307,
@@ -515,7 +610,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 29,
-        "freshness_days": 0.6,
+        "freshness_days": 0.7,
         "github_stars": 29,
         "github_forks": 1,
         "fork": false,
@@ -561,14 +656,14 @@
     "plugin_source_repositories": [
       "aytzey/cs-kraptor"
     ],
-    "last_repo_push": "2026-12-11T15:05:47Z",
+    "last_repo_push": "2026-12-15T13:56:47Z",
     "last_manifest_update": "2026-08-25T18:58:00Z",
     "last_plugins_update": "2026-11-24T22:40:40Z",
     "discovered_by": [
       "owner-expand:aytzey",
       "registry"
     ],
-    "checked_at": "2026-12-15T09:45:00Z",
+    "checked_at": "2026-12-16T05:42:59Z",
     "turkish": {
       "is_turkish": true,
       "score": 150,
@@ -597,7 +692,7 @@
       "metrics": {
         "declared_down_count": 2,
         "plugin_count": 48,
-        "freshness_days": 3.8,
+        "freshness_days": 0.7,
         "github_stars": 4,
         "github_forks": 2,
         "fork": false,
@@ -619,7 +714,7 @@
         "url": "https://raw.githubusercontent.com/BLaCKSNaKe-ops/blacksnake-cloudstream/main/plugins-tr.json",
         "reachable": true,
         "count": 329,
-        "updated_at": "2026-12-15T08:11:32Z",
+        "updated_at": "2026-12-16T01:25:49Z",
         "source_repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
         "languages": {
           "tr": 329
@@ -642,16 +737,16 @@
     "plugin_source_repositories": [
       "BLaCKSNaKe-ops/blacksnake-cloudstream"
     ],
-    "last_repo_push": "2026-12-15T08:12:00Z",
+    "last_repo_push": "2026-12-16T01:26:04Z",
     "last_manifest_update": "2026-12-13T13:52:00Z",
-    "last_plugins_update": "2026-12-15T08:11:32Z",
+    "last_plugins_update": "2026-12-16T01:25:49Z",
     "discovered_by": [
       "owner-expand:BLaCKSNaKe-ops",
       "registry",
       "repo-search:cloudstream Türkçe in:name,description",
       "repo-search:cloudstream eklenti in:name,description"
     ],
-    "checked_at": "2026-12-15T09:44:22Z",
+    "checked_at": "2026-12-16T05:42:25Z",
     "turkish": {
       "is_turkish": true,
       "score": 220,
@@ -680,7 +775,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 329,
-        "freshness_days": 0.1,
+        "freshness_days": 0.2,
         "github_stars": 1,
         "github_forks": 0,
         "fork": false,
@@ -702,7 +797,7 @@
         "url": "https://raw.githubusercontent.com/neoser1984/neowatch/builds/plugins.json",
         "reachable": true,
         "count": 37,
-        "updated_at": "2026-11-30T18:47:08Z",
+        "updated_at": "2026-12-15T20:50:41Z",
         "source_repository": "neoser1984/neowatch",
         "languages": {
           "en": 2,
@@ -727,15 +822,16 @@
     "plugin_source_repositories": [
       "neoser1984/neowatch"
     ],
-    "last_repo_push": "2026-12-15T06:34:31Z",
+    "last_repo_push": "2026-12-16T04:16:41Z",
     "last_manifest_update": "2026-10-03T19:47:16Z",
-    "last_plugins_update": "2026-11-30T18:47:08Z",
+    "last_plugins_update": "2026-12-15T20:50:41Z",
     "discovered_by": [
+      "code-search:filename:repo.json \"pluginLists\" \"Türkçe\"",
       "owner-expand:neoser1984",
       "registry",
       "repo-search:cloudstream Türkçe in:name,description"
     ],
-    "checked_at": "2026-12-15T09:45:29Z",
+    "checked_at": "2026-12-16T05:43:23Z",
     "turkish": {
       "is_turkish": true,
       "score": 214,
@@ -814,9 +910,10 @@
     "last_manifest_update": "2026-10-09T12:01:40Z",
     "last_plugins_update": "2026-12-13T04:40:04Z",
     "discovered_by": [
+      "code-search:filename:repo.json \"pluginLists\" \"Türkçe\"",
       "registry"
     ],
-    "checked_at": "2026-12-15T09:44:34Z",
+    "checked_at": "2026-12-16T05:42:35Z",
     "turkish": {
       "is_turkish": true,
       "score": 210,
@@ -844,7 +941,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 43,
-        "freshness_days": 2.2,
+        "freshness_days": 3.0,
         "github_stars": 2,
         "github_forks": 0,
         "fork": false,
@@ -899,7 +996,7 @@
       "repo-search:cloudstream Turkish in:name,description",
       "seed"
     ],
-    "checked_at": "2026-12-15T09:44:27Z",
+    "checked_at": "2026-12-16T05:42:30Z",
     "turkish": {
       "is_turkish": true,
       "score": 337,
@@ -930,7 +1027,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 25,
-        "freshness_days": 4.6,
+        "freshness_days": 5.5,
         "github_stars": 8,
         "github_forks": 2,
         "fork": false,
@@ -951,20 +1048,20 @@
       {
         "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/plugins.json",
         "reachable": true,
-        "count": 112,
-        "updated_at": "2026-12-15T09:15:36Z",
+        "count": 111,
+        "updated_at": "2026-12-16T05:27:53Z",
         "source_repository": "MrKonce/ozel-cs-repom",
         "languages": {
-          "tr": 112
+          "tr": 111
         },
-        "turkish_language_count": 112,
+        "turkish_language_count": 111,
         "declared_down_count": 0,
-        "declared_status_count": 112
+        "declared_status_count": 111
       }
     ],
-    "plugin_count": 112,
+    "plugin_count": 111,
     "declared_down_count": 0,
-    "declared_status_count": 112,
+    "declared_status_count": 111,
     "github_stars": 0,
     "github_forks": 0,
     "status": "active",
@@ -975,21 +1072,22 @@
     "plugin_source_repositories": [
       "MrKonce/ozel-cs-repom"
     ],
-    "last_repo_push": "2026-12-15T09:15:38Z",
+    "last_repo_push": "2026-12-16T05:27:55Z",
     "last_manifest_update": "2026-12-07T17:48:41Z",
-    "last_plugins_update": "2026-12-15T09:15:36Z",
+    "last_plugins_update": "2026-12-16T05:27:53Z",
     "discovered_by": [
+      "code-search:filename:repo.json \"pluginLists\" \"Türkçe\"",
       "registry"
     ],
-    "checked_at": "2026-12-15T09:44:35Z",
+    "checked_at": "2026-12-16T05:42:37Z",
     "turkish": {
       "is_turkish": true,
       "score": 210,
-      "tr_language_count": 112,
-      "language_total": 112,
+      "tr_language_count": 111,
+      "language_total": 111,
       "tr_share": 1.0,
       "reasons": [
-        "plugins-language-tr:112/112",
+        "plugins-language-tr:111/111",
         "explicit-turkish-repo:türk,türkçe",
         "turkish-content-markers:belgesel,cizgi,dizi,dizipal,eklenti,izle,sinema,turk"
       ]
@@ -1008,7 +1106,7 @@
       },
       "metrics": {
         "declared_down_count": 0,
-        "plugin_count": 112,
+        "plugin_count": 111,
         "freshness_days": 0.0,
         "github_stars": 0,
         "github_forks": 0,
@@ -1058,9 +1156,10 @@
     "last_manifest_update": "2026-10-17T20:33:00Z",
     "last_plugins_update": "2026-12-15T01:06:42Z",
     "discovered_by": [
+      "code-search:filename:repo.json \"pluginLists\" \"Türkçe\"",
       "registry"
     ],
-    "checked_at": "2026-12-15T09:44:23Z",
+    "checked_at": "2026-12-16T05:42:27Z",
     "turkish": {
       "is_turkish": true,
       "score": 205,
@@ -1088,100 +1187,9 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 52,
-        "freshness_days": 0.4,
+        "freshness_days": 1.2,
         "github_stars": 0,
         "github_forks": 0,
-        "fork": false,
-        "self_contained": true
-      }
-    }
-  },
-  {
-    "name": "MRC - CloudStream Türkçe Eklenti Deposu",
-    "description": "CloudStream 3 için Türkçe dizi, film ve anime eklentileri.",
-    "icon_url": null,
-    "repository": "lepotane/MRC-builds",
-    "repository_url": "https://github.com/lepotane/MRC-builds",
-    "repo_url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
-    "manifest_branch": "builds",
-    "manifest_version": 1,
-    "plugin_lists": [
-      {
-        "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/plugins.json",
-        "reachable": true,
-        "count": 73,
-        "updated_at": "2026-11-19T22:26:21Z",
-        "source_repository": "lepotane/MRC-builds",
-        "languages": {
-          "en": 5,
-          "it": 1,
-          "mx": 2,
-          "tr": 65
-        },
-        "turkish_language_count": 65,
-        "declared_down_count": 11,
-        "declared_status_count": 73
-      }
-    ],
-    "plugin_count": 73,
-    "declared_down_count": 11,
-    "declared_status_count": 73,
-    "github_stars": 18,
-    "github_forks": 1,
-    "status": "active",
-    "archived": false,
-    "fork": false,
-    "parent": null,
-    "self_contained": true,
-    "plugin_source_repositories": [
-      "lepotane/MRC-builds"
-    ],
-    "last_repo_push": "2026-11-19T22:26:23Z",
-    "last_manifest_update": "2026-10-22T10:48:00Z",
-    "last_plugins_update": "2026-11-19T22:26:21Z",
-    "discovered_by": [
-      "owner-expand:lepotane",
-      "registry",
-      "repo-search:cloudstream Türkçe in:name,description",
-      "seed"
-    ],
-    "checked_at": "2026-12-15T09:45:23Z",
-    "turkish": {
-      "is_turkish": true,
-      "score": 355,
-      "tr_language_count": 65,
-      "language_total": 73,
-      "tr_share": 0.8904,
-      "reasons": [
-        "trusted-seed",
-        "trusted-turkish-owner",
-        "plugins-language-tr:65/73",
-        "explicit-turkish-repo:türk,türkçe",
-        "turkish-content-markers:belgesel,cizgi,dizi,dizipal,eklenti,izle,türk,yayın",
-        "turkish-search-hit"
-      ]
-    },
-    "short_addresses": [
-      "https://tinyurl.com/mrc-cs",
-      "!mrc-cs"
-    ],
-    "repo_score": 84.3,
-    "repo_score_details": {
-      "score": 84.3,
-      "components": {
-        "declared_health": 25.5,
-        "freshness": 22.0,
-        "originality": 15.0,
-        "github_popularity": 7.3,
-        "coverage": 10.0,
-        "turkish_focus": 4.5
-      },
-      "metrics": {
-        "declared_down_count": 11,
-        "plugin_count": 73,
-        "freshness_days": 25.5,
-        "github_stars": 18,
-        "github_forks": 1,
         "fork": false,
         "self_contained": true
       }
@@ -1235,7 +1243,7 @@
       "repo-search:cloudstream eklenti in:name,description",
       "seed"
     ],
-    "checked_at": "2026-12-15T09:44:59Z",
+    "checked_at": "2026-12-16T05:43:00Z",
     "turkish": {
       "is_turkish": true,
       "score": 345,
@@ -1266,8 +1274,93 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 31,
-        "freshness_days": 9.5,
+        "freshness_days": 10.3,
         "github_stars": 8,
+        "github_forks": 1,
+        "fork": false,
+        "self_contained": true
+      }
+    }
+  },
+  {
+    "name": "MegaWio",
+    "description": "MegaWio - Toplu Depo Yükleyici",
+    "icon_url": "https://raw.githubusercontent.com/Wiojelt/WioLand/main/assets/logo-20261004.png?rev=2",
+    "repository": "Wiojelt/WioLand",
+    "repository_url": "https://github.com/Wiojelt/WioLand",
+    "repo_url": "https://raw.githubusercontent.com/Wiojelt/WioLand/builds/repo.json",
+    "manifest_branch": "builds",
+    "manifest_version": 1,
+    "plugin_lists": [
+      {
+        "url": "https://raw.githubusercontent.com/Wiojelt/WioLand/main/plugins.json?t=1795106980",
+        "reachable": true,
+        "count": 1,
+        "updated_at": "2026-12-05T19:53:49Z",
+        "source_repository": "Wiojelt/WioLand",
+        "languages": {
+          "tr": 1
+        },
+        "turkish_language_count": 1,
+        "declared_down_count": 0,
+        "declared_status_count": 1
+      }
+    ],
+    "plugin_count": 1,
+    "declared_down_count": 0,
+    "declared_status_count": 1,
+    "github_stars": 21,
+    "github_forks": 1,
+    "status": "active",
+    "archived": false,
+    "fork": false,
+    "parent": null,
+    "self_contained": true,
+    "plugin_source_repositories": [
+      "Wiojelt/WioLand"
+    ],
+    "last_repo_push": "2026-12-16T01:00:26Z",
+    "last_manifest_update": "2026-11-19T16:49:44Z",
+    "last_plugins_update": "2026-12-05T19:53:49Z",
+    "discovered_by": [
+      "owner-expand:Wiojelt",
+      "registry",
+      "seed"
+    ],
+    "checked_at": "2026-12-16T05:42:45Z",
+    "turkish": {
+      "is_turkish": true,
+      "score": 271,
+      "tr_language_count": 1,
+      "language_total": 1,
+      "tr_share": 1.0,
+      "reasons": [
+        "trusted-seed",
+        "trusted-turkish-owner",
+        "plugins-language-tr:1/1",
+        "turkish-content-markers:sinema,wioanime,wioasya,wiokids,wiosinema,wiospor",
+        "turkish-plugin-source"
+      ]
+    },
+    "short_addresses": [
+      "!megawio"
+    ],
+    "repo_score": 82.8,
+    "repo_score_details": {
+      "score": 82.8,
+      "components": {
+        "declared_health": 30.0,
+        "freshness": 25.0,
+        "originality": 15.0,
+        "github_popularity": 7.6,
+        "coverage": 0.2,
+        "turkish_focus": 5.0
+      },
+      "metrics": {
+        "declared_down_count": 0,
+        "plugin_count": 1,
+        "freshness_days": 0.2,
+        "github_stars": 21,
         "github_forks": 1,
         "fork": false,
         "self_contained": true
@@ -1311,7 +1404,7 @@
     "plugin_source_repositories": [
       "re-cox/cloudstream-dizi-repo"
     ],
-    "last_repo_push": "2026-12-15T04:44:15Z",
+    "last_repo_push": "2026-12-15T14:09:08Z",
     "last_manifest_update": "2026-11-25T21:09:33Z",
     "last_plugins_update": "2026-11-29T18:15:21Z",
     "discovered_by": [
@@ -1320,7 +1413,7 @@
       "repo-search:cloudstream Türkçe in:name,description",
       "repo-search:cloudstream repo Türkçe in:name,description"
     ],
-    "checked_at": "2026-12-15T09:45:34Z",
+    "checked_at": "2026-12-16T05:43:28Z",
     "turkish": {
       "is_turkish": true,
       "score": 198,
@@ -1349,93 +1442,8 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 18,
-        "freshness_days": 0.2,
+        "freshness_days": 0.6,
         "github_stars": 4,
-        "github_forks": 0,
-        "fork": false,
-        "self_contained": true
-      }
-    }
-  },
-  {
-    "name": "MegaWio",
-    "description": "MegaWio - Toplu Depo Yükleyici",
-    "icon_url": "https://raw.githubusercontent.com/Wiojelt/WioLand/main/assets/logo-20261004.png?rev=2",
-    "repository": "Wiojelt/WioLand",
-    "repository_url": "https://github.com/Wiojelt/WioLand",
-    "repo_url": "https://raw.githubusercontent.com/Wiojelt/WioLand/builds/repo.json",
-    "manifest_branch": "builds",
-    "manifest_version": 1,
-    "plugin_lists": [
-      {
-        "url": "https://raw.githubusercontent.com/Wiojelt/WioLand/main/plugins.json?t=1795106980",
-        "reachable": true,
-        "count": 1,
-        "updated_at": "2026-12-05T19:53:49Z",
-        "source_repository": "Wiojelt/WioLand",
-        "languages": {
-          "tr": 1
-        },
-        "turkish_language_count": 1,
-        "declared_down_count": 0,
-        "declared_status_count": 1
-      }
-    ],
-    "plugin_count": 1,
-    "declared_down_count": 0,
-    "declared_status_count": 1,
-    "github_stars": 20,
-    "github_forks": 0,
-    "status": "active",
-    "archived": false,
-    "fork": false,
-    "parent": null,
-    "self_contained": true,
-    "plugin_source_repositories": [
-      "Wiojelt/WioLand"
-    ],
-    "last_repo_push": "2026-12-15T04:53:15Z",
-    "last_manifest_update": "2026-11-19T16:49:44Z",
-    "last_plugins_update": "2026-12-05T19:53:49Z",
-    "discovered_by": [
-      "owner-expand:Wiojelt",
-      "registry",
-      "seed"
-    ],
-    "checked_at": "2026-12-15T09:44:44Z",
-    "turkish": {
-      "is_turkish": true,
-      "score": 271,
-      "tr_language_count": 1,
-      "language_total": 1,
-      "tr_share": 1.0,
-      "reasons": [
-        "trusted-seed",
-        "trusted-turkish-owner",
-        "plugins-language-tr:1/1",
-        "turkish-content-markers:sinema,wioanime,wioasya,wiokids,wiosinema,wiospor",
-        "turkish-plugin-source"
-      ]
-    },
-    "short_addresses": [
-      "!megawio"
-    ],
-    "repo_score": 81.8,
-    "repo_score_details": {
-      "score": 81.8,
-      "components": {
-        "declared_health": 30.0,
-        "freshness": 25.0,
-        "originality": 15.0,
-        "github_popularity": 6.6,
-        "coverage": 0.2,
-        "turkish_focus": 5.0
-      },
-      "metrics": {
-        "declared_down_count": 0,
-        "plugin_count": 1,
-        "freshness_days": 0.2,
-        "github_stars": 20,
         "github_forks": 0,
         "fork": false,
         "self_contained": true
@@ -1488,7 +1496,7 @@
       "repo-search:cloudstream Türkçe in:name,description",
       "repo-search:cloudstream eklenti in:name,description"
     ],
-    "checked_at": "2026-12-15T09:44:47Z",
+    "checked_at": "2026-12-16T05:42:48Z",
     "turkish": {
       "is_turkish": true,
       "score": 178,
@@ -1517,7 +1525,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 18,
-        "freshness_days": 2.8,
+        "freshness_days": 3.7,
         "github_stars": 3,
         "github_forks": 0,
         "fork": false,
@@ -1568,9 +1576,10 @@
     "last_manifest_update": "2026-12-10T16:03:15Z",
     "last_plugins_update": "2026-12-10T16:03:15Z",
     "discovered_by": [
+      "code-search:filename:repo.json \"pluginLists\" \"Türkçe\"",
       "registry"
     ],
-    "checked_at": "2026-12-15T09:45:38Z",
+    "checked_at": "2026-12-16T05:43:32Z",
     "turkish": {
       "is_turkish": true,
       "score": 210,
@@ -1598,7 +1607,7 @@
       "metrics": {
         "declared_down_count": 12,
         "plugin_count": 94,
-        "freshness_days": 4.7,
+        "freshness_days": 5.6,
         "github_stars": 0,
         "github_forks": 0,
         "fork": false,
@@ -1651,7 +1660,7 @@
       "registry",
       "seed"
     ],
-    "checked_at": "2026-12-15T09:44:42Z",
+    "checked_at": "2026-12-16T05:42:44Z",
     "turkish": {
       "is_turkish": true,
       "score": 280,
@@ -1681,87 +1690,8 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 10,
-        "freshness_days": 5.6,
+        "freshness_days": 6.4,
         "github_stars": 4,
-        "github_forks": 0,
-        "fork": false,
-        "self_contained": true
-      }
-    }
-  },
-  {
-    "name": "Pêvek Eklentilerim",
-    "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
-    "icon_url": null,
-    "repository": "nojen-tv/pevek-eklentileri",
-    "repository_url": "https://github.com/nojen-tv/pevek-eklentileri",
-    "repo_url": "https://raw.githubusercontent.com/nojen-tv/pevek-eklentileri/builds/repo.json",
-    "manifest_branch": "builds",
-    "manifest_version": 1,
-    "plugin_lists": [
-      {
-        "url": "https://raw.githubusercontent.com/nojen-tv/pevek-eklentileri/builds/plugins.json",
-        "reachable": true,
-        "count": 19,
-        "updated_at": "2026-12-14T20:48:42Z",
-        "source_repository": "nojen-tv/pevek-eklentileri",
-        "languages": {
-          "tr": 19
-        },
-        "turkish_language_count": 19,
-        "declared_down_count": 0,
-        "declared_status_count": 19
-      }
-    ],
-    "plugin_count": 19,
-    "declared_down_count": 0,
-    "declared_status_count": 19,
-    "github_stars": 1,
-    "github_forks": 0,
-    "status": "active",
-    "archived": false,
-    "fork": false,
-    "parent": null,
-    "self_contained": true,
-    "plugin_source_repositories": [
-      "nojen-tv/pevek-eklentileri"
-    ],
-    "last_repo_push": "2026-12-14T20:48:44Z",
-    "last_manifest_update": "2026-12-14T16:08:40Z",
-    "last_plugins_update": "2026-12-14T20:48:42Z",
-    "discovered_by": [
-      "repo-search:cloudstream eklenti in:name,description"
-    ],
-    "checked_at": "2026-12-15T09:45:29Z",
-    "turkish": {
-      "is_turkish": true,
-      "score": 124,
-      "tr_language_count": 19,
-      "language_total": 19,
-      "tr_share": 1.0,
-      "reasons": [
-        "plugins-language-tr:19/19",
-        "turkish-content-markers:dizi,eklenti,filmmakinesi,hdfilmcehennemi,izle",
-        "turkish-search-hit"
-      ]
-    },
-    "short_addresses": [],
-    "repo_score": 80.3,
-    "repo_score_details": {
-      "score": 80.3,
-      "components": {
-        "declared_health": 30.0,
-        "freshness": 25.0,
-        "originality": 15.0,
-        "github_popularity": 1.5,
-        "coverage": 3.8,
-        "turkish_focus": 5.0
-      },
-      "metrics": {
-        "declared_down_count": 0,
-        "plugin_count": 19,
-        "freshness_days": 0.5,
-        "github_stars": 1,
         "github_forks": 0,
         "fork": false,
         "self_contained": true
@@ -1813,7 +1743,7 @@
       "registry",
       "seed"
     ],
-    "checked_at": "2026-12-15T09:44:43Z",
+    "checked_at": "2026-12-16T05:42:45Z",
     "turkish": {
       "is_turkish": true,
       "score": 285,
@@ -1843,7 +1773,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 20,
-        "freshness_days": 23.6,
+        "freshness_days": 24.4,
         "github_stars": 5,
         "github_forks": 0,
         "fork": false,
@@ -1893,10 +1823,11 @@
     "last_manifest_update": "2026-10-25T21:30:42Z",
     "last_plugins_update": "2026-10-31T07:50:03Z",
     "discovered_by": [
+      "code-search:filename:repo.json \"pluginLists\" \"Türkçe\"",
       "owner-expand:JustSadY",
       "registry"
     ],
-    "checked_at": "2026-12-15T09:44:32Z",
+    "checked_at": "2026-12-16T05:42:35Z",
     "turkish": {
       "is_turkish": true,
       "score": 210,
@@ -1924,8 +1855,254 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 66,
-        "freshness_days": 45.1,
+        "freshness_days": 45.9,
         "github_stars": 3,
+        "github_forks": 0,
+        "fork": false,
+        "self_contained": true
+      }
+    }
+  },
+  {
+    "name": "blackhope01",
+    "description": "Türkçe içerikli eklenti havuzu",
+    "icon_url": null,
+    "repository": "blackhope01/cloudstream-plugins",
+    "repository_url": "https://github.com/blackhope01/cloudstream-plugins",
+    "repo_url": "https://raw.githubusercontent.com/blackhope01/cloudstream-plugins/main/repo.json",
+    "manifest_branch": "main",
+    "manifest_version": 1,
+    "plugin_lists": [
+      {
+        "url": "https://raw.githubusercontent.com/blackhope01/cloudstream-plugins/refs/heads/builds/plugins.json",
+        "reachable": true,
+        "count": 13,
+        "updated_at": "2026-09-07T22:41:30Z",
+        "source_repository": "blackhope01/cloudstream-plugins",
+        "languages": {
+          "tr": 13
+        },
+        "turkish_language_count": 13,
+        "declared_down_count": 2,
+        "declared_status_count": 13
+      }
+    ],
+    "plugin_count": 13,
+    "declared_down_count": 2,
+    "declared_status_count": 13,
+    "github_stars": 17,
+    "github_forks": 0,
+    "status": "active",
+    "archived": false,
+    "fork": false,
+    "parent": null,
+    "self_contained": true,
+    "plugin_source_repositories": [
+      "blackhope01/cloudstream-plugins"
+    ],
+    "last_repo_push": "2026-12-16T04:16:25Z",
+    "last_manifest_update": "2026-08-25T01:35:50Z",
+    "last_plugins_update": "2026-09-07T22:41:30Z",
+    "discovered_by": [
+      "code-search:filename:repo.json \"pluginLists\" \"Türkçe\"",
+      "owner-expand:blackhope01",
+      "registry"
+    ],
+    "checked_at": "2026-12-16T05:43:03Z",
+    "turkish": {
+      "is_turkish": true,
+      "score": 183,
+      "tr_language_count": 13,
+      "language_total": 13,
+      "tr_share": 1.0,
+      "reasons": [
+        "plugins-language-tr:13/13",
+        "explicit-turkish-repo:türk,türkçe",
+        "turkish-content-markers:dizi,eklenti,filmmakinesi,izle,sezonlukdizi,sinema,türk,yayın"
+      ]
+    },
+    "short_addresses": [
+      "!blackhope01"
+    ],
+    "repo_score": 79.3,
+    "repo_score_details": {
+      "score": 79.3,
+      "components": {
+        "declared_health": 25.4,
+        "freshness": 25.0,
+        "originality": 15.0,
+        "github_popularity": 6.3,
+        "coverage": 2.6,
+        "turkish_focus": 5.0
+      },
+      "metrics": {
+        "declared_down_count": 2,
+        "plugin_count": 13,
+        "freshness_days": 0.1,
+        "github_stars": 17,
+        "github_forks": 0,
+        "fork": false,
+        "self_contained": true
+      }
+    }
+  },
+  {
+    "name": "Pêvek Eklentilerim",
+    "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
+    "icon_url": null,
+    "repository": "ertugruldemiral9-lgtm/pevek-eklentileri",
+    "repository_url": "https://github.com/ertugruldemiral9-lgtm/pevek-eklentileri",
+    "repo_url": "https://raw.githubusercontent.com/ertugruldemiral9-lgtm/pevek-eklentileri/builds/repo.json",
+    "manifest_branch": "builds",
+    "manifest_version": 1,
+    "plugin_lists": [
+      {
+        "url": "https://raw.githubusercontent.com/ertugruldemiral9-lgtm/pevek-eklentileri/builds/plugins.json",
+        "reachable": true,
+        "count": 22,
+        "updated_at": "2026-12-15T16:53:33Z",
+        "source_repository": "ertugruldemiral9-lgtm/pevek-eklentileri",
+        "languages": {
+          "en": 1,
+          "tr": 21
+        },
+        "turkish_language_count": 21,
+        "declared_down_count": 0,
+        "declared_status_count": 22
+      }
+    ],
+    "plugin_count": 22,
+    "declared_down_count": 0,
+    "declared_status_count": 22,
+    "github_stars": 0,
+    "github_forks": 0,
+    "status": "active",
+    "archived": false,
+    "fork": false,
+    "parent": null,
+    "self_contained": true,
+    "plugin_source_repositories": [
+      "ertugruldemiral9-lgtm/pevek-eklentileri"
+    ],
+    "last_repo_push": "2026-12-15T16:53:34Z",
+    "last_manifest_update": "2026-12-15T08:29:30Z",
+    "last_plugins_update": "2026-12-15T16:53:33Z",
+    "discovered_by": [
+      "owner-expand:ertugruldemiral9-lgtm",
+      "registry",
+      "repo-search:cloudstream eklenti in:name,description"
+    ],
+    "checked_at": "2026-12-16T05:43:10Z",
+    "turkish": {
+      "is_turkish": true,
+      "score": 131,
+      "tr_language_count": 21,
+      "language_total": 22,
+      "tr_share": 0.9545,
+      "reasons": [
+        "plugins-language-tr:21/22",
+        "turkish-content-markers:dizi,eklenti,filmmakinesi,hdfilmcehennemi,izle,sezonlukdizi",
+        "turkish-search-hit"
+      ]
+    },
+    "short_addresses": [],
+    "repo_score": 79.2,
+    "repo_score_details": {
+      "score": 79.2,
+      "components": {
+        "declared_health": 30.0,
+        "freshness": 25.0,
+        "originality": 15.0,
+        "github_popularity": 0.0,
+        "coverage": 4.4,
+        "turkish_focus": 4.8
+      },
+      "metrics": {
+        "declared_down_count": 0,
+        "plugin_count": 22,
+        "freshness_days": 0.5,
+        "github_stars": 0,
+        "github_forks": 0,
+        "fork": false,
+        "self_contained": true
+      }
+    }
+  },
+  {
+    "name": "Pêvek Eklentilerim",
+    "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
+    "icon_url": null,
+    "repository": "nojen-tv/pevek-eklentileri",
+    "repository_url": "https://github.com/nojen-tv/pevek-eklentileri",
+    "repo_url": "https://raw.githubusercontent.com/nojen-tv/pevek-eklentileri/builds/repo.json",
+    "manifest_branch": "builds",
+    "manifest_version": 1,
+    "plugin_lists": [
+      {
+        "url": "https://raw.githubusercontent.com/nojen-tv/pevek-eklentileri/builds/plugins.json",
+        "reachable": true,
+        "count": 21,
+        "updated_at": "2026-12-15T10:39:09Z",
+        "source_repository": "nojen-tv/pevek-eklentileri",
+        "languages": {
+          "tr": 21
+        },
+        "turkish_language_count": 21,
+        "declared_down_count": 0,
+        "declared_status_count": 21
+      }
+    ],
+    "plugin_count": 21,
+    "declared_down_count": 0,
+    "declared_status_count": 21,
+    "github_stars": 0,
+    "github_forks": 0,
+    "status": "active",
+    "archived": false,
+    "fork": false,
+    "parent": null,
+    "self_contained": true,
+    "plugin_source_repositories": [
+      "nojen-tv/pevek-eklentileri"
+    ],
+    "last_repo_push": "2026-12-16T02:32:19Z",
+    "last_manifest_update": "2026-12-14T16:08:40Z",
+    "last_plugins_update": "2026-12-15T10:39:09Z",
+    "discovered_by": [
+      "owner-expand:nojen-tv",
+      "registry",
+      "repo-search:cloudstream eklenti in:name,description"
+    ],
+    "checked_at": "2026-12-16T05:43:23Z",
+    "turkish": {
+      "is_turkish": true,
+      "score": 126,
+      "tr_language_count": 21,
+      "language_total": 21,
+      "tr_share": 1.0,
+      "reasons": [
+        "plugins-language-tr:21/21",
+        "turkish-content-markers:dizi,eklenti,filmmakinesi,hdfilmcehennemi,izle",
+        "turkish-search-hit"
+      ]
+    },
+    "short_addresses": [],
+    "repo_score": 79.2,
+    "repo_score_details": {
+      "score": 79.2,
+      "components": {
+        "declared_health": 30.0,
+        "freshness": 25.0,
+        "originality": 15.0,
+        "github_popularity": 0.0,
+        "coverage": 4.2,
+        "turkish_focus": 5.0
+      },
+      "metrics": {
+        "declared_down_count": 0,
+        "plugin_count": 21,
+        "freshness_days": 0.1,
+        "github_stars": 0,
         "github_forks": 0,
         "fork": false,
         "self_contained": true
@@ -1977,7 +2154,7 @@
       "registry",
       "repo-search:cloudstream eklenti in:name,description"
     ],
-    "checked_at": "2026-12-15T09:45:20Z",
+    "checked_at": "2026-12-16T05:43:15Z",
     "turkish": {
       "is_turkish": true,
       "score": 113,
@@ -2011,7 +2188,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 8,
-        "freshness_days": 2.5,
+        "freshness_days": 3.3,
         "github_stars": 2,
         "github_forks": 0,
         "fork": false,
@@ -2030,10 +2207,10 @@
     "manifest_version": 2,
     "plugin_lists": [
       {
-        "url": "https://cdn.jsdelivr.net/gh/PobloMert/PobloStream@c2f73daaebb5e12384b515b3cba9384a28c5e242/plugins.json?t=c2f73daaebb5",
+        "url": "https://cdn.jsdelivr.net/gh/PobloMert/PobloStream@467369079d5627a2675f390cffcc77d5c5ebf06e/plugins.json?t=467369079d56",
         "reachable": true,
         "count": 25,
-        "updated_at": "2026-12-13T12:29:37Z",
+        "updated_at": "2026-12-15T18:06:17Z",
         "source_repository": "PobloMert/PobloStream",
         "languages": {
           "en": 1,
@@ -2070,15 +2247,15 @@
     "plugin_source_repositories": [
       "PobloMert/PobloStream"
     ],
-    "last_repo_push": "2026-12-14T21:53:51Z",
-    "last_manifest_update": "2026-12-13T12:29:39Z",
-    "last_plugins_update": "2026-12-13T12:29:37Z",
+    "last_repo_push": "2026-12-16T00:52:41Z",
+    "last_manifest_update": "2026-12-15T18:06:19Z",
+    "last_plugins_update": "2026-12-15T18:06:17Z",
     "discovered_by": [
       "owner-expand:PobloMert",
       "registry",
       "repo-search:cloudstream Türkçe in:name,description"
     ],
-    "checked_at": "2026-12-15T09:44:37Z",
+    "checked_at": "2026-12-16T05:42:39Z",
     "turkish": {
       "is_turkish": true,
       "score": 205,
@@ -2107,7 +2284,7 @@
       "metrics": {
         "declared_down_count": 1,
         "plugin_count": 26,
-        "freshness_days": 0.5,
+        "freshness_days": 0.2,
         "github_stars": 0,
         "github_forks": 0,
         "fork": false,
@@ -2157,11 +2334,12 @@
     "last_manifest_update": "2026-11-14T20:36:27Z",
     "last_plugins_update": "2026-12-06T07:56:39Z",
     "discovered_by": [
+      "code-search:filename:repo.json \"pluginLists\" \"Türkçe\"",
       "owner-expand:Jung1330",
       "registry",
       "repo-search:cloudstream Türkçe in:name,description"
     ],
-    "checked_at": "2026-12-15T09:44:33Z",
+    "checked_at": "2026-12-16T05:42:35Z",
     "turkish": {
       "is_turkish": true,
       "score": 206,
@@ -2190,7 +2368,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 27,
-        "freshness_days": 9.1,
+        "freshness_days": 9.9,
         "github_stars": 1,
         "github_forks": 0,
         "fork": false,
@@ -2239,9 +2417,11 @@
     "last_manifest_update": "2026-12-15T00:04:17Z",
     "last_plugins_update": "2026-12-15T00:06:07Z",
     "discovered_by": [
+      "owner-expand:salihakln04",
+      "registry",
       "repo-search:cloudstream eklenti in:name,description"
     ],
-    "checked_at": "2026-12-15T09:45:35Z",
+    "checked_at": "2026-12-16T05:43:30Z",
     "turkish": {
       "is_turkish": true,
       "score": 125,
@@ -2269,7 +2449,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 10,
-        "freshness_days": 0.4,
+        "freshness_days": 1.2,
         "github_stars": 1,
         "github_forks": 0,
         "fork": false,
@@ -2321,7 +2501,7 @@
       "owner-expand:safarxe",
       "registry"
     ],
-    "checked_at": "2026-12-15T09:45:35Z",
+    "checked_at": "2026-12-16T05:43:29Z",
     "turkish": {
       "is_turkish": true,
       "score": 150,
@@ -2348,7 +2528,7 @@
       "metrics": {
         "declared_down_count": 2,
         "plugin_count": 52,
-        "freshness_days": 39.4,
+        "freshness_days": 40.2,
         "github_stars": 2,
         "github_forks": 0,
         "fork": false,
@@ -2401,7 +2581,7 @@
       "registry",
       "repo-search:cloudstream eklenti in:name,description"
     ],
-    "checked_at": "2026-12-15T09:45:01Z",
+    "checked_at": "2026-12-16T05:43:01Z",
     "turkish": {
       "is_turkish": true,
       "score": 166,
@@ -2430,8 +2610,86 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 1,
-        "freshness_days": 0.5,
+        "freshness_days": 1.4,
         "github_stars": 2,
+        "github_forks": 0,
+        "fork": false,
+        "self_contained": true
+      }
+    }
+  },
+  {
+    "name": "VADİ",
+    "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
+    "icon_url": null,
+    "repository": "SamulVanunu/VAD-2.0",
+    "repository_url": "https://github.com/SamulVanunu/VAD-2.0",
+    "repo_url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/repo.json",
+    "manifest_branch": "builds",
+    "manifest_version": 1,
+    "plugin_lists": [
+      {
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/plugins.json",
+        "reachable": true,
+        "count": 13,
+        "updated_at": "2026-12-15T21:29:37Z",
+        "source_repository": "SamulVanunu/VAD-2.0",
+        "languages": {
+          "tr": 13
+        },
+        "turkish_language_count": 13,
+        "declared_down_count": 0,
+        "declared_status_count": 13
+      }
+    ],
+    "plugin_count": 13,
+    "declared_down_count": 0,
+    "declared_status_count": 13,
+    "github_stars": 0,
+    "github_forks": 0,
+    "status": "active",
+    "archived": false,
+    "fork": false,
+    "parent": null,
+    "self_contained": true,
+    "plugin_source_repositories": [
+      "SamulVanunu/VAD-2.0"
+    ],
+    "last_repo_push": "2026-12-15T21:29:38Z",
+    "last_manifest_update": "2026-12-15T13:02:45Z",
+    "last_plugins_update": "2026-12-15T21:29:37Z",
+    "discovered_by": [
+      "owner-expand:SamulVanunu"
+    ],
+    "checked_at": "2026-12-16T05:42:40Z",
+    "turkish": {
+      "is_turkish": true,
+      "score": 108,
+      "tr_language_count": 13,
+      "language_total": 13,
+      "tr_share": 1.0,
+      "reasons": [
+        "plugins-language-tr:13/13",
+        "turkish-content-markers:cizgi,dizi,eklenti,izle,çizgi"
+      ]
+    },
+    "short_addresses": [],
+    "repo_score": 77.6,
+    "repo_score_details": {
+      "score": 77.6,
+      "components": {
+        "declared_health": 30.0,
+        "freshness": 25.0,
+        "originality": 15.0,
+        "github_popularity": 0.0,
+        "coverage": 2.6,
+        "turkish_focus": 5.0
+      },
+      "metrics": {
+        "declared_down_count": 0,
+        "plugin_count": 13,
+        "freshness_days": 0.3,
+        "github_stars": 0,
         "github_forks": 0,
         "fork": false,
         "self_contained": true
@@ -2483,7 +2741,7 @@
       "owner-expand:Saloo1575",
       "registry"
     ],
-    "checked_at": "2026-12-15T09:44:37Z",
+    "checked_at": "2026-12-16T05:42:39Z",
     "turkish": {
       "is_turkish": true,
       "score": 111,
@@ -2510,8 +2768,86 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 7,
-        "freshness_days": 14.8,
+        "freshness_days": 15.7,
         "github_stars": 8,
+        "github_forks": 0,
+        "fork": false,
+        "self_contained": true
+      }
+    }
+  },
+  {
+    "name": "ButcheFlix",
+    "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
+    "icon_url": null,
+    "repository": "vornamenachnametagmonatjahr-ux/ButcheFlix",
+    "repository_url": "https://github.com/vornamenachnametagmonatjahr-ux/ButcheFlix",
+    "repo_url": "https://raw.githubusercontent.com/vornamenachnametagmonatjahr-ux/ButcheFlix/builds/repo.json",
+    "manifest_branch": "builds",
+    "manifest_version": 1,
+    "plugin_lists": [
+      {
+        "url": "https://raw.githubusercontent.com/vornamenachnametagmonatjahr-ux/ButcheFlix/builds/plugins.json",
+        "reachable": true,
+        "count": 12,
+        "updated_at": "2026-12-15T15:53:00Z",
+        "source_repository": "vornamenachnametagmonatjahr-ux/ButcheFlix",
+        "languages": {
+          "tr": 12
+        },
+        "turkish_language_count": 12,
+        "declared_down_count": 0,
+        "declared_status_count": 12
+      }
+    ],
+    "plugin_count": 12,
+    "declared_down_count": 0,
+    "declared_status_count": 12,
+    "github_stars": 0,
+    "github_forks": 0,
+    "status": "active",
+    "archived": false,
+    "fork": false,
+    "parent": null,
+    "self_contained": true,
+    "plugin_source_repositories": [
+      "vornamenachnametagmonatjahr-ux/ButcheFlix"
+    ],
+    "last_repo_push": "2026-12-15T15:53:01Z",
+    "last_manifest_update": "2026-12-15T09:58:20Z",
+    "last_plugins_update": "2026-12-15T15:53:00Z",
+    "discovered_by": [
+      "owner-expand:vornamenachnametagmonatjahr-ux"
+    ],
+    "checked_at": "2026-12-16T05:43:35Z",
+    "turkish": {
+      "is_turkish": true,
+      "score": 107,
+      "tr_language_count": 12,
+      "language_total": 12,
+      "tr_share": 1.0,
+      "reasons": [
+        "plugins-language-tr:12/12",
+        "turkish-content-markers:dizi,eklenti,filmmakinesi,hdfilmcehennemi,izle"
+      ]
+    },
+    "short_addresses": [],
+    "repo_score": 77.4,
+    "repo_score_details": {
+      "score": 77.4,
+      "components": {
+        "declared_health": 30.0,
+        "freshness": 25.0,
+        "originality": 15.0,
+        "github_popularity": 0.0,
+        "coverage": 2.4,
+        "turkish_focus": 5.0
+      },
+      "metrics": {
+        "declared_down_count": 0,
+        "plugin_count": 12,
+        "freshness_days": 0.6,
+        "github_stars": 0,
         "github_forks": 0,
         "fork": false,
         "self_contained": true
@@ -2559,9 +2895,11 @@
     "last_manifest_update": "2026-12-14T22:47:36Z",
     "last_plugins_update": "2026-12-14T23:37:35Z",
     "discovered_by": [
+      "owner-expand:sevgisizufuk",
+      "registry",
       "repo-search:cloudstream eklenti in:name,description"
     ],
-    "checked_at": "2026-12-15T09:45:37Z",
+    "checked_at": "2026-12-16T05:43:31Z",
     "turkish": {
       "is_turkish": true,
       "score": 99,
@@ -2589,7 +2927,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 4,
-        "freshness_days": 0.4,
+        "freshness_days": 1.3,
         "github_stars": 1,
         "github_forks": 0,
         "fork": false,
@@ -2642,7 +2980,7 @@
       "registry",
       "seed"
     ],
-    "checked_at": "2026-12-15T09:44:42Z",
+    "checked_at": "2026-12-16T05:42:44Z",
     "turkish": {
       "is_turkish": true,
       "score": 287,
@@ -2672,7 +3010,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 7,
-        "freshness_days": 15.9,
+        "freshness_days": 16.8,
         "github_stars": 4,
         "github_forks": 0,
         "fork": false,
@@ -2721,7 +3059,7 @@
     "discovered_by": [
       "registry"
     ],
-    "checked_at": "2026-12-15T09:44:34Z",
+    "checked_at": "2026-12-16T05:42:37Z",
     "turkish": {
       "is_turkish": true,
       "score": 110,
@@ -2748,7 +3086,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 22,
-        "freshness_days": 1.9,
+        "freshness_days": 2.7,
         "github_stars": 2,
         "github_forks": 0,
         "fork": false,
@@ -2797,9 +3135,10 @@
     "last_manifest_update": "2026-09-21T15:25:41Z",
     "last_plugins_update": "2026-09-22T05:54:16Z",
     "discovered_by": [
+      "code-search:filename:repo.json \"pluginLists\" \"Türkçe\"",
       "registry"
     ],
-    "checked_at": "2026-12-15T09:44:54Z",
+    "checked_at": "2026-12-16T05:42:55Z",
     "turkish": {
       "is_turkish": true,
       "score": 210,
@@ -2827,7 +3166,7 @@
       "metrics": {
         "declared_down_count": 2,
         "plugin_count": 52,
-        "freshness_days": 80.5,
+        "freshness_days": 81.4,
         "github_stars": 0,
         "github_forks": 1,
         "fork": false,
@@ -2876,9 +3215,11 @@
     "last_manifest_update": "2026-12-14T22:35:26Z",
     "last_plugins_update": "2026-12-14T22:37:08Z",
     "discovered_by": [
+      "owner-expand:SamulVanunu",
+      "registry",
       "repo-search:cloudstream eklenti in:name,description"
     ],
-    "checked_at": "2026-12-15T09:44:38Z",
+    "checked_at": "2026-12-16T05:42:40Z",
     "turkish": {
       "is_turkish": true,
       "score": 91,
@@ -2906,7 +3247,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 1,
-        "freshness_days": 0.5,
+        "freshness_days": 1.3,
         "github_stars": 1,
         "github_forks": 0,
         "fork": false,
@@ -2959,7 +3300,7 @@
       "registry",
       "seed"
     ],
-    "checked_at": "2026-12-15T09:44:43Z",
+    "checked_at": "2026-12-16T05:42:45Z",
     "turkish": {
       "is_turkish": true,
       "score": 291,
@@ -2989,7 +3330,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 11,
-        "freshness_days": 17.5,
+        "freshness_days": 18.3,
         "github_stars": 2,
         "github_forks": 0,
         "fork": false,
@@ -3052,12 +3393,14 @@
     "last_manifest_update": "2026-10-18T20:01:24Z",
     "last_plugins_update": "2026-10-19T23:21:32Z",
     "discovered_by": [
+      "code-search:filename:repo.json \"pluginLists\" \"Türkçe\"",
+      "owner-expand:crysisdaye",
       "registry",
       "repo-search:cloudstream Türkçe in:name,description",
       "repo-search:cloudstream eklenti in:name,description",
       "repo-search:cloudstream repo Türkçe in:name,description"
     ],
-    "checked_at": "2026-12-15T09:45:06Z",
+    "checked_at": "2026-12-16T05:43:05Z",
     "turkish": {
       "is_turkish": true,
       "score": 255,
@@ -3087,7 +3430,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 228,
-        "freshness_days": 56.1,
+        "freshness_days": 56.9,
         "github_stars": 2,
         "github_forks": 0,
         "fork": false,
@@ -3096,33 +3439,33 @@
     }
   },
   {
-    "name": "blackhope01",
-    "description": "Türkçe içerikli eklenti havuzu",
+    "name": "guray",
+    "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
     "icon_url": null,
-    "repository": "blackhope01/cloudstream-plugins",
-    "repository_url": "https://github.com/blackhope01/cloudstream-plugins",
-    "repo_url": "https://raw.githubusercontent.com/blackhope01/cloudstream-plugins/main/repo.json",
-    "manifest_branch": "main",
+    "repository": "gugulimonta/guray",
+    "repository_url": "https://github.com/gugulimonta/guray",
+    "repo_url": "https://raw.githubusercontent.com/gugulimonta/guray/builds/repo.json",
+    "manifest_branch": "builds",
     "manifest_version": 1,
     "plugin_lists": [
       {
-        "url": "https://raw.githubusercontent.com/blackhope01/cloudstream-plugins/refs/heads/builds/plugins.json",
+        "url": "https://raw.githubusercontent.com/gugulimonta/guray/builds/plugins.json",
         "reachable": true,
-        "count": 13,
-        "updated_at": "2026-09-07T22:41:30Z",
-        "source_repository": "blackhope01/cloudstream-plugins",
+        "count": 7,
+        "updated_at": "2026-12-15T04:32:39Z",
+        "source_repository": "gugulimonta/guray",
         "languages": {
-          "tr": 13
+          "tr": 7
         },
-        "turkish_language_count": 13,
-        "declared_down_count": 2,
-        "declared_status_count": 13
+        "turkish_language_count": 7,
+        "declared_down_count": 0,
+        "declared_status_count": 7
       }
     ],
-    "plugin_count": 13,
-    "declared_down_count": 2,
-    "declared_status_count": 13,
-    "github_stars": 17,
+    "plugin_count": 7,
+    "declared_down_count": 0,
+    "declared_status_count": 7,
+    "github_stars": 0,
     "github_forks": 0,
     "status": "active",
     "archived": false,
@@ -3130,47 +3473,43 @@
     "parent": null,
     "self_contained": true,
     "plugin_source_repositories": [
-      "blackhope01/cloudstream-plugins"
+      "gugulimonta/guray"
     ],
-    "last_repo_push": "2026-11-30T22:26:02Z",
-    "last_manifest_update": "2026-08-25T01:35:50Z",
-    "last_plugins_update": "2026-09-07T22:41:30Z",
+    "last_repo_push": "2026-12-15T04:32:41Z",
+    "last_manifest_update": "2026-12-15T04:30:38Z",
+    "last_plugins_update": "2026-12-15T04:32:39Z",
     "discovered_by": [
-      "owner-expand:blackhope01",
-      "registry"
+      "owner-expand:gugulimonta"
     ],
-    "checked_at": "2026-12-15T09:45:03Z",
+    "checked_at": "2026-12-16T05:43:13Z",
     "turkish": {
       "is_turkish": true,
-      "score": 183,
-      "tr_language_count": 13,
-      "language_total": 13,
+      "score": 97,
+      "tr_language_count": 7,
+      "language_total": 7,
       "tr_share": 1.0,
       "reasons": [
-        "plugins-language-tr:13/13",
-        "explicit-turkish-repo:türk,türkçe",
-        "turkish-content-markers:dizi,eklenti,filmmakinesi,izle,sezonlukdizi,sinema,türk,yayın"
+        "plugins-language-tr:7/7",
+        "turkish-content-markers:dizi,eklenti,hdfilmcehennemi,izle"
       ]
     },
-    "short_addresses": [
-      "!blackhope01"
-    ],
-    "repo_score": 76.3,
+    "short_addresses": [],
+    "repo_score": 76.4,
     "repo_score_details": {
-      "score": 76.3,
+      "score": 76.4,
       "components": {
-        "declared_health": 25.4,
-        "freshness": 22.0,
+        "declared_health": 30.0,
+        "freshness": 25.0,
         "originality": 15.0,
-        "github_popularity": 6.3,
-        "coverage": 2.6,
+        "github_popularity": 0.0,
+        "coverage": 1.4,
         "turkish_focus": 5.0
       },
       "metrics": {
-        "declared_down_count": 2,
-        "plugin_count": 13,
-        "freshness_days": 14.5,
-        "github_stars": 17,
+        "declared_down_count": 0,
+        "plugin_count": 7,
+        "freshness_days": 1.0,
+        "github_stars": 0,
         "github_forks": 0,
         "fork": false,
         "self_contained": true
@@ -3218,9 +3557,11 @@
     "last_manifest_update": "2026-12-15T02:38:03Z",
     "last_plugins_update": "2026-12-15T03:18:14Z",
     "discovered_by": [
+      "owner-expand:gugulimonta",
+      "registry",
       "repo-search:cloudstream eklenti in:name,description"
     ],
-    "checked_at": "2026-12-15T09:45:19Z",
+    "checked_at": "2026-12-16T05:43:13Z",
     "turkish": {
       "is_turkish": true,
       "score": 106,
@@ -3248,7 +3589,166 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 6,
-        "freshness_days": 0.3,
+        "freshness_days": 1.1,
+        "github_stars": 0,
+        "github_forks": 0,
+        "fork": false,
+        "self_contained": true
+      }
+    }
+  },
+  {
+    "name": "Pêvek Eklentilerim",
+    "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
+    "icon_url": null,
+    "repository": "vornamenachnametagmonatjahr-ux/pevek-eklentileri",
+    "repository_url": "https://github.com/vornamenachnametagmonatjahr-ux/pevek-eklentileri",
+    "repo_url": "https://raw.githubusercontent.com/vornamenachnametagmonatjahr-ux/pevek-eklentileri/builds/repo.json",
+    "manifest_branch": "builds",
+    "manifest_version": 1,
+    "plugin_lists": [
+      {
+        "url": "https://raw.githubusercontent.com/vornamenachnametagmonatjahr-ux/pevek-eklentileri/builds/plugins.json",
+        "reachable": true,
+        "count": 6,
+        "updated_at": "2026-12-15T09:49:20Z",
+        "source_repository": "vornamenachnametagmonatjahr-ux/pevek-eklentileri",
+        "languages": {
+          "tr": 6
+        },
+        "turkish_language_count": 6,
+        "declared_down_count": 0,
+        "declared_status_count": 6
+      }
+    ],
+    "plugin_count": 6,
+    "declared_down_count": 0,
+    "declared_status_count": 6,
+    "github_stars": 0,
+    "github_forks": 0,
+    "status": "active",
+    "archived": false,
+    "fork": false,
+    "parent": null,
+    "self_contained": true,
+    "plugin_source_repositories": [
+      "vornamenachnametagmonatjahr-ux/pevek-eklentileri"
+    ],
+    "last_repo_push": "2026-12-15T09:54:46Z",
+    "last_manifest_update": "2026-12-15T09:32:07Z",
+    "last_plugins_update": "2026-12-15T09:49:20Z",
+    "discovered_by": [
+      "owner-expand:vornamenachnametagmonatjahr-ux",
+      "registry",
+      "repo-search:cloudstream eklenti in:name,description"
+    ],
+    "checked_at": "2026-12-16T05:43:35Z",
+    "turkish": {
+      "is_turkish": true,
+      "score": 106,
+      "tr_language_count": 6,
+      "language_total": 6,
+      "tr_share": 1.0,
+      "reasons": [
+        "plugins-language-tr:6/6",
+        "turkish-content-markers:dizi,eklenti,filmmakinesi,izle",
+        "turkish-search-hit"
+      ]
+    },
+    "short_addresses": [],
+    "repo_score": 76.2,
+    "repo_score_details": {
+      "score": 76.2,
+      "components": {
+        "declared_health": 30.0,
+        "freshness": 25.0,
+        "originality": 15.0,
+        "github_popularity": 0.0,
+        "coverage": 1.2,
+        "turkish_focus": 5.0
+      },
+      "metrics": {
+        "declared_down_count": 0,
+        "plugin_count": 6,
+        "freshness_days": 0.8,
+        "github_stars": 0,
+        "github_forks": 0,
+        "fork": false,
+        "self_contained": true
+      }
+    }
+  },
+  {
+    "name": "Pêvek Eklentilerim",
+    "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
+    "icon_url": null,
+    "repository": "nojen-tv/pevek-deneme",
+    "repository_url": "https://github.com/nojen-tv/pevek-deneme",
+    "repo_url": "https://raw.githubusercontent.com/nojen-tv/pevek-deneme/builds/repo.json",
+    "manifest_branch": "builds",
+    "manifest_version": 1,
+    "plugin_lists": [
+      {
+        "url": "https://raw.githubusercontent.com/nojen-tv/pevek-deneme/builds/plugins.json",
+        "reachable": true,
+        "count": 5,
+        "updated_at": "2026-12-14T21:22:23Z",
+        "source_repository": "nojen-tv/pevek-deneme",
+        "languages": {
+          "tr": 5
+        },
+        "turkish_language_count": 5,
+        "declared_down_count": 0,
+        "declared_status_count": 5
+      }
+    ],
+    "plugin_count": 5,
+    "declared_down_count": 0,
+    "declared_status_count": 5,
+    "github_stars": 0,
+    "github_forks": 0,
+    "status": "active",
+    "archived": false,
+    "fork": false,
+    "parent": null,
+    "self_contained": true,
+    "plugin_source_repositories": [
+      "nojen-tv/pevek-deneme"
+    ],
+    "last_repo_push": "2026-12-14T21:22:25Z",
+    "last_manifest_update": "2026-12-14T04:07:51Z",
+    "last_plugins_update": "2026-12-14T21:22:23Z",
+    "discovered_by": [
+      "owner-expand:nojen-tv"
+    ],
+    "checked_at": "2026-12-16T05:43:23Z",
+    "turkish": {
+      "is_turkish": true,
+      "score": 90,
+      "tr_language_count": 5,
+      "language_total": 5,
+      "tr_share": 1.0,
+      "reasons": [
+        "plugins-language-tr:5/5",
+        "turkish-content-markers:cizgi,eklenti,çizgi"
+      ]
+    },
+    "short_addresses": [],
+    "repo_score": 76.0,
+    "repo_score_details": {
+      "score": 76.0,
+      "components": {
+        "declared_health": 30.0,
+        "freshness": 25.0,
+        "originality": 15.0,
+        "github_popularity": 0.0,
+        "coverage": 1.0,
+        "turkish_focus": 5.0
+      },
+      "metrics": {
+        "declared_down_count": 0,
+        "plugin_count": 5,
+        "freshness_days": 1.3,
         "github_stars": 0,
         "github_forks": 0,
         "fork": false,
@@ -3302,7 +3802,7 @@
       "owner-expand:hrtestingx",
       "registry"
     ],
-    "checked_at": "2026-12-15T09:45:20Z",
+    "checked_at": "2026-12-16T05:43:16Z",
     "turkish": {
       "is_turkish": true,
       "score": 150,
@@ -3329,7 +3829,7 @@
       "metrics": {
         "declared_down_count": 3,
         "plugin_count": 97,
-        "freshness_days": 73.8,
+        "freshness_days": 74.6,
         "github_stars": 0,
         "github_forks": 0,
         "fork": false,
@@ -3383,7 +3883,7 @@
       "repo-search:cloudstream Türkçe in:name,description",
       "seed"
     ],
-    "checked_at": "2026-12-15T09:45:26Z",
+    "checked_at": "2026-12-16T05:43:21Z",
     "turkish": {
       "is_turkish": true,
       "score": 259,
@@ -3415,88 +3915,9 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 9,
-        "freshness_days": 39.8,
+        "freshness_days": 40.7,
         "github_stars": 15,
         "github_forks": 1,
-        "fork": false,
-        "self_contained": true
-      }
-    }
-  },
-  {
-    "name": "Pêvek Eklentilerim",
-    "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
-    "icon_url": null,
-    "repository": "vornamenachnametagmonatjahr-ux/pevek-eklentileri",
-    "repository_url": "https://github.com/vornamenachnametagmonatjahr-ux/pevek-eklentileri",
-    "repo_url": "https://raw.githubusercontent.com/vornamenachnametagmonatjahr-ux/pevek-eklentileri/builds/repo.json",
-    "manifest_branch": "builds",
-    "manifest_version": 1,
-    "plugin_lists": [
-      {
-        "url": "https://raw.githubusercontent.com/vornamenachnametagmonatjahr-ux/pevek-eklentileri/builds/plugins.json",
-        "reachable": true,
-        "count": 3,
-        "updated_at": "2026-12-15T09:44:54Z",
-        "source_repository": "vornamenachnametagmonatjahr-ux/pevek-eklentileri",
-        "languages": {
-          "tr": 3
-        },
-        "turkish_language_count": 3,
-        "declared_down_count": 0,
-        "declared_status_count": 3
-      }
-    ],
-    "plugin_count": 3,
-    "declared_down_count": 0,
-    "declared_status_count": 3,
-    "github_stars": 0,
-    "github_forks": 0,
-    "status": "active",
-    "archived": false,
-    "fork": false,
-    "parent": null,
-    "self_contained": true,
-    "plugin_source_repositories": [
-      "vornamenachnametagmonatjahr-ux/pevek-eklentileri"
-    ],
-    "last_repo_push": "2026-12-15T09:45:16Z",
-    "last_manifest_update": "2026-12-15T09:32:07Z",
-    "last_plugins_update": "2026-12-15T09:44:54Z",
-    "discovered_by": [
-      "repo-search:cloudstream eklenti in:name,description"
-    ],
-    "checked_at": "2026-12-15T09:45:41Z",
-    "turkish": {
-      "is_turkish": true,
-      "score": 98,
-      "tr_language_count": 3,
-      "language_total": 3,
-      "tr_share": 1.0,
-      "reasons": [
-        "plugins-language-tr:3/3",
-        "turkish-content-markers:dizi,eklenti,filmmakinesi",
-        "turkish-search-hit"
-      ]
-    },
-    "short_addresses": [],
-    "repo_score": 75.6,
-    "repo_score_details": {
-      "score": 75.6,
-      "components": {
-        "declared_health": 30.0,
-        "freshness": 25.0,
-        "originality": 15.0,
-        "github_popularity": 0.0,
-        "coverage": 0.6,
-        "turkish_focus": 5.0
-      },
-      "metrics": {
-        "declared_down_count": 0,
-        "plugin_count": 3,
-        "freshness_days": 0.0,
-        "github_stars": 0,
-        "github_forks": 0,
         "fork": false,
         "self_contained": true
       }
@@ -3546,7 +3967,7 @@
       "owner-expand:bengutamga",
       "registry"
     ],
-    "checked_at": "2026-12-15T09:45:01Z",
+    "checked_at": "2026-12-16T05:43:01Z",
     "turkish": {
       "is_turkish": true,
       "score": 157,
@@ -3574,7 +3995,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 2,
-        "freshness_days": 4.7,
+        "freshness_days": 5.6,
         "github_stars": 0,
         "github_forks": 0,
         "fork": false,
@@ -3586,18 +4007,18 @@
     "name": "Pêvek Eklentilerim",
     "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
     "icon_url": null,
-    "repository": "ertugruldemiral9-lgtm/pevek-eklentileri",
-    "repository_url": "https://github.com/ertugruldemiral9-lgtm/pevek-eklentileri",
-    "repo_url": "https://raw.githubusercontent.com/ertugruldemiral9-lgtm/pevek-eklentileri/builds/repo.json",
+    "repository": "karabulutmehmet-cloud/pevek-eklentileri",
+    "repository_url": "https://github.com/karabulutmehmet-cloud/pevek-eklentileri",
+    "repo_url": "https://raw.githubusercontent.com/karabulutmehmet-cloud/pevek-eklentileri/builds/repo.json",
     "manifest_branch": "builds",
     "manifest_version": 1,
     "plugin_lists": [
       {
-        "url": "https://raw.githubusercontent.com/ertugruldemiral9-lgtm/pevek-eklentileri/builds/plugins.json",
+        "url": "https://raw.githubusercontent.com/karabulutmehmet-cloud/pevek-eklentileri/builds/plugins.json",
         "reachable": true,
         "count": 2,
-        "updated_at": "2026-12-15T08:36:30Z",
-        "source_repository": "ertugruldemiral9-lgtm/pevek-eklentileri",
+        "updated_at": "2026-12-15T21:45:13Z",
+        "source_repository": "karabulutmehmet-cloud/pevek-eklentileri",
         "languages": {
           "tr": 2
         },
@@ -3617,15 +4038,15 @@
     "parent": null,
     "self_contained": true,
     "plugin_source_repositories": [
-      "ertugruldemiral9-lgtm/pevek-eklentileri"
+      "karabulutmehmet-cloud/pevek-eklentileri"
     ],
-    "last_repo_push": "2026-12-15T08:36:31Z",
-    "last_manifest_update": "2026-12-15T08:29:30Z",
-    "last_plugins_update": "2026-12-15T08:36:30Z",
+    "last_repo_push": "2026-12-15T21:45:15Z",
+    "last_manifest_update": "2026-12-15T20:52:13Z",
+    "last_plugins_update": "2026-12-15T21:45:13Z",
     "discovered_by": [
       "repo-search:cloudstream eklenti in:name,description"
     ],
-    "checked_at": "2026-12-15T09:45:14Z",
+    "checked_at": "2026-12-16T05:43:16Z",
     "turkish": {
       "is_turkish": true,
       "score": 97,
@@ -3634,7 +4055,7 @@
       "tr_share": 1.0,
       "reasons": [
         "plugins-language-tr:2/2",
-        "turkish-content-markers:eklenti,hdfilmcehennemi,izle",
+        "turkish-content-markers:eklenti,hdfilmcehennemi,turk",
         "turkish-search-hit"
       ]
     },
@@ -3653,7 +4074,244 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 2,
-        "freshness_days": 0.0,
+        "freshness_days": 0.3,
+        "github_stars": 0,
+        "github_forks": 0,
+        "fork": false,
+        "self_contained": true
+      }
+    }
+  },
+  {
+    "name": "Pêvek Eklentilerim",
+    "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
+    "icon_url": null,
+    "repository": "heyder9647-create/pevek-eklentileri",
+    "repository_url": "https://github.com/heyder9647-create/pevek-eklentileri",
+    "repo_url": "https://raw.githubusercontent.com/heyder9647-create/pevek-eklentileri/builds/repo.json",
+    "manifest_branch": "builds",
+    "manifest_version": 1,
+    "plugin_lists": [
+      {
+        "url": "https://raw.githubusercontent.com/heyder9647-create/pevek-eklentileri/builds/plugins.json",
+        "reachable": true,
+        "count": 2,
+        "updated_at": "2026-12-15T23:30:50Z",
+        "source_repository": "heyder9647-create/pevek-eklentileri",
+        "languages": {
+          "tr": 2
+        },
+        "turkish_language_count": 2,
+        "declared_down_count": 0,
+        "declared_status_count": 2
+      }
+    ],
+    "plugin_count": 2,
+    "declared_down_count": 0,
+    "declared_status_count": 2,
+    "github_stars": 0,
+    "github_forks": 0,
+    "status": "active",
+    "archived": false,
+    "fork": false,
+    "parent": null,
+    "self_contained": true,
+    "plugin_source_repositories": [
+      "heyder9647-create/pevek-eklentileri"
+    ],
+    "last_repo_push": "2026-12-15T23:30:51Z",
+    "last_manifest_update": "2026-12-15T23:16:31Z",
+    "last_plugins_update": "2026-12-15T23:30:50Z",
+    "discovered_by": [
+      "repo-search:cloudstream eklenti in:name,description"
+    ],
+    "checked_at": "2026-12-16T05:43:14Z",
+    "turkish": {
+      "is_turkish": true,
+      "score": 92,
+      "tr_language_count": 2,
+      "language_total": 2,
+      "tr_share": 1.0,
+      "reasons": [
+        "plugins-language-tr:2/2",
+        "turkish-content-markers:eklenti,izle",
+        "turkish-search-hit"
+      ]
+    },
+    "short_addresses": [],
+    "repo_score": 75.4,
+    "repo_score_details": {
+      "score": 75.4,
+      "components": {
+        "declared_health": 30.0,
+        "freshness": 25.0,
+        "originality": 15.0,
+        "github_popularity": 0.0,
+        "coverage": 0.4,
+        "turkish_focus": 5.0
+      },
+      "metrics": {
+        "declared_down_count": 0,
+        "plugin_count": 2,
+        "freshness_days": 0.3,
+        "github_stars": 0,
+        "github_forks": 0,
+        "fork": false,
+        "self_contained": true
+      }
+    }
+  },
+  {
+    "name": "Pêvek Eklentilerim",
+    "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
+    "icon_url": null,
+    "repository": "zbabur45-art/pevek-eklentileri",
+    "repository_url": "https://github.com/zbabur45-art/pevek-eklentileri",
+    "repo_url": "https://raw.githubusercontent.com/zbabur45-art/pevek-eklentileri/builds/repo.json",
+    "manifest_branch": "builds",
+    "manifest_version": 1,
+    "plugin_lists": [
+      {
+        "url": "https://raw.githubusercontent.com/zbabur45-art/pevek-eklentileri/builds/plugins.json",
+        "reachable": true,
+        "count": 2,
+        "updated_at": "2026-12-15T22:27:13Z",
+        "source_repository": "zbabur45-art/pevek-eklentileri",
+        "languages": {
+          "tr": 2
+        },
+        "turkish_language_count": 2,
+        "declared_down_count": 0,
+        "declared_status_count": 2
+      }
+    ],
+    "plugin_count": 2,
+    "declared_down_count": 0,
+    "declared_status_count": 2,
+    "github_stars": 0,
+    "github_forks": 0,
+    "status": "active",
+    "archived": false,
+    "fork": false,
+    "parent": null,
+    "self_contained": true,
+    "plugin_source_repositories": [
+      "zbabur45-art/pevek-eklentileri"
+    ],
+    "last_repo_push": "2026-12-15T22:27:14Z",
+    "last_manifest_update": "2026-12-15T20:18:45Z",
+    "last_plugins_update": "2026-12-15T22:27:13Z",
+    "discovered_by": [
+      "repo-search:cloudstream eklenti in:name,description"
+    ],
+    "checked_at": "2026-12-16T05:43:37Z",
+    "turkish": {
+      "is_turkish": true,
+      "score": 92,
+      "tr_language_count": 2,
+      "language_total": 2,
+      "tr_share": 1.0,
+      "reasons": [
+        "plugins-language-tr:2/2",
+        "turkish-content-markers:eklenti,hdfilmcehennemi",
+        "turkish-search-hit"
+      ]
+    },
+    "short_addresses": [],
+    "repo_score": 75.4,
+    "repo_score_details": {
+      "score": 75.4,
+      "components": {
+        "declared_health": 30.0,
+        "freshness": 25.0,
+        "originality": 15.0,
+        "github_popularity": 0.0,
+        "coverage": 0.4,
+        "turkish_focus": 5.0
+      },
+      "metrics": {
+        "declared_down_count": 0,
+        "plugin_count": 2,
+        "freshness_days": 0.3,
+        "github_stars": 0,
+        "github_forks": 0,
+        "fork": false,
+        "self_contained": true
+      }
+    }
+  },
+  {
+    "name": "ccrtx Eklentilerim",
+    "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
+    "icon_url": null,
+    "repository": "zbabur45-art/ccrtx-eklentileri",
+    "repository_url": "https://github.com/zbabur45-art/ccrtx-eklentileri",
+    "repo_url": "https://raw.githubusercontent.com/zbabur45-art/ccrtx-eklentileri/builds/repo.json",
+    "manifest_branch": "builds",
+    "manifest_version": 1,
+    "plugin_lists": [
+      {
+        "url": "https://raw.githubusercontent.com/zbabur45-art/ccrtx-eklentileri/builds/plugins.json",
+        "reachable": true,
+        "count": 2,
+        "updated_at": "2026-12-15T22:31:08Z",
+        "source_repository": "zbabur45-art/ccrtx-eklentileri",
+        "languages": {
+          "tr": 2
+        },
+        "turkish_language_count": 2,
+        "declared_down_count": 0,
+        "declared_status_count": 2
+      }
+    ],
+    "plugin_count": 2,
+    "declared_down_count": 0,
+    "declared_status_count": 2,
+    "github_stars": 0,
+    "github_forks": 0,
+    "status": "active",
+    "archived": false,
+    "fork": false,
+    "parent": null,
+    "self_contained": true,
+    "plugin_source_repositories": [
+      "zbabur45-art/ccrtx-eklentileri"
+    ],
+    "last_repo_push": "2026-12-15T22:31:09Z",
+    "last_manifest_update": "2026-12-15T22:29:41Z",
+    "last_plugins_update": "2026-12-15T22:31:08Z",
+    "discovered_by": [
+      "repo-search:cloudstream eklenti in:name,description"
+    ],
+    "checked_at": "2026-12-16T05:43:37Z",
+    "turkish": {
+      "is_turkish": true,
+      "score": 92,
+      "tr_language_count": 2,
+      "language_total": 2,
+      "tr_share": 1.0,
+      "reasons": [
+        "plugins-language-tr:2/2",
+        "turkish-content-markers:eklenti,hdfilmcehennemi",
+        "turkish-search-hit"
+      ]
+    },
+    "short_addresses": [],
+    "repo_score": 75.4,
+    "repo_score_details": {
+      "score": 75.4,
+      "components": {
+        "declared_health": 30.0,
+        "freshness": 25.0,
+        "originality": 15.0,
+        "github_popularity": 0.0,
+        "coverage": 0.4,
+        "turkish_focus": 5.0
+      },
+      "metrics": {
+        "declared_down_count": 0,
+        "plugin_count": 2,
+        "freshness_days": 0.3,
         "github_stars": 0,
         "github_forks": 0,
         "fork": false,
@@ -3698,14 +4356,14 @@
     "plugin_source_repositories": [
       "kodlama155-ctrl/emir"
     ],
-    "last_repo_push": "2026-12-14T23:54:16Z",
+    "last_repo_push": "2026-12-15T17:37:11Z",
     "last_manifest_update": "2026-09-29T18:18:07Z",
     "last_plugins_update": "2026-09-29T20:18:01Z",
     "discovered_by": [
       "registry",
       "seed"
     ],
-    "checked_at": "2026-12-15T09:45:23Z",
+    "checked_at": "2026-12-16T05:43:17Z",
     "turkish": {
       "is_turkish": true,
       "score": 211,
@@ -3734,7 +4392,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 1,
-        "freshness_days": 0.4,
+        "freshness_days": 0.5,
         "github_stars": 0,
         "github_forks": 0,
         "fork": false,
@@ -3787,7 +4445,7 @@
       "registry",
       "repo-search:cloudstream eklenti in:name,description"
     ],
-    "checked_at": "2026-12-15T09:45:30Z",
+    "checked_at": "2026-12-16T05:43:24Z",
     "turkish": {
       "is_turkish": true,
       "score": 196,
@@ -3817,7 +4475,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 1,
-        "freshness_days": 0.6,
+        "freshness_days": 1.4,
         "github_stars": 0,
         "github_forks": 0,
         "fork": false,
@@ -3862,7 +4520,7 @@
     "plugin_source_repositories": [
       "babayaro1/pcsrepo"
     ],
-    "last_repo_push": "2026-12-15T02:10:30Z",
+    "last_repo_push": "2026-12-15T11:59:23Z",
     "last_manifest_update": "2026-12-12T11:53:21Z",
     "last_plugins_update": "2026-12-12T11:53:21Z",
     "discovered_by": [
@@ -3870,7 +4528,7 @@
       "registry",
       "repo-search:cloudstream eklenti in:name,description"
     ],
-    "checked_at": "2026-12-15T09:44:59Z",
+    "checked_at": "2026-12-16T05:43:00Z",
     "turkish": {
       "is_turkish": true,
       "score": 96,
@@ -3898,7 +4556,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 1,
-        "freshness_days": 0.3,
+        "freshness_days": 0.7,
         "github_stars": 0,
         "github_forks": 0,
         "fork": false,
@@ -3947,9 +4605,11 @@
     "last_manifest_update": "2026-12-15T06:56:47Z",
     "last_plugins_update": "2026-12-15T06:58:23Z",
     "discovered_by": [
+      "owner-expand:Ercument-Demir",
+      "registry",
       "repo-search:cloudstream eklenti in:name,description"
     ],
-    "checked_at": "2026-12-15T09:44:28Z",
+    "checked_at": "2026-12-16T05:42:31Z",
     "turkish": {
       "is_turkish": true,
       "score": 91,
@@ -3977,7 +4637,86 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 1,
-        "freshness_days": 0.1,
+        "freshness_days": 0.9,
+        "github_stars": 0,
+        "github_forks": 0,
+        "fork": false,
+        "self_contained": true
+      }
+    }
+  },
+  {
+    "name": "Pêvek Eklentilerim",
+    "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
+    "icon_url": null,
+    "repository": "sadoremi/pevek-eklentileri",
+    "repository_url": "https://github.com/sadoremi/pevek-eklentileri",
+    "repo_url": "https://raw.githubusercontent.com/sadoremi/pevek-eklentileri/builds/repo.json",
+    "manifest_branch": "builds",
+    "manifest_version": 1,
+    "plugin_lists": [
+      {
+        "url": "https://raw.githubusercontent.com/sadoremi/pevek-eklentileri/builds/plugins.json",
+        "reachable": true,
+        "count": 1,
+        "updated_at": "2026-12-15T21:06:51Z",
+        "source_repository": "sadoremi/pevek-eklentileri",
+        "languages": {
+          "tr": 1
+        },
+        "turkish_language_count": 1,
+        "declared_down_count": 0,
+        "declared_status_count": 1
+      }
+    ],
+    "plugin_count": 1,
+    "declared_down_count": 0,
+    "declared_status_count": 1,
+    "github_stars": 0,
+    "github_forks": 0,
+    "status": "active",
+    "archived": false,
+    "fork": false,
+    "parent": null,
+    "self_contained": true,
+    "plugin_source_repositories": [
+      "sadoremi/pevek-eklentileri"
+    ],
+    "last_repo_push": "2026-12-15T21:06:52Z",
+    "last_manifest_update": "2026-12-15T15:14:21Z",
+    "last_plugins_update": "2026-12-15T21:06:51Z",
+    "discovered_by": [
+      "repo-search:cloudstream eklenti in:name,description"
+    ],
+    "checked_at": "2026-12-16T05:43:29Z",
+    "turkish": {
+      "is_turkish": true,
+      "score": 91,
+      "tr_language_count": 1,
+      "language_total": 1,
+      "tr_share": 1.0,
+      "reasons": [
+        "plugins-language-tr:1/1",
+        "turkish-content-markers:eklenti,izle",
+        "turkish-search-hit"
+      ]
+    },
+    "short_addresses": [],
+    "repo_score": 75.2,
+    "repo_score_details": {
+      "score": 75.2,
+      "components": {
+        "declared_health": 30.0,
+        "freshness": 25.0,
+        "originality": 15.0,
+        "github_popularity": 0.0,
+        "coverage": 0.2,
+        "turkish_focus": 5.0
+      },
+      "metrics": {
+        "declared_down_count": 0,
+        "plugin_count": 1,
+        "freshness_days": 0.4,
         "github_stars": 0,
         "github_forks": 0,
         "fork": false,
@@ -4026,9 +4765,11 @@
     "last_manifest_update": "2026-12-15T05:48:30Z",
     "last_plugins_update": "2026-12-15T05:49:50Z",
     "discovered_by": [
+      "owner-expand:ugurserdarsevda-ui",
+      "registry",
       "repo-search:cloudstream eklenti in:name,description"
     ],
-    "checked_at": "2026-12-15T09:45:40Z",
+    "checked_at": "2026-12-16T05:43:34Z",
     "turkish": {
       "is_turkish": true,
       "score": 91,
@@ -4056,7 +4797,86 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 1,
-        "freshness_days": 0.2,
+        "freshness_days": 1.0,
+        "github_stars": 0,
+        "github_forks": 0,
+        "fork": false,
+        "self_contained": true
+      }
+    }
+  },
+  {
+    "name": "Pêvek Eklentilerim",
+    "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
+    "icon_url": null,
+    "repository": "cemyasinb/pevek-eklentileri",
+    "repository_url": "https://github.com/cemyasinb/pevek-eklentileri",
+    "repo_url": "https://raw.githubusercontent.com/cemyasinb/pevek-eklentileri/builds/repo.json",
+    "manifest_branch": "builds",
+    "manifest_version": 1,
+    "plugin_lists": [
+      {
+        "url": "https://raw.githubusercontent.com/cemyasinb/pevek-eklentileri/builds/plugins.json",
+        "reachable": true,
+        "count": 1,
+        "updated_at": "2026-12-15T15:56:55Z",
+        "source_repository": "cemyasinb/pevek-eklentileri",
+        "languages": {
+          "tr": 1
+        },
+        "turkish_language_count": 1,
+        "declared_down_count": 0,
+        "declared_status_count": 1
+      }
+    ],
+    "plugin_count": 1,
+    "declared_down_count": 0,
+    "declared_status_count": 1,
+    "github_stars": 0,
+    "github_forks": 0,
+    "status": "active",
+    "archived": false,
+    "fork": false,
+    "parent": null,
+    "self_contained": true,
+    "plugin_source_repositories": [
+      "cemyasinb/pevek-eklentileri"
+    ],
+    "last_repo_push": "2026-12-15T15:56:56Z",
+    "last_manifest_update": "2026-12-15T15:55:43Z",
+    "last_plugins_update": "2026-12-15T15:56:55Z",
+    "discovered_by": [
+      "repo-search:cloudstream eklenti in:name,description"
+    ],
+    "checked_at": "2026-12-16T05:43:05Z",
+    "turkish": {
+      "is_turkish": true,
+      "score": 86,
+      "tr_language_count": 1,
+      "language_total": 1,
+      "tr_share": 1.0,
+      "reasons": [
+        "plugins-language-tr:1/1",
+        "turkish-content-markers:eklenti",
+        "turkish-search-hit"
+      ]
+    },
+    "short_addresses": [],
+    "repo_score": 75.2,
+    "repo_score_details": {
+      "score": 75.2,
+      "components": {
+        "declared_health": 30.0,
+        "freshness": 25.0,
+        "originality": 15.0,
+        "github_popularity": 0.0,
+        "coverage": 0.2,
+        "turkish_focus": 5.0
+      },
+      "metrics": {
+        "declared_down_count": 0,
+        "plugin_count": 1,
+        "freshness_days": 0.6,
         "github_stars": 0,
         "github_forks": 0,
         "fork": false,
@@ -4109,7 +4929,7 @@
       "registry",
       "repo-search:cloudstream eklenti in:name,description"
     ],
-    "checked_at": "2026-12-15T09:45:02Z",
+    "checked_at": "2026-12-16T05:43:02Z",
     "turkish": {
       "is_turkish": true,
       "score": 107,
@@ -4137,7 +4957,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 7,
-        "freshness_days": 8.9,
+        "freshness_days": 9.7,
         "github_stars": 1,
         "github_forks": 0,
         "fork": false,
@@ -4193,7 +5013,7 @@
       "owner-expand:pisovo-5031",
       "registry"
     ],
-    "checked_at": "2026-12-15T09:45:30Z",
+    "checked_at": "2026-12-16T05:43:24Z",
     "turkish": {
       "is_turkish": true,
       "score": 245,
@@ -4224,7 +5044,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 118,
-        "freshness_days": 0.1,
+        "freshness_days": 0.9,
         "github_stars": 0,
         "github_forks": 0,
         "fork": false,
@@ -4275,7 +5095,7 @@
     "discovered_by": [
       "registry"
     ],
-    "checked_at": "2026-12-15T09:44:55Z",
+    "checked_at": "2026-12-16T05:42:56Z",
     "turkish": {
       "is_turkish": true,
       "score": 210,
@@ -4303,7 +5123,7 @@
       "metrics": {
         "declared_down_count": 1,
         "plugin_count": 41,
-        "freshness_days": 35.6,
+        "freshness_days": 36.4,
         "github_stars": 0,
         "github_forks": 0,
         "fork": false,
@@ -4357,7 +5177,7 @@
       "owner-expand:Wiojelt",
       "registry"
     ],
-    "checked_at": "2026-12-15T09:44:43Z",
+    "checked_at": "2026-12-16T05:42:44Z",
     "turkish": {
       "is_turkish": true,
       "score": 170,
@@ -4386,7 +5206,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 14,
-        "freshness_days": 12.7,
+        "freshness_days": 13.6,
         "github_stars": 2,
         "github_forks": 0,
         "fork": false,
@@ -4435,9 +5255,10 @@
     "last_manifest_update": "2026-09-15T16:52:20Z",
     "last_plugins_update": "2026-11-19T15:59:08Z",
     "discovered_by": [
+      "code-search:filename:repo.json \"pluginLists\" \"Türkçe\"",
       "registry"
     ],
-    "checked_at": "2026-12-15T09:45:16Z",
+    "checked_at": "2026-12-16T05:43:11Z",
     "turkish": {
       "is_turkish": true,
       "score": 172,
@@ -4465,7 +5286,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 7,
-        "freshness_days": 25.7,
+        "freshness_days": 26.6,
         "github_stars": 0,
         "github_forks": 0,
         "fork": false,
@@ -4515,9 +5336,11 @@
     "last_manifest_update": "2026-12-15T08:21:07Z",
     "last_plugins_update": "2026-12-15T08:30:39Z",
     "discovered_by": [
+      "owner-expand:tvboxdeney-glitch",
+      "registry",
       "repo-search:cloudstream eklenti in:name,description"
     ],
-    "checked_at": "2026-12-15T09:45:39Z",
+    "checked_at": "2026-12-16T05:43:33Z",
     "turkish": {
       "is_turkish": true,
       "score": 92,
@@ -4545,7 +5368,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 4,
-        "freshness_days": 0.1,
+        "freshness_days": 0.9,
         "github_stars": 0,
         "github_forks": 0,
         "fork": false,
@@ -4599,7 +5422,7 @@
       "owner-expand:pisovo-5031",
       "registry"
     ],
-    "checked_at": "2026-12-15T09:45:30Z",
+    "checked_at": "2026-12-16T05:43:24Z",
     "turkish": {
       "is_turkish": true,
       "score": 240,
@@ -4630,7 +5453,7 @@
       "metrics": {
         "declared_down_count": 1,
         "plugin_count": 46,
-        "freshness_days": 0.6,
+        "freshness_days": 1.4,
         "github_stars": 0,
         "github_forks": 0,
         "fork": false,
@@ -4652,7 +5475,7 @@
         "url": "https://github.com/dr-octagon/Cloudstream-BronzeCloud/raw/refs/heads/builds/plugins_stable.json",
         "reachable": true,
         "count": 64,
-        "updated_at": "2026-12-14T16:53:00Z",
+        "updated_at": "2026-12-15T10:49:50Z",
         "source_repository": "dr-octagon/Cloudstream-BronzeCloud",
         "languages": {
           "en": 1,
@@ -4677,13 +5500,13 @@
     "plugin_source_repositories": [
       "dr-octagon/Cloudstream-BronzeCloud"
     ],
-    "last_repo_push": "2026-12-15T06:37:06Z",
+    "last_repo_push": "2026-12-16T03:33:15Z",
     "last_manifest_update": "2026-09-04T13:01:43Z",
-    "last_plugins_update": "2026-12-14T16:53:00Z",
+    "last_plugins_update": "2026-12-15T10:49:50Z",
     "discovered_by": [
       "registry"
     ],
-    "checked_at": "2026-12-15T09:45:13Z",
+    "checked_at": "2026-12-16T05:43:09Z",
     "turkish": {
       "is_turkish": true,
       "score": 210,
@@ -4778,7 +5601,7 @@
       "registry",
       "repo-search:Kekik cloudstream in:name,description"
     ],
-    "checked_at": "2026-12-15T09:45:25Z",
+    "checked_at": "2026-12-16T05:43:19Z",
     "turkish": {
       "is_turkish": true,
       "score": 255,
@@ -4808,7 +5631,7 @@
       "metrics": {
         "declared_down_count": 2,
         "plugin_count": 61,
-        "freshness_days": 106.3,
+        "freshness_days": 107.2,
         "github_stars": 1,
         "github_forks": 0,
         "fork": false,
@@ -4861,7 +5684,7 @@
       "registry",
       "repo-search:cloudstream eklenti in:name,description"
     ],
-    "checked_at": "2026-12-15T09:44:51Z",
+    "checked_at": "2026-12-16T05:42:52Z",
     "turkish": {
       "is_turkish": true,
       "score": 101,
@@ -4889,7 +5712,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 1,
-        "freshness_days": 8.6,
+        "freshness_days": 9.4,
         "github_stars": 0,
         "github_forks": 0,
         "fork": false,
@@ -4943,7 +5766,7 @@
       "registry",
       "repo-search:cloudstream eklenti in:name,description"
     ],
-    "checked_at": "2026-12-15T09:44:53Z",
+    "checked_at": "2026-12-16T05:42:54Z",
     "turkish": {
       "is_turkish": true,
       "score": 114,
@@ -4971,7 +5794,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 5,
-        "freshness_days": 16.4,
+        "freshness_days": 17.2,
         "github_stars": 0,
         "github_forks": 0,
         "fork": false,
@@ -5024,7 +5847,7 @@
       "owner-expand:GitLatte",
       "registry"
     ],
-    "checked_at": "2026-12-15T09:44:30Z",
+    "checked_at": "2026-12-16T05:42:32Z",
     "turkish": {
       "is_turkish": true,
       "score": 176,
@@ -5052,7 +5875,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 12,
-        "freshness_days": 96.8,
+        "freshness_days": 97.6,
         "github_stars": 13,
         "github_forks": 2,
         "fork": false,
@@ -5109,7 +5932,7 @@
       "repo-search:Kekik cloudstream in:name,description",
       "repo-search:cloudstream Türkçe in:name,description"
     ],
-    "checked_at": "2026-12-15T09:45:00Z",
+    "checked_at": "2026-12-16T05:43:00Z",
     "turkish": {
       "is_turkish": true,
       "score": 246,
@@ -5139,7 +5962,7 @@
       "metrics": {
         "declared_down_count": 13,
         "plugin_count": 35,
-        "freshness_days": 4.6,
+        "freshness_days": 5.5,
         "github_stars": 0,
         "github_forks": 0,
         "fork": false,
@@ -5193,7 +6016,7 @@
       "repo-search:cloudstream Türkçe in:name,description",
       "repo-search:cloudstream eklenti in:name,description"
     ],
-    "checked_at": "2026-12-15T09:45:27Z",
+    "checked_at": "2026-12-16T05:43:21Z",
     "turkish": {
       "is_turkish": true,
       "score": 194,
@@ -5222,7 +6045,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 14,
-        "freshness_days": 49.7,
+        "freshness_days": 50.5,
         "github_stars": 0,
         "github_forks": 0,
         "fork": false,
@@ -5275,7 +6098,7 @@
       "registry",
       "repo-search:cloudstream eklenti in:name,description"
     ],
-    "checked_at": "2026-12-15T09:45:27Z",
+    "checked_at": "2026-12-16T05:43:22Z",
     "turkish": {
       "is_turkish": true,
       "score": 194,
@@ -5304,7 +6127,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 14,
-        "freshness_days": 49.6,
+        "freshness_days": 50.4,
         "github_stars": 0,
         "github_forks": 0,
         "fork": false,
@@ -5358,7 +6181,7 @@
       "repo-search:cloudstream Türkçe in:name,description",
       "repo-search:cloudstream eklenti in:name,description"
     ],
-    "checked_at": "2026-12-15T09:45:18Z",
+    "checked_at": "2026-12-16T05:43:13Z",
     "turkish": {
       "is_turkish": true,
       "score": 177,
@@ -5387,7 +6210,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 2,
-        "freshness_days": 38.4,
+        "freshness_days": 39.2,
         "github_stars": 2,
         "github_forks": 0,
         "fork": false,
@@ -5441,7 +6264,7 @@
       "registry",
       "repo-search:cloudstream eklenti in:name,description"
     ],
-    "checked_at": "2026-12-15T09:45:07Z",
+    "checked_at": "2026-12-16T05:43:06Z",
     "turkish": {
       "is_turkish": true,
       "score": 102,
@@ -5469,7 +6292,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 3,
-        "freshness_days": 57.6,
+        "freshness_days": 58.4,
         "github_stars": 5,
         "github_forks": 0,
         "fork": false,
@@ -5525,7 +6348,7 @@
       "owner-expand:arcilingir",
       "registry"
     ],
-    "checked_at": "2026-12-15T09:44:56Z",
+    "checked_at": "2026-12-16T05:42:57Z",
     "turkish": {
       "is_turkish": true,
       "score": 245,
@@ -5556,7 +6379,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 118,
-        "freshness_days": 0.1,
+        "freshness_days": 0.9,
         "github_stars": 0,
         "github_forks": 0,
         "fork": true,
@@ -5608,7 +6431,7 @@
       "owner-expand:arcilingir",
       "registry"
     ],
-    "checked_at": "2026-12-15T09:44:57Z",
+    "checked_at": "2026-12-16T05:42:58Z",
     "turkish": {
       "is_turkish": true,
       "score": 210,
@@ -5636,7 +6459,7 @@
       "metrics": {
         "declared_down_count": 1,
         "plugin_count": 41,
-        "freshness_days": 74.9,
+        "freshness_days": 75.7,
         "github_stars": 0,
         "github_forks": 0,
         "fork": true,
@@ -5685,7 +6508,7 @@
     "discovered_by": [
       "registry"
     ],
-    "checked_at": "2026-12-15T09:44:46Z",
+    "checked_at": "2026-12-16T05:42:47Z",
     "turkish": {
       "is_turkish": true,
       "score": 155,
@@ -5714,7 +6537,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 4,
-        "freshness_days": 19.7,
+        "freshness_days": 20.6,
         "github_stars": 1,
         "github_forks": 0,
         "fork": false,
@@ -5763,13 +6586,14 @@
     "last_manifest_update": "2026-08-24T20:58:31Z",
     "last_plugins_update": "2026-08-24T21:48:05Z",
     "discovered_by": [
+      "code-search:filename:repo.json \"pluginLists\" \"Türkçe\"",
       "owner-expand:Ripplay",
       "registry",
       "repo-search:cloudstream Türkçe in:name,description",
       "repo-search:cloudstream repo Türkçe in:name,description",
       "seed"
     ],
-    "checked_at": "2026-12-15T09:44:37Z",
+    "checked_at": "2026-12-16T05:42:39Z",
     "turkish": {
       "is_turkish": true,
       "score": 328,
@@ -5800,7 +6624,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 13,
-        "freshness_days": 112.5,
+        "freshness_days": 113.3,
         "github_stars": 7,
         "github_forks": 0,
         "fork": false,
@@ -5849,11 +6673,12 @@
     "last_manifest_update": "2026-10-27T20:13:52Z",
     "last_plugins_update": "2026-10-27T21:55:21Z",
     "discovered_by": [
+      "code-search:filename:repo.json \"pluginLists\" \"Türkçe\"",
       "owner-expand:karayel90",
       "registry",
       "repo-search:cloudstream Turkish in:name,description"
     ],
-    "checked_at": "2026-12-15T09:45:22Z",
+    "checked_at": "2026-12-16T05:43:17Z",
     "turkish": {
       "is_turkish": true,
       "score": 161,
@@ -5882,7 +6707,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 1,
-        "freshness_days": 48.5,
+        "freshness_days": 49.3,
         "github_stars": 1,
         "github_forks": 0,
         "fork": false,
@@ -5932,7 +6757,7 @@
       "owner-expand:Wiojelt",
       "registry"
     ],
-    "checked_at": "2026-12-15T09:44:44Z",
+    "checked_at": "2026-12-16T05:42:45Z",
     "turkish": {
       "is_turkish": true,
       "score": 145,
@@ -5961,7 +6786,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 8,
-        "freshness_days": 26.5,
+        "freshness_days": 27.4,
         "github_stars": 0,
         "github_forks": 0,
         "fork": false,
@@ -6015,7 +6840,7 @@
       "owner-expand:arcilingir",
       "registry"
     ],
-    "checked_at": "2026-12-15T09:44:56Z",
+    "checked_at": "2026-12-16T05:42:57Z",
     "turkish": {
       "is_turkish": true,
       "score": 240,
@@ -6046,7 +6871,7 @@
       "metrics": {
         "declared_down_count": 1,
         "plugin_count": 46,
-        "freshness_days": 0.6,
+        "freshness_days": 1.4,
         "github_stars": 0,
         "github_forks": 0,
         "fork": true,
@@ -6099,7 +6924,7 @@
       "registry",
       "repo-search:cloudstream Türkçe in:name,description"
     ],
-    "checked_at": "2026-12-15T09:45:14Z",
+    "checked_at": "2026-12-16T05:43:10Z",
     "turkish": {
       "is_turkish": true,
       "score": 99,
@@ -6127,7 +6952,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 4,
-        "freshness_days": 44.7,
+        "freshness_days": 45.5,
         "github_stars": 0,
         "github_forks": 0,
         "fork": false,
@@ -6180,7 +7005,7 @@
       "registry",
       "repo-search:cloudstream eklenti in:name,description"
     ],
-    "checked_at": "2026-12-15T09:44:27Z",
+    "checked_at": "2026-12-16T05:42:30Z",
     "turkish": {
       "is_turkish": true,
       "score": 97,
@@ -6208,7 +7033,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 2,
-        "freshness_days": 77.8,
+        "freshness_days": 78.6,
         "github_stars": 0,
         "github_forks": 0,
         "fork": false,
@@ -6259,7 +7084,7 @@
     "discovered_by": [
       "registry"
     ],
-    "checked_at": "2026-12-15T09:45:01Z",
+    "checked_at": "2026-12-16T05:43:01Z",
     "turkish": {
       "is_turkish": true,
       "score": 141,
@@ -6287,7 +7112,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 1,
-        "freshness_days": 8.6,
+        "freshness_days": 9.4,
         "github_stars": 0,
         "github_forks": 0,
         "fork": true,
@@ -6340,7 +7165,7 @@
       "registry",
       "repo-search:cloudstream eklenti in:name,description"
     ],
-    "checked_at": "2026-12-15T09:45:42Z",
+    "checked_at": "2026-12-16T05:43:36Z",
     "turkish": {
       "is_turkish": true,
       "score": 96,
@@ -6368,7 +7193,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 1,
-        "freshness_days": 32.5,
+        "freshness_days": 33.4,
         "github_stars": 0,
         "github_forks": 0,
         "fork": false,
@@ -6421,7 +7246,7 @@
       "registry",
       "repo-search:cloudstream eklenti in:name,description"
     ],
-    "checked_at": "2026-12-15T09:45:19Z",
+    "checked_at": "2026-12-16T05:43:14Z",
     "turkish": {
       "is_turkish": true,
       "score": 96,
@@ -6449,7 +7274,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 1,
-        "freshness_days": 71.7,
+        "freshness_days": 72.5,
         "github_stars": 0,
         "github_forks": 0,
         "fork": false,
@@ -6471,7 +7296,7 @@
         "url": "https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/catalogs/live/plugins.json?v=38",
         "reachable": true,
         "count": 28,
-        "updated_at": "2026-12-14T19:52:20Z",
+        "updated_at": "2026-12-15T13:23:04Z",
         "source_repository": "Wiojelt/WioSpor",
         "languages": {
           "en": 2,
@@ -6497,12 +7322,12 @@
     ],
     "last_repo_push": "2026-10-01T18:07:09Z",
     "last_manifest_update": "2026-10-01T18:07:07Z",
-    "last_plugins_update": "2026-12-14T19:52:20Z",
+    "last_plugins_update": "2026-12-15T13:23:04Z",
     "discovered_by": [
       "owner-expand:arcilingir",
       "registry"
     ],
-    "checked_at": "2026-12-15T09:44:57Z",
+    "checked_at": "2026-12-16T05:42:57Z",
     "turkish": {
       "is_turkish": true,
       "score": 156,
@@ -6532,7 +7357,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 28,
-        "freshness_days": 0.6,
+        "freshness_days": 0.7,
         "github_stars": 0,
         "github_forks": 0,
         "fork": true,
@@ -6585,7 +7410,7 @@
       "registry",
       "repo-search:cloudstream Türkçe in:name,description"
     ],
-    "checked_at": "2026-12-15T09:45:32Z",
+    "checked_at": "2026-12-16T05:43:26Z",
     "turkish": {
       "is_turkish": true,
       "score": 251,
@@ -6617,93 +7442,11 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 36,
-        "freshness_days": 30.6,
+        "freshness_days": 31.4,
         "github_stars": 0,
         "github_forks": 0,
         "fork": false,
         "self_contained": false
-      }
-    }
-  },
-  {
-    "name": "TR Dizi & Film Deposu",
-    "description": "CloudStream 3 icin 9 kaynakli Turkce dizi ve film eklenti deposu",
-    "icon_url": null,
-    "repository": "MALEMADRE/cloudstream-extensions",
-    "repository_url": "https://github.com/MALEMADRE/cloudstream-extensions",
-    "repo_url": "https://raw.githubusercontent.com/MALEMADRE/cloudstream-extensions/main/repo.json",
-    "manifest_branch": "main",
-    "manifest_version": 1,
-    "plugin_lists": [
-      {
-        "url": "https://raw.githubusercontent.com/MALEMADRE/cloudstream-extensions/builds/plugins.json",
-        "reachable": true,
-        "count": 9,
-        "updated_at": "2026-12-08T23:06:59Z",
-        "source_repository": "MALEMADRE/cloudstream-extensions",
-        "languages": {
-          "tr": 9
-        },
-        "turkish_language_count": 9,
-        "declared_down_count": 4,
-        "declared_status_count": 9
-      }
-    ],
-    "plugin_count": 9,
-    "declared_down_count": 4,
-    "declared_status_count": 9,
-    "github_stars": 0,
-    "github_forks": 0,
-    "status": "active",
-    "archived": false,
-    "fork": false,
-    "parent": null,
-    "self_contained": true,
-    "plugin_source_repositories": [
-      "MALEMADRE/cloudstream-extensions"
-    ],
-    "last_repo_push": "2026-12-08T23:07:00Z",
-    "last_manifest_update": "2026-12-01T17:08:13Z",
-    "last_plugins_update": "2026-12-08T23:06:59Z",
-    "discovered_by": [
-      "owner-expand:MALEMADRE",
-      "registry",
-      "repo-search:cloudstream eklenti in:name,description"
-    ],
-    "checked_at": "2026-12-15T09:44:34Z",
-    "turkish": {
-      "is_turkish": true,
-      "score": 184,
-      "tr_language_count": 9,
-      "language_total": 9,
-      "tr_share": 1.0,
-      "reasons": [
-        "plugins-language-tr:9/9",
-        "explicit-turkish-repo:turk,turkce",
-        "turkish-content-markers:dizi,dizipal,eklenti,filmmakinesi,hdfilmcehennemi,izle,turk",
-        "turkish-search-hit"
-      ]
-    },
-    "short_addresses": [],
-    "repo_score": 63.5,
-    "repo_score_details": {
-      "score": 63.5,
-      "components": {
-        "declared_health": 16.7,
-        "freshness": 25.0,
-        "originality": 15.0,
-        "github_popularity": 0.0,
-        "coverage": 1.8,
-        "turkish_focus": 5.0
-      },
-      "metrics": {
-        "declared_down_count": 4,
-        "plugin_count": 9,
-        "freshness_days": 6.4,
-        "github_stars": 0,
-        "github_forks": 0,
-        "fork": false,
-        "self_contained": true
       }
     }
   },
@@ -6753,7 +7496,7 @@
     "discovered_by": [
       "registry"
     ],
-    "checked_at": "2026-12-15T09:44:38Z",
+    "checked_at": "2026-12-16T05:42:41Z",
     "turkish": {
       "is_turkish": true,
       "score": 150,
@@ -6780,7 +7523,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 73,
-        "freshness_days": 61.8,
+        "freshness_days": 62.7,
         "github_stars": 1,
         "github_forks": 0,
         "fork": true,
@@ -6832,7 +7575,7 @@
       "owner-expand:qera18",
       "registry"
     ],
-    "checked_at": "2026-12-15T09:45:33Z",
+    "checked_at": "2026-12-16T05:43:27Z",
     "turkish": {
       "is_turkish": true,
       "score": 81,
@@ -6859,7 +7602,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 1,
-        "freshness_days": 97.1,
+        "freshness_days": 97.9,
         "github_stars": 0,
         "github_forks": 0,
         "fork": false,
@@ -6915,7 +7658,7 @@
       "registry",
       "repo-search:cloudstream Turkish in:name,description"
     ],
-    "checked_at": "2026-12-15T09:45:02Z",
+    "checked_at": "2026-12-16T05:43:02Z",
     "turkish": {
       "is_turkish": true,
       "score": 207,
@@ -6946,7 +7689,7 @@
       "metrics": {
         "declared_down_count": 15,
         "plugin_count": 36,
-        "freshness_days": 39.1,
+        "freshness_days": 40.0,
         "github_stars": 1,
         "github_forks": 0,
         "fork": false,
@@ -7000,7 +7743,7 @@
     "discovered_by": [
       "registry"
     ],
-    "checked_at": "2026-12-15T09:44:24Z",
+    "checked_at": "2026-12-16T05:42:26Z",
     "turkish": {
       "is_turkish": true,
       "score": 150,
@@ -7027,7 +7770,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 73,
-        "freshness_days": 61.8,
+        "freshness_days": 62.7,
         "github_stars": 0,
         "github_forks": 0,
         "fork": true,
@@ -7081,7 +7824,7 @@
     "discovered_by": [
       "registry"
     ],
-    "checked_at": "2026-12-15T09:44:49Z",
+    "checked_at": "2026-12-16T05:42:50Z",
     "turkish": {
       "is_turkish": true,
       "score": 150,
@@ -7108,7 +7851,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 73,
-        "freshness_days": 61.8,
+        "freshness_days": 62.7,
         "github_stars": 0,
         "github_forks": 0,
         "fork": true,
@@ -7159,7 +7902,7 @@
     "discovered_by": [
       "registry"
     ],
-    "checked_at": "2026-12-15T09:44:24Z",
+    "checked_at": "2026-12-16T05:42:26Z",
     "turkish": {
       "is_turkish": true,
       "score": 210,
@@ -7187,7 +7930,7 @@
       "metrics": {
         "declared_down_count": 2,
         "plugin_count": 52,
-        "freshness_days": 80.5,
+        "freshness_days": 81.4,
         "github_stars": 0,
         "github_forks": 0,
         "fork": true,
@@ -7240,7 +7983,7 @@
     "discovered_by": [
       "registry"
     ],
-    "checked_at": "2026-12-15T09:45:32Z",
+    "checked_at": "2026-12-16T05:43:26Z",
     "turkish": {
       "is_turkish": true,
       "score": 150,
@@ -7267,11 +8010,93 @@
       "metrics": {
         "declared_down_count": 2,
         "plugin_count": 58,
-        "freshness_days": 47.9,
+        "freshness_days": 48.7,
         "github_stars": 0,
         "github_forks": 0,
         "fork": true,
         "self_contained": false
+      }
+    }
+  },
+  {
+    "name": "TR Dizi & Film Deposu",
+    "description": "CloudStream 3 icin 9 kaynakli Turkce dizi ve film eklenti deposu",
+    "icon_url": null,
+    "repository": "MALEMADRE/cloudstream-extensions",
+    "repository_url": "https://github.com/MALEMADRE/cloudstream-extensions",
+    "repo_url": "https://raw.githubusercontent.com/MALEMADRE/cloudstream-extensions/main/repo.json",
+    "manifest_branch": "main",
+    "manifest_version": 1,
+    "plugin_lists": [
+      {
+        "url": "https://raw.githubusercontent.com/MALEMADRE/cloudstream-extensions/builds/plugins.json",
+        "reachable": true,
+        "count": 9,
+        "updated_at": "2026-12-08T23:06:59Z",
+        "source_repository": "MALEMADRE/cloudstream-extensions",
+        "languages": {
+          "tr": 9
+        },
+        "turkish_language_count": 9,
+        "declared_down_count": 4,
+        "declared_status_count": 9
+      }
+    ],
+    "plugin_count": 9,
+    "declared_down_count": 4,
+    "declared_status_count": 9,
+    "github_stars": 0,
+    "github_forks": 0,
+    "status": "active",
+    "archived": false,
+    "fork": false,
+    "parent": null,
+    "self_contained": true,
+    "plugin_source_repositories": [
+      "MALEMADRE/cloudstream-extensions"
+    ],
+    "last_repo_push": "2026-12-08T23:07:00Z",
+    "last_manifest_update": "2026-12-01T17:08:13Z",
+    "last_plugins_update": "2026-12-08T23:06:59Z",
+    "discovered_by": [
+      "owner-expand:MALEMADRE",
+      "registry",
+      "repo-search:cloudstream eklenti in:name,description"
+    ],
+    "checked_at": "2026-12-16T05:42:36Z",
+    "turkish": {
+      "is_turkish": true,
+      "score": 184,
+      "tr_language_count": 9,
+      "language_total": 9,
+      "tr_share": 1.0,
+      "reasons": [
+        "plugins-language-tr:9/9",
+        "explicit-turkish-repo:turk,turkce",
+        "turkish-content-markers:dizi,dizipal,eklenti,filmmakinesi,hdfilmcehennemi,izle,turk",
+        "turkish-search-hit"
+      ]
+    },
+    "short_addresses": [],
+    "repo_score": 60.5,
+    "repo_score_details": {
+      "score": 60.5,
+      "components": {
+        "declared_health": 16.7,
+        "freshness": 22.0,
+        "originality": 15.0,
+        "github_popularity": 0.0,
+        "coverage": 1.8,
+        "turkish_focus": 5.0
+      },
+      "metrics": {
+        "declared_down_count": 4,
+        "plugin_count": 9,
+        "freshness_days": 7.3,
+        "github_stars": 0,
+        "github_forks": 0,
+        "fork": false,
+        "self_contained": true
       }
     }
   },
@@ -7314,9 +8139,10 @@
     "last_manifest_update": "2026-09-05T23:02:28Z",
     "last_plugins_update": "2026-09-05T22:51:00Z",
     "discovered_by": [
+      "code-search:filename:repo.json \"pluginLists\" \"Türkçe\"",
       "registry"
     ],
-    "checked_at": "2026-12-15T09:44:27Z",
+    "checked_at": "2026-12-16T05:42:29Z",
     "turkish": {
       "is_turkish": true,
       "score": 90,
@@ -7345,7 +8171,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 1,
-        "freshness_days": 100.4,
+        "freshness_days": 101.3,
         "github_stars": 1,
         "github_forks": 0,
         "fork": false,
@@ -7396,7 +8222,7 @@
       "registry",
       "repo-search:cloudstream Turkish in:name,description"
     ],
-    "checked_at": "2026-12-15T09:45:39Z",
+    "checked_at": "2026-12-16T05:43:32Z",
     "turkish": {
       "is_turkish": true,
       "score": 85,
@@ -7424,7 +8250,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 5,
-        "freshness_days": 13.4,
+        "freshness_days": 14.2,
         "github_stars": 0,
         "github_forks": 0,
         "fork": false,
@@ -7478,7 +8304,7 @@
       "owner-expand:adilem",
       "registry"
     ],
-    "checked_at": "2026-12-15T09:44:50Z",
+    "checked_at": "2026-12-16T05:42:51Z",
     "turkish": {
       "is_turkish": true,
       "score": 145,
@@ -7505,7 +8331,7 @@
       "metrics": {
         "declared_down_count": 2,
         "plugin_count": 67,
-        "freshness_days": 123.7,
+        "freshness_days": 124.5,
         "github_stars": 0,
         "github_forks": 3,
         "fork": true,
@@ -7557,7 +8383,7 @@
       "owner-expand:pisovo-5031",
       "registry"
     ],
-    "checked_at": "2026-12-15T09:45:32Z",
+    "checked_at": "2026-12-16T05:43:26Z",
     "turkish": {
       "is_turkish": true,
       "score": 127,
@@ -7587,7 +8413,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 2,
-        "freshness_days": 83.0,
+        "freshness_days": 83.8,
         "github_stars": 0,
         "github_forks": 0,
         "fork": false,
@@ -7640,7 +8466,7 @@
       "owner-expand:arcilingir",
       "registry"
     ],
-    "checked_at": "2026-12-15T09:44:54Z",
+    "checked_at": "2026-12-16T05:42:54Z",
     "turkish": {
       "is_turkish": true,
       "score": 192,
@@ -7668,7 +8494,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 25,
-        "freshness_days": 49.5,
+        "freshness_days": 50.3,
         "github_stars": 0,
         "github_forks": 0,
         "fork": true,
@@ -7722,7 +8548,7 @@
       "owner-expand:qera18",
       "registry"
     ],
-    "checked_at": "2026-12-15T09:45:33Z",
+    "checked_at": "2026-12-16T05:43:27Z",
     "turkish": {
       "is_turkish": true,
       "score": 145,
@@ -7749,7 +8575,7 @@
       "metrics": {
         "declared_down_count": 2,
         "plugin_count": 67,
-        "freshness_days": 123.7,
+        "freshness_days": 124.5,
         "github_stars": 0,
         "github_forks": 0,
         "fork": true,
@@ -7798,7 +8624,7 @@
     "discovered_by": [
       "registry"
     ],
-    "checked_at": "2026-12-15T09:45:26Z",
+    "checked_at": "2026-12-16T05:43:21Z",
     "turkish": {
       "is_turkish": true,
       "score": 35,
@@ -7826,7 +8652,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 2,
-        "freshness_days": 183.0,
+        "freshness_days": 183.8,
         "github_stars": 3,
         "github_forks": 0,
         "fork": false,
@@ -7878,7 +8704,7 @@
       "owner-expand:Bymesut1",
       "registry"
     ],
-    "checked_at": "2026-12-15T09:44:25Z",
+    "checked_at": "2026-12-16T05:42:28Z",
     "turkish": {
       "is_turkish": true,
       "score": 114,
@@ -7907,7 +8733,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 9,
-        "freshness_days": 50.7,
+        "freshness_days": 51.5,
         "github_stars": 0,
         "github_forks": 0,
         "fork": true,
@@ -7959,7 +8785,7 @@
       "owner-expand:Wiojelt",
       "registry"
     ],
-    "checked_at": "2026-12-15T09:44:45Z",
+    "checked_at": "2026-12-16T05:42:47Z",
     "turkish": {
       "is_turkish": true,
       "score": 146,
@@ -7988,7 +8814,7 @@
       "metrics": {
         "declared_down_count": 1,
         "plugin_count": 1,
-        "freshness_days": 63.5,
+        "freshness_days": 64.3,
         "github_stars": 3,
         "github_forks": 0,
         "fork": false,
@@ -8032,10 +8858,11 @@
     "last_manifest_update": "2026-10-18T05:56:31Z",
     "last_plugins_update": null,
     "discovered_by": [
+      "code-search:filename:repo.json \"pluginLists\" \"Türkçe\"",
       "owner-expand:Torvak31",
       "registry"
     ],
-    "checked_at": "2026-12-15T09:44:40Z",
+    "checked_at": "2026-12-16T05:42:42Z",
     "turkish": {
       "is_turkish": true,
       "score": 85,
@@ -8062,7 +8889,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 0,
-        "freshness_days": 58.2,
+        "freshness_days": 59.0,
         "github_stars": 0,
         "github_forks": 0,
         "fork": false,
@@ -8106,12 +8933,13 @@
     "last_manifest_update": "2026-08-22T17:30:39Z",
     "last_plugins_update": null,
     "discovered_by": [
+      "code-search:filename:repo.json \"pluginLists\" \"Türkçe\"",
       "owner-expand:axyponge-hub",
       "registry",
       "repo-search:cloudstream Türkçe in:name,description",
       "repo-search:cloudstream eklenti in:name,description"
     ],
-    "checked_at": "2026-12-15T09:44:58Z",
+    "checked_at": "2026-12-16T05:42:59Z",
     "turkish": {
       "is_turkish": true,
       "score": 90,
@@ -8139,7 +8967,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 0,
-        "freshness_days": 114.7,
+        "freshness_days": 115.5,
         "github_stars": 1,
         "github_forks": 1,
         "fork": false,
@@ -8185,7 +9013,7 @@
     "discovered_by": [
       "registry"
     ],
-    "checked_at": "2026-12-15T09:44:51Z",
+    "checked_at": "2026-12-16T05:42:52Z",
     "turkish": {
       "is_turkish": true,
       "score": 80,
@@ -8212,7 +9040,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 0,
-        "freshness_days": 114.7,
+        "freshness_days": 115.5,
         "github_stars": 1,
         "github_forks": 1,
         "fork": false,
@@ -8260,7 +9088,7 @@
       "registry",
       "repo-search:cloudstream eklenti in:name,description"
     ],
-    "checked_at": "2026-12-15T09:44:49Z",
+    "checked_at": "2026-12-16T05:42:50Z",
     "turkish": {
       "is_turkish": true,
       "score": 100,
@@ -8288,7 +9116,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 0,
-        "freshness_days": 159.7,
+        "freshness_days": 160.5,
         "github_stars": 1,
         "github_forks": 0,
         "fork": false,
@@ -8336,7 +9164,7 @@
       "registry",
       "repo-search:cloudstream Türkçe in:name,description"
     ],
-    "checked_at": "2026-12-15T09:45:26Z",
+    "checked_at": "2026-12-16T05:43:20Z",
     "turkish": {
       "is_turkish": true,
       "score": 90,
@@ -8364,7 +9192,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 0,
-        "freshness_days": 98.5,
+        "freshness_days": 99.4,
         "github_stars": 0,
         "github_forks": 0,
         "fork": false,
@@ -8411,7 +9239,7 @@
       "owner-expand:safarxe",
       "registry"
     ],
-    "checked_at": "2026-12-15T09:45:36Z",
+    "checked_at": "2026-12-16T05:43:29Z",
     "turkish": {
       "is_turkish": true,
       "score": 80,
@@ -8438,7 +9266,7 @@
       "metrics": {
         "declared_down_count": 0,
         "plugin_count": 0,
-        "freshness_days": 109.0,
+        "freshness_days": 109.9,
         "github_stars": 0,
         "github_forks": 0,
         "fork": true,
