@@ -193,7 +193,7 @@
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 316721,
+    "fileSize": 317341,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -202,19 +202,19 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 30,
+    "version": 31,
     "internalName": "CanliTV",
     "description": "🟢 [TR Doğrudan Açık: https://canli.edessatv.com] Türkiye canlı TV kanalları.",
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/CanliTV.cs3?v=30_ee626f53",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/CanliTV.cs3?v=31_4023aa39",
     "name": "CanliTV",
-    "fileHash": "sha256-ee626f5302a472c98c6cd3a85373a9c9a2b88bdf0381b97cd7cdbf3c47191ed3"
+    "fileHash": "sha256-4023aa3919a08f8637af8c93ba044fb0e4a33cae4b59b55430e6af2ca71853da"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=canlitv.diy&sz=128",
-    "fileHash": "sha256-c724f2df77d709acb414d6fd91debce6ed645e3c78fb97caea7c578f7558304f",
+    "fileHash": "sha256-1d8f91bf002cb08589ef3570651e4f8eb1461a078aa40313fb785a302673cf67",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/nojen-tv/pevek-deneme",
-    "fileSize": 132561,
+    "fileSize": 298350,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -223,18 +223,18 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 12001,
+    "version": 24001,
     "internalName": "CanlitvCom",
-    "description": "Canlitv.com (canlitv.diy) — Pêvek ile üretildi",
+    "description": "Canlitv.com (canlitv.diy) — Pêvek ile üretildi · Pêvek ile yapılmıştır",
     "url": "https://raw.githubusercontent.com/nojen-tv/pevek-deneme/builds/CanlitvCom.cs3",
     "name": "CanlitvCom"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=amp.tvfrekanslar.com&sz=128",
-    "fileHash": "sha256-00363028f4fc33c61567a011fcb83dd7ea0f70fc75fcacdab7f9305ef831bfc9",
+    "fileHash": "sha256-8b21b5e3f6f9b64bca42eff2d6eaad7a6b08edf54becd54b5f2b8ff91f2c5515",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/nojen-tv/pevek-eklentileri",
-    "fileSize": 132189,
+    "fileSize": 297931,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -243,9 +243,9 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 12002,
+    "version": 24001,
     "internalName": "CanliTVWatch",
-    "description": "CanliTV.Watch (amp.tvfrekanslar.com) — Pêvek ile üretildi",
+    "description": "CanliTV.Watch (amp.tvfrekanslar.com) — Pêvek ile üretildi · Pêvek ile yapılmıştır",
     "url": "https://raw.githubusercontent.com/nojen-tv/pevek-eklentileri/builds/CanliTVWatch.cs3",
     "name": "CanliTVWatch"
   },
@@ -1105,7 +1105,7 @@
     ],
     "iconUrl": "https://rectv.org.tr/wp-content/uploads/2024/11/rectv-modified.webp",
     "apiVersion": 1,
-    "fileHash": "sha256-fa908fda8d5aa8f872b9d0b8ac05b35cddd1426e56ab40ba618d4732a0fd535e"
+    "fileHash": "sha256-eb34a7512924bf4f6fabab3d947f375fc2b75ef28338619f650d244dad2bbc18"
   },
   {
     "iconUrl": "https://rectv.org.tr/wp-content/uploads/2024/11/rectv-modified.webp",
@@ -1338,6 +1338,26 @@
     "fileHash": "sha256-e56f19bb0defe1e321e964a5b30fc72759c5351c169fdfc8d476ffca858c4d69"
   },
   {
+    "url": "https://raw.githubusercontent.com/hrtestingx/hrcsrepofull/builds/Teve2.cs3",
+    "status": 1,
+    "version": 5,
+    "name": "Teve2",
+    "internalName": "Teve2",
+    "authors": [
+      "kraptor"
+    ],
+    "description": "Teve2 canlı yayın ve dizi/program içerikleri.",
+    "fileSize": 20066,
+    "repositoryUrl": "https://github.com/hrtestingx/hrcsrepofull",
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.teve2.com&size=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-68bff74abaa5cfe59e2cc8fb5bcdfc276118731027d03a0f45d837bb423124b5"
+  },
+  {
     "iconUrl": "https://www.google.com/s2/favicons?domain=www.tlctv.com.tr&sz=%size%",
     "fileHash": "sha256-ba22fe351be0a4d475c9268b36e506c602023ef5db973c1d2dcca9442c6c99c0",
     "apiVersion": 1,
@@ -1420,6 +1440,26 @@
     "description": "TRT'nin resmî canlı TV kanallarını tek listede izleyin",
     "url": "https://raw.githubusercontent.com/JustSadY/Cloudstream-Lykia/builds/TRTCanli.cs3",
     "name": "TRTCanli"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/hrtestingx/hrcsrepofull/builds/TrtCocuk.cs3",
+    "status": 1,
+    "version": 7,
+    "name": "TrtCocuk",
+    "internalName": "TrtCocuk",
+    "authors": [
+      "kerimmkirac"
+    ],
+    "description": "TrtCocuk canlı yayın ve dizi/program içerikleri.",
+    "fileSize": 23281,
+    "repositoryUrl": "https://github.com/hrtestingx/hrcsrepofull",
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.trtcocuk.com&size=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-d3b90b65c99940f64d27d30187a248da0122a2d9f248b4431fbcdf22e184d5b5"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=ddizi.tel&sz=128",
@@ -1578,10 +1618,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=tv.vin&sz=128",
-    "fileHash": "sha256-7d79d95b182cccfb4744ff8923b14b3d7bf59950906c4f7c31446aa2fce2103d",
+    "fileHash": "sha256-60cf63e4f96ac291f453456a38b5debc50041c46b559f29dc895025ddf26025f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/nojen-tv/pevek-deneme",
-    "fileSize": 132244,
+    "fileSize": 297788,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1590,9 +1630,9 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 12001,
+    "version": 24001,
     "internalName": "TvVin",
-    "description": "tv.vin (tv.vin) — Pêvek ile üretildi",
+    "description": "tv.vin (tv.vin) — Pêvek ile üretildi · Pêvek ile yapılmıştır",
     "url": "https://raw.githubusercontent.com/nojen-tv/pevek-deneme/builds/TvVin.cs3",
     "name": "TvVin"
   },
