@@ -169,27 +169,6 @@
     "hash": "a57408a2254d21cabdfa52c8c08b051d7b2745e1cc54397a3f936741addf1a58"
   },
   {
-    "iconUrl": "https://www.canliradyodinle.fm/favicon.ico",
-    "fileHash": "sha256-4f86889ee7e2bf24cd27871f78d65e54b33fe597a2b5dae1d1b863924953e743",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Kayracs3/Kayra",
-    "fileSize": 48174,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Kayracs3",
-      "neoncs3"
-    ],
-    "tvTypes": [
-      "Live"
-    ],
-    "version": 1,
-    "internalName": "CanliRadyoDinle",
-    "description": "Canlı Radyo Dinle - Türkiye ve dünya radyo istasyonları",
-    "url": "https://raw.githubusercontent.com/Kayracs3/Kayra/builds/CanliRadyoDinle.cs3",
-    "name": "CanliRadyoDinle"
-  },
-  {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
@@ -211,10 +190,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=canlitv.diy&sz=128",
-    "fileHash": "sha256-582b52aa812dc60e38803f13ccd401e699d124e91d3c8c2de4cb0dda4188f896",
+    "fileHash": "sha256-3a4735ee627133831cfaf1e5ffe5fdfd279c01855a7234759ef9bac5fd046db6",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/nojen-tv/pevek-deneme",
-    "fileSize": 331609,
+    "fileSize": 331608,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -223,7 +202,7 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 27001,
+    "version": 28001,
     "internalName": "CanlitvCom",
     "description": "Canlitv.com (canlitv.diy) — Pêvek ile üretildi · Pêvek ile yapılmıştır",
     "url": "https://raw.githubusercontent.com/nojen-tv/pevek-deneme/builds/CanlitvCom.cs3",
@@ -231,10 +210,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=amp.tvfrekanslar.com&sz=128",
-    "fileHash": "sha256-d3cf14d9b9d7202ffde0e8c2fc0dc88f7debf9705c8be45c0d2829a4b565da45",
+    "fileHash": "sha256-d0e4d1bfe919091a54b6697f2d0785db1bd1468d4d3427f10bacf8529dc42cd1",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/nojen-tv/pevek-eklentileri",
-    "fileSize": 331149,
+    "fileSize": 331513,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -243,7 +222,7 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 27002,
+    "version": 28003,
     "internalName": "CanliTVWatch",
     "description": "CanliTV.Watch (amp.tvfrekanslar.com) — Pêvek ile üretildi · Pêvek ile yapılmıştır",
     "url": "https://raw.githubusercontent.com/nojen-tv/pevek-eklentileri/builds/CanliTVWatch.cs3",
@@ -640,27 +619,6 @@
     ]
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/KralSporHD.cs3?v=62c6cd0bd055",
-    "status": 3,
-    "version": 5,
-    "name": "KralSporHD",
-    "internalName": "KralSporHD",
-    "authors": [
-      "Wiojelt"
-    ],
-    "description": "👑 Kaynak: KralSporHD · Emeği için teşekkürler ♥ · @wiojelt",
-    "fileSize": 176010,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSpor",
-    "language": "tr",
-    "tvTypes": [
-      "Live"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/KralSporHD.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-62c6cd0bd05570fa39c84f529de619ac61fe2b2d7fab83603311ab4af35ebb29",
-    "hash": "62c6cd0bd05570fa39c84f529de619ac61fe2b2d7fab83603311ab4af35ebb29"
-  },
-  {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/LeoTV.cs3?v=dbce2939ae71",
     "status": 3,
     "version": 2,
@@ -762,6 +720,26 @@
     "fileSize": 157456,
     "fileHash": "sha256-0d13aa9b19f8adb67e5cced391a3d56af37b68c80a7cf6b151ee0ee8d0bf3499",
     "url": "https://raw.githubusercontent.com/Wiojelt/test/builds/Matchora.cs3?v=0d13aa9b19f8"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=me.canlitvizle.tv&sz=128",
+    "fileHash": "sha256-51d6504679dcd78cdcf80f15d6419058d3002418c1cd57728997876c1096462a",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/nojen-tv/pevek-eklentileri",
+    "fileSize": 331169,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "nojen-tv"
+    ],
+    "tvTypes": [
+      "Live"
+    ],
+    "version": 28002,
+    "internalName": "ME",
+    "description": "ME (me.canlitvizle.tv) — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+    "url": "https://raw.githubusercontent.com/nojen-tv/pevek-eklentileri/builds/ME.cs3",
+    "name": "ME"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/icon.png",
@@ -1594,10 +1572,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=tv.vin&sz=128",
-    "fileHash": "sha256-96f9a822574b0e8059789365d94b942c377dc1edcde6a901b9ecb2eff890faed",
+    "fileHash": "sha256-a92b433988a870a1d281e00bc93a62c937527733f0c11224dbb69eb0ccc2175d",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/nojen-tv/pevek-deneme",
-    "fileSize": 331080,
+    "fileSize": 331079,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1606,7 +1584,7 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 27002,
+    "version": 28002,
     "internalName": "TvVin",
     "description": "tv.vin (tv.vin) — Pêvek ile üretildi · Pêvek ile yapılmıştır",
     "url": "https://raw.githubusercontent.com/nojen-tv/pevek-deneme/builds/TvVin.cs3",
@@ -1733,6 +1711,31 @@
     "description": "Xtream Codes IPTV - çoklu hesap profilleri, canlı TV ve kişisel M3U listeleri",
     "url": "https://raw.githubusercontent.com/Kayracs3/Kayra/builds/XtreamIPTV.cs3",
     "name": "XtreamIPTV"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/aytzey/cs-kraptor/builds/Youtube.cs3",
+    "status": 1,
+    "version": 39,
+    "name": "Youtube",
+    "internalName": "Youtube",
+    "authors": [
+      "Eagle",
+      "ByAyzen",
+      "kraptor"
+    ],
+    "description": "Youtube",
+    "fileSize": 109126,
+    "repositoryUrl": "https://github.com/aytzey/cs-kraptor",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "Live",
+      "Music",
+      "TvSeries"
+    ],
+    "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.youtube.com/&size=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-31d16f3cac9ca336a7eb9cdb8016056076e2cf9a4add728006f8a19dca7348dc"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/GitLatte/temporarylists/refs/heads/main/Latte%20Tube/latte-tube.png",
