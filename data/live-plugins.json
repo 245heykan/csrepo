@@ -169,10 +169,31 @@
     "hash": "a57408a2254d21cabdfa52c8c08b051d7b2745e1cc54397a3f936741addf1a58"
   },
   {
+    "iconUrl": "https://www.canliradyodinle.fm/favicon.ico",
+    "fileHash": "sha256-4f86889ee7e2bf24cd27871f78d65e54b33fe597a2b5dae1d1b863924953e743",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Kayracs3/Kayra",
+    "fileSize": 48174,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Kayracs3",
+      "neoncs3"
+    ],
+    "tvTypes": [
+      "Live"
+    ],
+    "version": 1,
+    "internalName": "CanliRadyoDinle",
+    "description": "Canlı Radyo Dinle - Türkiye ve dünya radyo istasyonları",
+    "url": "https://raw.githubusercontent.com/Kayracs3/Kayra/builds/CanliRadyoDinle.cs3",
+    "name": "CanliRadyoDinle"
+  },
+  {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 317368,
+    "fileSize": 317822,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -181,12 +202,12 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 34,
+    "version": 36,
     "internalName": "CanliTV",
     "description": "🟢 [TR Doğrudan Açık: https://canli.edessatv.com] Türkiye canlı TV kanalları.",
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/CanliTV.cs3?v=34_0bc2e8e2",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/CanliTV.cs3?v=36_9475aeb0",
     "name": "CanliTV",
-    "fileHash": "sha256-0bc2e8e22478a0a89abcadc5988dd0c651d2a1dd0315fdf352b1ea78e97eb791"
+    "fileHash": "sha256-9475aeb0a836aa703ba414325065c618b3e7fffa2acf62cbc8a104efbaccf2bd"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=canlitv.diy&sz=128",
@@ -289,6 +310,26 @@
     "apiVersion": 1,
     "fileHash": "sha256-dcdfb3739406909993b67bfb532495f087f1524028e1cc0cd6445415ffbaced8",
     "hash": "dcdfb3739406909993b67bfb532495f087f1524028e1cc0cd6445415ffbaced8"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/hrtestingx/hrcsrepofull/builds/Dmax.cs3",
+    "status": 1,
+    "version": 5,
+    "name": "Dmax",
+    "internalName": "Dmax",
+    "authors": [
+      "kerimmkirac"
+    ],
+    "description": "Dmax canlı yayın ve dizi/program içerikleri.",
+    "fileSize": 18105,
+    "repositoryUrl": "https://github.com/hrtestingx/hrcsrepofull",
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.dmax.com&size=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-2fb97964ae5f4d536c074a0ad71bad7a6bb436b48b2c2c49954e648edd9531eb"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/DomatesTV.cs3?v=a458f3331ff4",
@@ -617,6 +658,27 @@
     "authors": [
       "Wiojelt"
     ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/KralSporHD.cs3?v=62c6cd0bd055",
+    "status": 3,
+    "version": 5,
+    "name": "KralSporHD",
+    "internalName": "KralSporHD",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "👑 Kaynak: KralSporHD · Emeği için teşekkürler ♥ · @wiojelt",
+    "fileSize": 176010,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSpor",
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/KralSporHD.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-62c6cd0bd05570fa39c84f529de619ac61fe2b2d7fab83603311ab4af35ebb29",
+    "hash": "62c6cd0bd05570fa39c84f529de619ac61fe2b2d7fab83603311ab4af35ebb29"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/LeoTV.cs3?v=dbce2939ae71",
@@ -1059,7 +1121,7 @@
     ],
     "iconUrl": "https://rectv.org.tr/wp-content/uploads/2024/11/rectv-modified.webp",
     "apiVersion": 1,
-    "fileHash": "sha256-dc806762165bff1111d63b612aa61d501f4b7d105a7e3fd1d67088d2a509d350"
+    "fileHash": "sha256-849b18807a70c5a7c68159189232e938053524e75df815422d23cce3d3114985"
   },
   {
     "iconUrl": "https://rectv.org.tr/wp-content/uploads/2024/11/rectv-modified.webp",
@@ -1711,31 +1773,6 @@
     "description": "Xtream Codes IPTV - çoklu hesap profilleri, canlı TV ve kişisel M3U listeleri",
     "url": "https://raw.githubusercontent.com/Kayracs3/Kayra/builds/XtreamIPTV.cs3",
     "name": "XtreamIPTV"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/aytzey/cs-kraptor/builds/Youtube.cs3",
-    "status": 1,
-    "version": 39,
-    "name": "Youtube",
-    "internalName": "Youtube",
-    "authors": [
-      "Eagle",
-      "ByAyzen",
-      "kraptor"
-    ],
-    "description": "Youtube",
-    "fileSize": 109126,
-    "repositoryUrl": "https://github.com/aytzey/cs-kraptor",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "Live",
-      "Music",
-      "TvSeries"
-    ],
-    "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.youtube.com/&size=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-31d16f3cac9ca336a7eb9cdb8016056076e2cf9a4add728006f8a19dca7348dc"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/GitLatte/temporarylists/refs/heads/main/Latte%20Tube/latte-tube.png",
