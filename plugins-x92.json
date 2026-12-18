@@ -778,27 +778,6 @@
     "hash": "ff17447c948bcd73f6935236ff878d83d903d9b2958fba35284dc0997c0ae9ca"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/BeyazElma.cs3?v=4948e352375d",
-    "status": 3,
-    "version": 12,
-    "name": "BeyazElma",
-    "internalName": "BeyazElma",
-    "authors": [
-      "Wiojelt"
-    ],
-    "description": "🟢 Kaynak: BeyazElma · Emeği için teşekkürler ♥ · @wiojelt",
-    "fileSize": 219121,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSpor",
-    "language": "tr",
-    "tvTypes": [
-      "Live"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/BeyazElma.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-4948e352375d04fad0510847b0127aa8226176e7ac1aaf048ae7ff7d058adcd6",
-    "hash": "4948e352375d04fad0510847b0127aa8226176e7ac1aaf048ae7ff7d058adcd6"
-  },
-  {
     "iconUrl": "https://www.google.com/s2/favicons?domain=beyaztv.com.tr&sz=%size%",
     "fileHash": "sha256-bd9b059807566bca45ffc48f55eca969133642614859e73652c7d02b7e0d748f",
     "apiVersion": 1,
@@ -2520,10 +2499,9 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-3c7882384df840a9affdc57fd6d21cd652cd6c2078e7ccc824ad2071a8e2ecd6",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 206182,
+    "fileSize": 208972,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2532,11 +2510,12 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 23,
+    "version": 24,
     "internalName": "Dizist",
-    "description": "Türkçe altyazılı yabancı dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizist.cs3",
-    "name": "Dizist"
+    "description": "🟡 [TR Açık • Cloudflare Korumalı: https://dizist.live] Türkçe altyazılı yabancı dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/Dizist.cs3?v=24_af2dad6f",
+    "name": "Dizist",
+    "fileHash": "sha256-af2dad6f9047ca0e92989891072885fdde2f27301c5108ac467265129118ece9"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/DiziWatch.cs3",
@@ -3358,7 +3337,7 @@
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 193881,
+    "fileSize": 194166,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -3367,12 +3346,12 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 17,
+    "version": 18,
     "internalName": "FilmKovasi",
     "description": "🟢 [TR Doğrudan Açık: https://filmkovasi.co] Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/FilmKovasi.cs3?v=17_2f19df54",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/FilmKovasi.cs3?v=18_961c86e5",
     "name": "FilmKovasi",
-    "fileHash": "sha256-2f19df544ff1de46e2376d381d2084907b189d94358da3ebd4ae4bafd0226f51"
+    "fileHash": "sha256-961c86e50e3e9d310240848df58e1032aafebd05ee2eaab58de8da567911e77b"
   },
   {
     "iconUrl": "https://filmkutusu.com/favicon.ico",
@@ -3853,25 +3832,25 @@
     "name": "FullHDFilmizle"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=fullhdfilmizlesene.now&sz=128",
-    "fileHash": "sha256-602fa029e92cdf2e4d15f3de2a1292498a74095ef8d5d99e51dc5d789f5ff200",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/vornamenachnametagmonatjahr-ux/ButcheFlix",
-    "fileSize": 331591,
+    "url": "https://raw.githubusercontent.com/aytzey/cs-kraptor/builds/FullHDFilmizlesene.cs3",
     "status": 1,
-    "language": "tr",
-    "authors": [
-      "ButcheFlix"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 28001,
+    "version": 74,
+    "name": "FullHDFilmizlesene",
     "internalName": "FullHDFilmizlesene",
-    "description": "FullHDFilmizlesene (fullhdfilmizlesene.now) — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-    "url": "https://raw.githubusercontent.com/vornamenachnametagmonatjahr-ux/ButcheFlix/builds/FullHDFilmizlesene.cs3",
-    "name": "FullHDFilmizlesene"
+    "authors": [
+      "kraptor",
+      "ByAyzen"
+    ],
+    "description": "Sinema zevkini evinize kadar getirdik. Türkiye'nin lider Film sitesinde, en yeni filmleri Full HD izleyin.",
+    "fileSize": 144765,
+    "repositoryUrl": "https://github.com/aytzey/cs-kraptor",
+    "language": "tr",
+    "tvTypes": [
+      "Movie"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=www.fullhdfilmizlesene.de",
+    "apiVersion": 1,
+    "fileHash": "sha256-a5e16f294f5d7fcc093e918560fe8b9dbbf42f8df84cb46de105ac9849c15d36"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=fullhdfilmizlesene.now&sz=128",
@@ -6112,26 +6091,6 @@
     "hash": "c9c5ba8d9caedc95e76ac87f121001d2f6b7da9316bedfcd144204945ee9bb24"
   },
   {
-    "iconUrl": "https://tv.newtane.com/favicon.ico",
-    "fileHash": "sha256-86ec634bb10b081fa60b2846572eeaa7eb27f8754bf44a679944e0fa08065bba",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Kayracs3/Kayra",
-    "fileSize": 30094,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Kayracs3"
-    ],
-    "tvTypes": [
-      "Live"
-    ],
-    "version": 12,
-    "internalName": "Newtv",
-    "description": "BeyazElma canlı TV sağlayıcısı",
-    "url": "https://raw.githubusercontent.com/Kayracs3/Kayra/builds/Newtv.cs3",
-    "name": "Newtv"
-  },
-  {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/NewTVLive.cs3?v=14c87b0a0e42",
     "status": 3,
     "version": 5,
@@ -8055,7 +8014,7 @@
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 192790,
+    "fileSize": 194552,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -8064,12 +8023,12 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 9,
+    "version": 10,
     "internalName": "TRT1",
     "description": "🟢 [TR Doğrudan Açık: https://www.trt1.com.tr] TRT 1 dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TRT1.cs3?v=9_0be4154c",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TRT1.cs3?v=10_e1e00fda",
     "name": "TRT1",
-    "fileHash": "sha256-0be4154cd3a5c966793b24be3d5b1e24b4021f14bbd5375b210ce2ccb9a5dd17"
+    "fileHash": "sha256-e1e00fda45a1db10bb7bcce20cbd4343d7b38c4653ec4e4be08a58793b01b5a4"
   },
   {
     "iconUrl": "https://www.trtbelgesel.com.tr/favicon.ico",
@@ -9033,27 +8992,25 @@
     "fileHash": "sha256-66df6a8040913317a0bde3a38a153f22e3344a9986ac0240dbcf7613a060bb23"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=webdramaturkey2.com&sz=%size%",
-    "fileHash": "sha256-59a0152ed3be82cc29aec0078d81c758cd9b5acfa1677c1f65e0a95f0428c175",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Bymesut1/Kartaloglu-cs",
-    "fileSize": 75061,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 204460,
     "status": 1,
     "language": "tr",
     "authors": [
-      "Bymesut1"
+      "F0Rextasy"
     ],
     "tvTypes": [
       "AsianDrama",
-      "Movie",
-      "Anime",
-      "Others"
+      "Anime"
     ],
     "version": 19,
-    "internalName": "WebDramaTurkey2",
-    "description": "WebDramaTurkey2 - Kore, Çin, Japon dizileri, filmler ve animeler",
-    "url": "https://raw.githubusercontent.com/Bymesut1/Kartaloglu-cs/builds/WebDramaTurkey2.cs3",
-    "name": "WebDramaTurkey2"
+    "internalName": "WebdramaTurkey2",
+    "description": "🟡 [TR Açık • Cloudflare Korumalı: https://webdramaturkey2.com] Türkçe altyazılı Kore ve Asya dizileri arşivi.",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/WebdramaTurkey2.cs3?v=19_dcb920bd",
+    "name": "WebdramaTurkey2",
+    "fileHash": "sha256-dcb920bd49d9277fc59e76a5b21668a02667786a0a53af8661a8888d8bdac105"
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
