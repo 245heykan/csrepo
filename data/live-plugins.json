@@ -172,7 +172,7 @@
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 323865,
+    "fileSize": 323829,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -181,52 +181,12 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 36,
+    "version": 37,
     "internalName": "CanliTV",
     "description": "🟢 [TR Doğrudan Açık: https://canli.edessatv.com] Türkiye canlı TV kanalları.",
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/CanliTV.cs3?v=36_fd868339",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/CanliTV.cs3?v=37_b0c692bb",
     "name": "CanliTV",
-    "fileHash": "sha256-fd86833940f449d2e860f775cf02f5ee197e4f064e160f0dd7d75fe5f15bb6aa"
-  },
-  {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=canlitv.diy&sz=128",
-    "fileHash": "sha256-3a4735ee627133831cfaf1e5ffe5fdfd279c01855a7234759ef9bac5fd046db6",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/nojen-tv/pevek-deneme",
-    "fileSize": 331608,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "nojen-tv"
-    ],
-    "tvTypes": [
-      "Live"
-    ],
-    "version": 28001,
-    "internalName": "CanlitvCom",
-    "description": "Canlitv.com (canlitv.diy) — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-    "url": "https://raw.githubusercontent.com/nojen-tv/pevek-deneme/builds/CanlitvCom.cs3",
-    "name": "CanlitvCom"
-  },
-  {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=amp.tvfrekanslar.com&sz=128",
-    "fileHash": "sha256-d0e4d1bfe919091a54b6697f2d0785db1bd1468d4d3427f10bacf8529dc42cd1",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/nojen-tv/pevek-eklentileri",
-    "fileSize": 331513,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "nojen-tv"
-    ],
-    "tvTypes": [
-      "Live"
-    ],
-    "version": 28003,
-    "internalName": "CanliTVWatch",
-    "description": "CanliTV.Watch (amp.tvfrekanslar.com) — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-    "url": "https://raw.githubusercontent.com/nojen-tv/pevek-eklentileri/builds/CanliTVWatch.cs3",
-    "name": "CanliTVWatch"
+    "fileHash": "sha256-b0c692bba81ecf459147d131b85a550e886c50271d5ede6e68dcf48414568e41"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/Catcast.cs3",
@@ -743,26 +703,6 @@
     "url": "https://raw.githubusercontent.com/Wiojelt/test/builds/Matchora.cs3?v=0d13aa9b19f8"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=me.canlitvizle.tv&sz=128",
-    "fileHash": "sha256-51d6504679dcd78cdcf80f15d6419058d3002418c1cd57728997876c1096462a",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/nojen-tv/pevek-eklentileri",
-    "fileSize": 331169,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "nojen-tv"
-    ],
-    "tvTypes": [
-      "Live"
-    ],
-    "version": 28002,
-    "internalName": "ME",
-    "description": "ME (me.canlitvizle.tv) — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-    "url": "https://raw.githubusercontent.com/nojen-tv/pevek-eklentileri/builds/ME.cs3",
-    "name": "ME"
-  },
-  {
     "iconUrl": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/icon.png",
     "fileHash": "sha256-764071d3aa827f4dc03d6495453ea51c29abaf8ec77a9a831b64dad281720079",
     "apiVersion": 1,
@@ -1060,7 +1000,7 @@
     ],
     "iconUrl": "https://rectv.org.tr/wp-content/uploads/2024/11/rectv-modified.webp",
     "apiVersion": 1,
-    "fileHash": "sha256-849b18807a70c5a7c68159189232e938053524e75df815422d23cce3d3114985"
+    "fileHash": "sha256-55d39a75f1574ce4505fa259c981f4db3c0f5a78abe3318037abb5004eeb8f25"
   },
   {
     "iconUrl": "https://rectv.org.tr/wp-content/uploads/2024/11/rectv-modified.webp",
@@ -1570,26 +1510,6 @@
     "description": "TVNET'in resmî canlı yayınını izleyin",
     "url": "https://raw.githubusercontent.com/JustSadY/Cloudstream-Lykia/builds/TVNET.cs3",
     "name": "TVNET"
-  },
-  {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=tv.vin&sz=128",
-    "fileHash": "sha256-a92b433988a870a1d281e00bc93a62c937527733f0c11224dbb69eb0ccc2175d",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/nojen-tv/pevek-deneme",
-    "fileSize": 331079,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "nojen-tv"
-    ],
-    "tvTypes": [
-      "Live"
-    ],
-    "version": 28002,
-    "internalName": "TvVin",
-    "description": "tv.vin (tv.vin) — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-    "url": "https://raw.githubusercontent.com/nojen-tv/pevek-deneme/builds/TvVin.cs3",
-    "name": "TvVin"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=twitch.tv&sz=%size%",
