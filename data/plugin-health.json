@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-19T04:31:14Z",
-  "candidate_plugin_count": 518,
+  "generated_at": "2026-12-19T11:43:42Z",
+  "candidate_plugin_count": 520,
   "healthy_plugin_count": 438,
-  "rejected_plugin_count": 80,
-  "fallback_used_count": 67,
-  "provider_unverified_count": 112,
+  "rejected_plugin_count": 82,
+  "fallback_used_count": 64,
+  "provider_unverified_count": 117,
   "rejection_attempt_counts": {
     "bad-zip-file": 8,
     "blacklisted": 28,
     "corrupted-cs3-missing-dex": 1,
-    "hash-mismatch": 5,
-    "http-404": 58,
-    "invalid-status": 6,
-    "provider-unverified": 634,
-    "status-down": 29
+    "hash-mismatch": 6,
+    "http-404": 63,
+    "invalid-status": 7,
+    "provider-unverified": 684,
+    "status-down": 32
   },
   "checks": {
     "status_zero_rejected": true,
@@ -710,7 +710,7 @@
       "internal_name": "bigbullpremium",
       "name": "BigBullPremium",
       "status": "healthy",
-      "repository": "F0Rextasy/bigbullapp-cs",
+      "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BigBullPremium.cs3",
       "version": 6,
       "size": 254696,
@@ -1243,11 +1243,11 @@
       "internal_name": "ddizibox",
       "name": "DDiziBox",
       "status": "healthy",
-      "repository": "F0Rextasy/bigbullapp-cs",
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DDiziBox.cs3",
+      "repository": "MrKonce/ozel-cs-repom",
+      "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/DDiziBox.cs3?v=8_ab1140ae",
       "version": 8,
       "size": 198060,
-      "hash_checked": true,
+      "hash_checked": false,
       "provider_check": "reachable",
       "provider_reason": "ddizibox.icu:alive",
       "fallback_used": false,
@@ -1327,7 +1327,7 @@
       "internal_name": "diziabi",
       "name": "DiziAbi",
       "status": "healthy",
-      "repository": "F0Rextasy/bigbullapp-cs",
+      "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziAbi.cs3",
       "version": 15,
       "size": 207135,
@@ -1386,7 +1386,7 @@
       "internal_name": "dizibaba",
       "name": "Dizibaba",
       "status": "healthy",
-      "repository": "F0Rextasy/bigbullapp-cs",
+      "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizibaba.cs3",
       "version": 15,
       "size": 194232,
@@ -1400,7 +1400,7 @@
       "internal_name": "dizibak",
       "name": "DiziBak",
       "status": "healthy",
-      "repository": "F0Rextasy/bigbullapp-cs",
+      "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziBak.cs3",
       "version": 6,
       "size": 215095,
@@ -1459,296 +1459,15 @@
       "internal_name": "dizibox",
       "name": "DiziBox",
       "status": "healthy",
-      "repository": "Sertel392/gencler",
-      "url": "https://raw.githubusercontent.com/UmayTrade/MyTV/builds/DiziBox.cs3",
-      "version": 1,
-      "size": 23216,
+      "repository": "SamulVanunu/VAD-2.0",
+      "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/DiziBox.cs3",
+      "version": 23001,
+      "size": 291234,
       "hash_checked": true,
-      "provider_check": "reachable",
-      "provider_reason": "diziboxizle.com:alive",
-      "fallback_used": true,
-      "attempts": [
-        {
-          "repository": "SamulVanunu/VAD-2.0",
-          "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/DiziBox.cs3",
-          "version": 23001,
-          "result": "provider-unverified",
-          "provider_check": "unverified",
-          "provider_reason": "no-urls"
-        },
-        {
-          "repository": "aytzey/cs-kraptor",
-          "url": "https://raw.githubusercontent.com/aytzey/cs-kraptor/builds/DiziBox.cs3",
-          "version": 39,
-          "result": "provider-unverified",
-          "provider_check": "unverified",
-          "provider_reason": "www.dizibox.live:http-403"
-        },
-        {
-          "repository": "crysisdaye/cloudstream-turkce-repo",
-          "url": "https://raw.githubusercontent.com/crysisdaye/cloudstream-turkce-repo/builds/plugins/DiziBox.cs3",
-          "version": 37,
-          "result": "provider-unverified",
-          "provider_check": "unverified",
-          "provider_reason": "www.dizibox.live:http-403"
-        },
-        {
-          "repository": "adilem/cs-kraptor",
-          "url": "https://raw.githubusercontent.com/Kraptor123/cs-kraptor/builds/DiziBox.cs3",
-          "version": 37,
-          "result": "http-404",
-          "provider_check": "not-checked",
-          "provider_reason": null
-        },
-        {
-          "repository": "qera18/cs-kraptor",
-          "url": "https://raw.githubusercontent.com/Kraptor123/cs-kraptor/builds/DiziBox.cs3",
-          "version": 37,
-          "result": "http-404",
-          "provider_check": "not-checked",
-          "provider_reason": null
-        },
-        {
-          "repository": "hrtestingx/hrcsrepofull",
-          "url": "https://raw.githubusercontent.com/hrtestingx/hrcsrepofull/builds/DiziBox.cs3",
-          "version": 35,
-          "result": "provider-unverified",
-          "provider_check": "unverified",
-          "provider_reason": "dynamic-domain-missing"
-        },
-        {
-          "repository": "PobloMert/PobloStream",
-          "url": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/DiziBox.cs3",
-          "version": 31,
-          "result": "provider-unverified",
-          "provider_check": "unverified",
-          "provider_reason": "www.dizibox.live:http-403"
-        },
-        {
-          "repository": "dr-octagon/BronzeCloud",
-          "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/DiziBox_v30.cs3",
-          "version": 30,
-          "result": "provider-unverified",
-          "provider_check": "unverified",
-          "provider_reason": "www.dizibox.live:http-403"
-        },
-        {
-          "repository": "feroxx/Kekik-cloudstream",
-          "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/DiziBox.cs3",
-          "version": 26,
-          "result": "provider-unverified",
-          "provider_check": "unverified",
-          "provider_reason": "www.dizibox.live:http-403"
-        },
-        {
-          "repository": "F0Rextasy/bigbullapp-cs",
-          "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizibox.cs3",
-          "version": 24,
-          "result": "provider-unverified",
-          "provider_check": "unverified",
-          "provider_reason": "www.dizibox.live:http-403"
-        },
-        {
-          "repository": "qera18/apple",
-          "url": "https://raw.githubusercontent.com/csprofesor/nik-cloudstream/builds/DiziBox.cs3",
-          "version": 23,
-          "result": "http-404",
-          "provider_check": "not-checked",
-          "provider_reason": null
-        },
-        {
-          "repository": "liberta09/Kekik-cloudstream",
-          "url": "https://raw.githubusercontent.com/liberta09/Kekik-cloudstream/builds/DiziBox.cs3",
-          "version": 23,
-          "result": "provider-unverified",
-          "provider_check": "unverified",
-          "provider_reason": "www.dizibox.live:http-403"
-        },
-        {
-          "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
-          "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziBox.cs3",
-          "version": 21,
-          "result": "provider-unverified",
-          "provider_check": "unverified",
-          "provider_reason": "no-urls"
-        },
-        {
-          "repository": "lepotane/MRC-builds",
-          "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziBox.cs3",
-          "version": 21,
-          "result": "provider-unverified",
-          "provider_check": "unverified",
-          "provider_reason": "no-urls"
-        },
-        {
-          "repository": "Wiojelt/TurkSinema",
-          "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/DiziBox.cs3",
-          "version": 11,
-          "result": "provider-unverified",
-          "provider_check": "unverified",
-          "provider_reason": "www.dizibox.live:http-403"
-        },
-        {
-          "repository": "pisovo-5031/TurkSinema",
-          "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/DiziBox.cs3",
-          "version": 11,
-          "result": "provider-unverified",
-          "provider_check": "unverified",
-          "provider_reason": "www.dizibox.live:http-403"
-        },
-        {
-          "repository": "arcilingir/TurkSinema",
-          "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/DiziBox.cs3",
-          "version": 11,
-          "result": "provider-unverified",
-          "provider_check": "unverified",
-          "provider_reason": "www.dizibox.live:http-403"
-        },
-        {
-          "repository": "Wiojelt/WioSinema",
-          "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/DiziBox.cs3?v=cadb8a6abaa0",
-          "version": 11,
-          "result": "provider-unverified",
-          "provider_check": "unverified",
-          "provider_reason": "www.dizibox.live:http-403"
-        },
-        {
-          "repository": "pisovo-5031/WioSinema",
-          "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/sinema/DiziBox.cs3?v=11ac03407cac",
-          "version": 11,
-          "result": "hash-mismatch",
-          "provider_check": "not-checked",
-          "provider_reason": null
-        },
-        {
-          "repository": "Ripplay/cloudstream-repo",
-          "url": "https://raw.githubusercontent.com/Ripplay/cloudstream-repo/builds/DiziBox.cs3",
-          "version": 11,
-          "result": "provider-unverified",
-          "provider_check": "unverified",
-          "provider_reason": "www.dizibox.live:http-403"
-        },
-        {
-          "repository": "arcilingir/Dizi_Film_2",
-          "url": "https://raw.githubusercontent.com/arcilingir/Dizi_Film_2/builds/DiziBox.cs3",
-          "version": 10,
-          "result": "provider-unverified",
-          "provider_check": "unverified",
-          "provider_reason": "www.dizibox.live:http-403"
-        },
-        {
-          "repository": "arcilingir/nik-cloudstream",
-          "url": "https://raw.githubusercontent.com/arcilingir/nik-cloudstream/builds/DiziBox.cs3",
-          "version": 10,
-          "result": "provider-unverified",
-          "provider_check": "unverified",
-          "provider_reason": "www.dizibox.live:http-403"
-        },
-        {
-          "repository": "arcilingir/Dizi_Film",
-          "url": "https://raw.githubusercontent.com/arcilingir/Dizi_Film/builds/DiziBox.cs3",
-          "version": 10,
-          "result": "http-404",
-          "provider_check": "not-checked",
-          "provider_reason": null
-        },
-        {
-          "repository": "Bymesut1/Dizi_Film",
-          "url": "https://raw.githubusercontent.com/arcilingir/Dizi_Film/builds/DiziBox.cs3",
-          "version": 10,
-          "result": "http-404",
-          "provider_check": "not-checked",
-          "provider_reason": null
-        },
-        {
-          "repository": "safarxe/CloudStream",
-          "url": "https://raw.githubusercontent.com/safarxe/CloudStream/builds/DiziBox.cs3",
-          "version": 10,
-          "result": "provider-unverified",
-          "provider_check": "unverified",
-          "provider_reason": "www.dizibox.live:http-403"
-        },
-        {
-          "repository": "YamanHarami/cs-eklentiler",
-          "url": "https://raw.githubusercontent.com/YamanHarami/cs-eklentiler/builds/DiziBox.cs3",
-          "version": 9,
-          "result": "provider-unverified",
-          "provider_check": "unverified",
-          "provider_reason": "no-urls"
-        },
-        {
-          "repository": "Kayracs3/Kayra",
-          "url": "https://raw.githubusercontent.com/Kayracs3/Kayra/builds/DiziBox.cs3",
-          "version": 8,
-          "result": "provider-unverified",
-          "provider_check": "unverified",
-          "provider_reason": "www.dizibox.live:http-403"
-        },
-        {
-          "repository": "re-cox/cloudstream-dizi-repo",
-          "url": "https://raw.githubusercontent.com/re-cox/cloudstream-dizi-repo/builds/DiziBox.cs3",
-          "version": 7,
-          "result": "provider-unverified",
-          "provider_check": "unverified",
-          "provider_reason": "www.dizibox.live:http-403"
-        },
-        {
-          "repository": "neoser1984/neowatch",
-          "url": "https://raw.githubusercontent.com/neoser1984/neowatch/builds/DiziBox.cs3",
-          "version": 5,
-          "result": "provider-unverified",
-          "provider_check": "unverified",
-          "provider_reason": "www.dizibox.live:http-403"
-        },
-        {
-          "repository": "bengutamga/Kekik-cloudstream",
-          "url": "https://raw.githubusercontent.com/bengutamga/Kekik-cloudstream/builds/DiziBox.cs3",
-          "version": 4,
-          "result": "provider-unverified",
-          "provider_check": "unverified",
-          "provider_reason": "www.dizibox.live:http-403"
-        },
-        {
-          "repository": "Jung1330/StreamTest",
-          "url": "https://raw.githubusercontent.com/Jung1330/StreamTest/builds/Dizibox.cs3",
-          "version": 4,
-          "result": "provider-unverified",
-          "provider_check": "unverified",
-          "provider_reason": "www.dizibox.live:http-403"
-        },
-        {
-          "repository": "baristomruk-max/BTVault",
-          "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/DiziBox.cs3",
-          "version": 4,
-          "result": "provider-unverified",
-          "provider_check": "unverified",
-          "provider_reason": "www.dizibox.live:http-403"
-        },
-        {
-          "repository": "bilhan50/BilhanTR",
-          "url": "https://raw.githubusercontent.com/bilhan50/BilhanTR/builds/DiziBox.cs3",
-          "version": 3,
-          "result": "provider-unverified",
-          "provider_check": "unverified",
-          "provider_reason": "www.dizibox.live:http-403"
-        },
-        {
-          "repository": "MALEMADRE/cloudstream-extensions",
-          "url": "https://raw.githubusercontent.com/MALEMADRE/cloudstream-extensions/builds/Dizibox.cs3",
-          "version": 2,
-          "result": "provider-unverified",
-          "provider_check": "unverified",
-          "provider_reason": "www.dizibox.live:http-403"
-        },
-        {
-          "repository": "Sertel392/gencler",
-          "url": "https://raw.githubusercontent.com/UmayTrade/MyTV/builds/DiziBox.cs3",
-          "version": 1,
-          "result": "ok",
-          "provider_check": "reachable",
-          "provider_reason": "diziboxizle.com:alive"
-        }
-      ]
+      "provider_check": "unverified",
+      "provider_reason": "no-urls",
+      "fallback_used": false,
+      "attempts": null
     },
     {
       "internal_name": "dizibox2",
@@ -1782,32 +1501,15 @@
       "internal_name": "diziboxizle",
       "name": "DiziboxIzle",
       "status": "healthy",
-      "repository": "MrKonce/ozel-cs-repom",
-      "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/DiziboxIzle.cs3?v=20_e2f1d810",
-      "version": 20,
-      "size": 200892,
-      "hash_checked": false,
-      "provider_check": "reachable",
-      "provider_reason": "diziboxizle.com:alive",
-      "fallback_used": true,
-      "attempts": [
-        {
-          "repository": "SamulVanunu/VAD-2.0",
-          "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/DiziboxIzle.cs3",
-          "version": 23001,
-          "result": "provider-unverified",
-          "provider_check": "unverified",
-          "provider_reason": "no-urls"
-        },
-        {
-          "repository": "MrKonce/ozel-cs-repom",
-          "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/DiziboxIzle.cs3?v=20_e2f1d810",
-          "version": 20,
-          "result": "ok",
-          "provider_check": "reachable",
-          "provider_reason": "diziboxizle.com:alive"
-        }
-      ]
+      "repository": "SamulVanunu/VAD-2.0",
+      "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/DiziboxIzle.cs3",
+      "version": 23001,
+      "size": 291714,
+      "hash_checked": true,
+      "provider_check": "unverified",
+      "provider_reason": "no-urls",
+      "fallback_used": false,
+      "attempts": null
     },
     {
       "internal_name": "dizican",
@@ -1841,7 +1543,7 @@
       "internal_name": "dizidad",
       "name": "DiziDad",
       "status": "healthy",
-      "repository": "F0Rextasy/bigbullapp-cs",
+      "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziDad.cs3",
       "version": 13,
       "size": 200656,
@@ -1859,7 +1561,7 @@
           "provider_reason": "no-urls"
         },
         {
-          "repository": "F0Rextasy/bigbullapp-cs",
+          "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
           "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziDad.cs3",
           "version": 13,
           "result": "ok",
@@ -1914,7 +1616,7 @@
       "internal_name": "dizifon",
       "name": "Dizifon",
       "status": "healthy",
-      "repository": "F0Rextasy/bigbullapp-cs",
+      "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizifon.cs3",
       "version": 21,
       "size": 219521,
@@ -2158,7 +1860,7 @@
       "internal_name": "dizimanya",
       "name": "Dizimanya",
       "status": "healthy",
-      "repository": "F0Rextasy/bigbullapp-cs",
+      "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizimanya.cs3",
       "version": 11,
       "size": 202400,
@@ -2433,7 +2135,7 @@
       "internal_name": "dizirella",
       "name": "Dizirella",
       "status": "healthy",
-      "repository": "F0Rextasy/bigbullapp-cs",
+      "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizirella.cs3",
       "version": 15,
       "size": 209201,
@@ -2447,7 +2149,7 @@
       "internal_name": "diziroll",
       "name": "DiziRoll",
       "status": "healthy",
-      "repository": "F0Rextasy/bigbullapp-cs",
+      "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziRoll.cs3",
       "version": 13,
       "size": 207386,
@@ -2475,7 +2177,7 @@
       "internal_name": "dizist",
       "name": "Dizist",
       "status": "healthy",
-      "repository": "F0Rextasy/bigbullapp-cs",
+      "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizist.cs3",
       "version": 24,
       "size": 216498,
@@ -3002,7 +2704,7 @@
       "internal_name": "dramadunyam",
       "name": "DramaDunyam",
       "status": "healthy",
-      "repository": "F0Rextasy/bigbullapp-cs",
+      "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DramaDunyam.cs3",
       "version": 7,
       "size": 194167,
@@ -3058,7 +2760,7 @@
       "internal_name": "filmburada",
       "name": "FilmBurada",
       "status": "healthy",
-      "repository": "F0Rextasy/bigbullapp-cs",
+      "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmBurada.cs3",
       "version": 8,
       "size": 203511,
@@ -3114,7 +2816,7 @@
       "internal_name": "filmcibaba",
       "name": "FilmciBaba",
       "status": "healthy",
-      "repository": "F0Rextasy/bigbullapp-cs",
+      "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmciBaba.cs3",
       "version": 11,
       "size": 200410,
@@ -3142,7 +2844,7 @@
       "internal_name": "filmdozu",
       "name": "FilmDozu",
       "status": "healthy",
-      "repository": "F0Rextasy/bigbullapp-cs",
+      "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmDozu.cs3",
       "version": 12,
       "size": 193113,
@@ -3160,7 +2862,7 @@
           "provider_reason": "no-urls"
         },
         {
-          "repository": "F0Rextasy/bigbullapp-cs",
+          "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
           "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmDozu.cs3",
           "version": 12,
           "result": "ok",
@@ -3187,7 +2889,7 @@
       "internal_name": "filmgecesi",
       "name": "Filmgecesi",
       "status": "healthy",
-      "repository": "F0Rextasy/bigbullapp-cs",
+      "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Filmgecesi.cs3",
       "version": 10,
       "size": 200609,
@@ -3400,84 +3102,13 @@
       "internal_name": "filmmakinesi",
       "name": "FilmMakinesi",
       "status": "healthy",
-      "repository": "dr-octagon/BronzeCloud",
-      "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/FilmMakinesi_v75.cs3",
-      "version": 75,
-      "size": 80499,
-      "hash_checked": false,
-      "provider_check": "reachable",
-      "provider_reason": "filmmakinesi.co:alive",
-      "fallback_used": true,
-      "attempts": [
-        {
-          "repository": "vornamenachnametagmonatjahr-ux/ButcheFlix",
-          "url": "https://raw.githubusercontent.com/vornamenachnametagmonatjahr-ux/ButcheFlix/builds/FilmMakinesi.cs3",
-          "version": 28005,
-          "result": "provider-unverified",
-          "provider_check": "unverified",
-          "provider_reason": "no-urls"
-        },
-        {
-          "repository": "vornamenachnametagmonatjahr-ux/pevek-eklentileri",
-          "url": "https://raw.githubusercontent.com/vornamenachnametagmonatjahr-ux/pevek-eklentileri/builds/FilmMakinesi.cs3",
-          "version": 12005,
-          "result": "provider-unverified",
-          "provider_check": "unverified",
-          "provider_reason": "no-urls"
-        },
-        {
-          "repository": "ertugruldemiral9-lgtm/pevek-eklentileri",
-          "url": "https://raw.githubusercontent.com/ertugruldemiral9-lgtm/pevek-eklentileri/builds/FilmMakinesi.cs3",
-          "version": 12002,
-          "result": "provider-unverified",
-          "provider_check": "unverified",
-          "provider_reason": "no-urls"
-        },
-        {
-          "repository": "Emre-Kahveci/CloudStreamHub",
-          "url": "https://raw.githubusercontent.com/Emre-Kahveci/CloudStreamHub/builds/FilmMakinesi.cs3",
-          "version": 110,
-          "result": "provider-unverified",
-          "provider_check": "unverified",
-          "provider_reason": "filmmakinesi.to:http-451"
-        },
-        {
-          "repository": "arcilingir/CloudStreamHub",
-          "url": "https://raw.githubusercontent.com/Emre-Kahveci/CloudStreamHub/builds/FilmMakinesi.cs3",
-          "version": 110,
-          "result": "provider-unverified",
-          "provider_check": "unverified",
-          "provider_reason": "filmmakinesi.to:http-451"
-        },
-        {
-          "repository": "aytzey/cs-kraptor",
-          "url": "https://raw.githubusercontent.com/aytzey/cs-kraptor/builds/FilmMakinesi.cs3",
-          "version": 78,
-          "result": "provider-unverified",
-          "provider_check": "unverified",
-          "provider_reason": "filmmakinesi.to:http-451"
-        },
-        {
-          "repository": "dr-octagon/BronzeCloud",
-          "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/FilmMakinesi_v75.cs3",
-          "version": 75,
-          "result": "ok",
-          "provider_check": "reachable",
-          "provider_reason": "filmmakinesi.co:alive"
-        }
-      ]
-    },
-    {
-      "internal_name": "filmmakinesi2",
-      "name": "FilmMakinesi2",
-      "status": "healthy",
-      "repository": "MrKonce/ozel-cs-repom",
-      "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/FilmMakinesi2.cs3?v=13_545dab93",
-      "version": 13,
-      "size": 200206,
-      "hash_checked": false,
-      "provider_check": "reachable",
-      "provider_reason": "filmmakinesi.co:alive",
+      "repository": "vornamenachnametagmonatjahr-ux/ButcheFlix",
+      "url": "https://raw.githubusercontent.com/vornamenachnametagmonatjahr-ux/ButcheFlix/builds/FilmMakinesi.cs3",
+      "version": 28005,
+      "size": 331655,
+      "hash_checked": true,
+      "provider_check": "unverified",
+      "provider_reason": "no-urls",
       "fallback_used": false,
       "attempts": null
     },
@@ -3499,7 +3130,7 @@
       "internal_name": "filmmirasim",
       "name": "Filmmirasim",
       "status": "healthy",
-      "repository": "F0Rextasy/bigbullapp-cs",
+      "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Filmmirasim.cs3",
       "version": 8,
       "size": 191873,
@@ -3846,6 +3477,14 @@
           "provider_reason": "no-urls"
         },
         {
+          "repository": "Seyfo60/pevek-eklentileri",
+          "url": "https://raw.githubusercontent.com/Seyfo60/pevek-eklentileri/builds/FullHDFilmizlesene.cs3",
+          "version": 23001,
+          "result": "provider-unverified",
+          "provider_check": "unverified",
+          "provider_reason": "no-urls"
+        },
+        {
           "repository": "SamulVanunu/VAD-2.0",
           "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/FullHDFilmizlesene.cs3",
           "version": 23001,
@@ -4084,6 +3723,14 @@
           "provider_reason": "no-urls"
         },
         {
+          "repository": "Seyfo60/pevek-eklentileri",
+          "url": "https://raw.githubusercontent.com/Seyfo60/pevek-eklentileri/builds/Hdfilmcehennemi.cs3",
+          "version": 23001,
+          "result": "provider-unverified",
+          "provider_check": "unverified",
+          "provider_reason": "no-urls"
+        },
+        {
           "repository": "SamulVanunu/VAD-2.0",
           "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/HDFilmcehennemi.cs3",
           "version": 23001,
@@ -4220,17 +3867,17 @@
           "provider_reason": null
         },
         {
-          "repository": "dr-octagon/BronzeCloud",
-          "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/HDFilmCehennemi_v62.cs3",
+          "repository": "feroxx/Kekik-cloudstream",
+          "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/HDFilmCehennemi.cs3",
           "version": 62,
           "result": "provider-unverified",
           "provider_check": "unverified",
-          "provider_reason": "www.hdfilmcehennemi.nl:http-451"
+          "provider_reason": "www.hdfilmcehennemi.ws:http-451"
         },
         {
-          "repository": "feroxx/Kekik-cloudstream",
-          "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/HDFilmCehennemi.cs3",
-          "version": 61,
+          "repository": "dr-octagon/BronzeCloud",
+          "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/HDFilmCehennemi_v62.cs3",
+          "version": 62,
           "result": "provider-unverified",
           "provider_check": "unverified",
           "provider_reason": "www.hdfilmcehennemi.nl:http-451"
@@ -4531,6 +4178,14 @@
           "provider_reason": "no-urls"
         },
         {
+          "repository": "Seyfo60/pevek-eklentileri",
+          "url": "https://raw.githubusercontent.com/Seyfo60/pevek-eklentileri/builds/Hdfilmcehennemi2.cs3",
+          "version": 23001,
+          "result": "provider-unverified",
+          "provider_check": "unverified",
+          "provider_reason": "no-urls"
+        },
+        {
           "repository": "SamulVanunu/VAD-2.0",
           "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/Hdfilmcehennemi2.cs3",
           "version": 23001,
@@ -4788,6 +4443,20 @@
       "attempts": null
     },
     {
+      "internal_name": "hdfilmpaket",
+      "name": "HdfilmPaket",
+      "status": "healthy",
+      "repository": "Seyfo60/pevek-eklentileri",
+      "url": "https://raw.githubusercontent.com/Seyfo60/pevek-eklentileri/builds/HdfilmPaket.cs3",
+      "version": 23001,
+      "size": 291390,
+      "hash_checked": true,
+      "provider_check": "unverified",
+      "provider_reason": "no-urls",
+      "fallback_used": false,
+      "attempts": null
+    },
+    {
       "internal_name": "hdfilmsitesi",
       "name": "HDFilmSitesi",
       "status": "healthy",
@@ -4826,6 +4495,20 @@
       "url": "https://raw.githubusercontent.com/YamanHarami/cs-eklentiler/builds/HDFull720pIzle.cs3",
       "version": 1,
       "size": 111339,
+      "hash_checked": true,
+      "provider_check": "unverified",
+      "provider_reason": "no-urls",
+      "fallback_used": false,
+      "attempts": null
+    },
+    {
+      "internal_name": "hdpaket",
+      "name": "HdPaket",
+      "status": "healthy",
+      "repository": "Seyfo60/pevek-eklentileri",
+      "url": "https://raw.githubusercontent.com/Seyfo60/pevek-eklentileri/builds/HdPaket.cs3",
+      "version": 23001,
+      "size": 291284,
       "hash_checked": true,
       "provider_check": "unverified",
       "provider_reason": "no-urls",
@@ -5529,7 +5212,7 @@
       "internal_name": "kralfilmizle",
       "name": "KralFilmizle",
       "status": "healthy",
-      "repository": "F0Rextasy/bigbullapp-cs",
+      "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/KralFilmizle.cs3",
       "version": 10,
       "size": 194364,
@@ -5878,7 +5561,7 @@
       "internal_name": "minidiziizle",
       "name": "MiniDiziIzle",
       "status": "healthy",
-      "repository": "F0Rextasy/bigbullapp-cs",
+      "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/MiniDiziIzle.cs3",
       "version": 8,
       "size": 196773,
@@ -6964,24 +6647,10 @@
       "attempts": null
     },
     {
-      "internal_name": "sezonlukfilm",
-      "name": "SezonlukFilm",
-      "status": "healthy",
-      "repository": "JustSadY/Cloudstream-Lykia",
-      "url": "https://raw.githubusercontent.com/JustSadY/Cloudstream-Lykia/builds/SezonlukFilm.cs3",
-      "version": 1,
-      "size": 19978,
-      "hash_checked": true,
-      "provider_check": "reachable",
-      "provider_reason": "sezonlukdizi.one:alive",
-      "fallback_used": false,
-      "attempts": null
-    },
-    {
       "internal_name": "shortizle",
       "name": "Shortizle",
       "status": "healthy",
-      "repository": "F0Rextasy/bigbullapp-cs",
+      "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Shortizle.cs3",
       "version": 6,
       "size": 196695,
@@ -7446,7 +7115,7 @@
       "internal_name": "streamimdb",
       "name": "StreamImdb",
       "status": "healthy",
-      "repository": "F0Rextasy/bigbullapp-cs",
+      "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/StreamImdb.cs3",
       "version": 10,
       "size": 224188,
@@ -7756,7 +7425,7 @@
       "internal_name": "toruko",
       "name": "Toruko",
       "status": "healthy",
-      "repository": "F0Rextasy/bigbullapp-cs",
+      "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Toruko.cs3",
       "version": 8,
       "size": 199723,
@@ -8566,7 +8235,7 @@
       "internal_name": "venusfilmizle",
       "name": "VenusFilmizle",
       "status": "healthy",
-      "repository": "F0Rextasy/bigbullapp-cs",
+      "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/VenusFilmizle.cs3",
       "version": 9,
       "size": 201677,
@@ -8706,7 +8375,7 @@
       "internal_name": "weboo",
       "name": "Weboo",
       "status": "healthy",
-      "repository": "F0Rextasy/bigbullapp-cs",
+      "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Weboo.cs3",
       "version": 13,
       "size": 205170,
@@ -9067,7 +8736,7 @@
       "internal_name": "youtubedizifilm",
       "name": "YouTubeDiziFilm",
       "status": "healthy",
-      "repository": "F0Rextasy/bigbullapp-cs",
+      "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/YouTubeDiziFilm.cs3",
       "version": 7,
       "size": 210309,
@@ -9137,7 +8806,7 @@
       "internal_name": "zipfilmizle",
       "name": "ZipFilmizle",
       "status": "healthy",
-      "repository": "F0Rextasy/bigbullapp-cs",
+      "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/ZipFilmizle.cs3",
       "version": 10,
       "size": 199860,
@@ -9366,7 +9035,7 @@
           "provider_reason": null
         },
         {
-          "repository": "F0Rextasy/bigbullapp-cs",
+          "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
           "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Animeler.cs3",
           "version": 17,
           "result": "blacklisted",
@@ -9374,7 +9043,7 @@
           "provider_reason": null
         },
         {
-          "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
+          "repository": "F0Rextasy/bigbullapp-cs",
           "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Animeler.cs3",
           "version": 17,
           "result": "blacklisted",
@@ -9628,7 +9297,7 @@
       "status": "rejected",
       "attempts": [
         {
-          "repository": "F0Rextasy/bigbullapp-cs",
+          "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
           "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BiCaps.cs3",
           "version": 8,
           "result": "provider-unverified",
@@ -9636,7 +9305,7 @@
           "provider_reason": "www.bicaps.live:http-403"
         },
         {
-          "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
+          "repository": "F0Rextasy/bigbullapp-cs",
           "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BiCaps.cs3",
           "version": 8,
           "result": "provider-unverified",
@@ -10234,6 +9903,28 @@
           "result": "provider-unverified",
           "provider_check": "unverified",
           "provider_reason": "www.filmizlesene.plus:dns-error"
+        }
+      ]
+    },
+    {
+      "internal_name": "filmmakinesi2",
+      "status": "rejected",
+      "attempts": [
+        {
+          "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
+          "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmMakinesi2.cs3",
+          "version": 13,
+          "result": "provider-unverified",
+          "provider_check": "unverified",
+          "provider_reason": "filmmakinesi.co:unreachable"
+        },
+        {
+          "repository": "F0Rextasy/bigbullapp-cs",
+          "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmMakinesi2.cs3",
+          "version": 13,
+          "result": "provider-unverified",
+          "provider_check": "unverified",
+          "provider_reason": "filmmakinesi.co:unreachable"
         }
       ]
     },
@@ -10968,6 +10659,28 @@
           "result": "status-down",
           "provider_check": "not-checked",
           "provider_reason": null
+        }
+      ]
+    },
+    {
+      "internal_name": "sezonlukfilm",
+      "status": "rejected",
+      "attempts": [
+        {
+          "repository": "JustSadY/Cloudstream-Lykia",
+          "url": "https://raw.githubusercontent.com/JustSadY/Cloudstream-Lykia/builds/SezonlukFilm.cs3",
+          "version": 1,
+          "result": "provider-unverified",
+          "provider_check": "unverified",
+          "provider_reason": "sezonlukdizi.one:unreachable"
+        },
+        {
+          "repository": "bilhan50/BilhanTR",
+          "url": "https://raw.githubusercontent.com/bilhan50/BilhanTR/builds/SezonlukFilm.cs3",
+          "version": 1,
+          "result": "provider-unverified",
+          "provider_check": "unverified",
+          "provider_reason": "sezonlukdizi.one:unreachable"
         }
       ]
     },
