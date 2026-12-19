@@ -4,7 +4,7 @@ Otomatik doğrulanan ve aktif Türkçe CloudStream eklenti depoları:
 
 ## Doğrulanmış Kaynak Depolar
 
-- [BigBullApp](cloudstreamrepo://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json) — RepoScore 95.4/100 — 136 eklenti
+- [BigBullApp](cloudstreamrepo://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json) — RepoScore 95.5/100 — 136 eklenti
 - [TurkSinema](cloudstreamrepo://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/repo.json) — RepoScore 94.9/100 — 118 eklenti — ana kaynak
 - [TurkSpor](cloudstreamrepo://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/repo.json) — RepoScore 91.7/100 — 46 eklenti — ana kaynak
 - [MRC - CloudStream Türkçe Eklenti Deposu](cloudstreamrepo://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json) — RepoScore 90.7/100 — 73 eklenti — ana kaynak
@@ -67,7 +67,6 @@ Otomatik doğrulanan ve aktif Türkçe CloudStream eklenti depoları:
 - [Pêvek Eklentilerim](cloudstreamrepo://raw.githubusercontent.com/ugurserdarsevda-ui/pevek-eklentileri/builds/repo.json) — RepoScore 75.2/100 — 1 eklenti
 - [Pêvek Eklentilerim](cloudstreamrepo://raw.githubusercontent.com/cemyasinb/pevek-eklentileri/builds/repo.json) — RepoScore 75.2/100 — 1 eklenti
 - [Pêvek Eklentilerim](cloudstreamrepo://raw.githubusercontent.com/memosan3523-web/pevek-eklentileri/builds/repo.json) — RepoScore 75.2/100 — 1 eklenti
-- [Pêvek Eklentilerim](cloudstreamrepo://raw.githubusercontent.com/sehmusuner1907/pevek-eklentileri/builds/repo.json) — RepoScore 75.2/100 — 1 eklenti
 - [Talha TV + Cloudstream Repo](cloudstreamrepo://raw.githubusercontent.com/ozturktalha055-commits/talha-tv-repo/main/repo.json) — RepoScore 75.2/100 — 1 eklenti
 - [CloudStream Film Repo](cloudstreamrepo://raw.githubusercontent.com/berr49300/cloudstream-film-repo/builds/repo.json) — RepoScore 74.9/100 — 7 eklenti
 - [TurkSinema](cloudstreamrepo://raw.githubusercontent.com/pisovo-5031/TurkSinema/main/repo.json) — RepoScore 74.6/100 — 118 eklenti

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18T21:46:15Z",
+  "generated_at": "2026-12-19T04:31:14Z",
   "candidate_plugin_count": 518,
-  "healthy_plugin_count": 437,
-  "rejected_plugin_count": 81,
+  "healthy_plugin_count": 438,
+  "rejected_plugin_count": 80,
   "fallback_used_count": 67,
   "provider_unverified_count": 112,
   "rejection_attempt_counts": {
@@ -12,7 +12,7 @@
     "hash-mismatch": 5,
     "http-404": 58,
     "invalid-status": 6,
-    "provider-unverified": 636,
+    "provider-unverified": 634,
     "status-down": 29
   },
   "checks": {
@@ -2217,7 +2217,7 @@
       "size": 43227,
       "hash_checked": true,
       "provider_check": "reachable",
-      "provider_reason": "dizipal2167.com:alive",
+      "provider_reason": "dizipal2168.com:alive",
       "fallback_used": true,
       "attempts": [
         {
@@ -2274,7 +2274,7 @@
           "version": 91,
           "result": "ok",
           "provider_check": "reachable",
-          "provider_reason": "dizipal2167.com:alive"
+          "provider_reason": "dizipal2168.com:alive"
         }
       ]
     },
@@ -2475,11 +2475,11 @@
       "internal_name": "dizist",
       "name": "Dizist",
       "status": "healthy",
-      "repository": "MrKonce/ozel-cs-repom",
-      "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/Dizist.cs3?v=24_c0ef3d91",
+      "repository": "F0Rextasy/bigbullapp-cs",
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizist.cs3",
       "version": 24,
       "size": 216498,
-      "hash_checked": false,
+      "hash_checked": true,
       "provider_check": "reachable",
       "provider_reason": "dizist.live:alive-tr",
       "fallback_used": false,
@@ -3017,9 +3017,9 @@
       "name": "DramaVakti",
       "status": "healthy",
       "repository": "MrKonce/ozel-cs-repom",
-      "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/DramaVakti.cs3?v=9_d5da62dd",
-      "version": 9,
-      "size": 194861,
+      "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/DramaVakti.cs3?v=10_4b138853",
+      "version": 10,
+      "size": 195302,
       "hash_checked": false,
       "provider_check": "reachable",
       "provider_reason": "dramavakti.com:alive",
@@ -3116,11 +3116,11 @@
       "status": "healthy",
       "repository": "F0Rextasy/bigbullapp-cs",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmciBaba.cs3",
-      "version": 10,
-      "size": 200417,
+      "version": 11,
+      "size": 200410,
       "hash_checked": true,
       "provider_check": "reachable",
-      "provider_reason": "filmizleme.click:alive",
+      "provider_reason": "filmizlefull.click:alive",
       "fallback_used": false,
       "attempts": null
     },
@@ -3151,14 +3151,6 @@
       "provider_reason": "filmdozu.com:alive",
       "fallback_used": true,
       "attempts": [
-        {
-          "repository": "sehmusuner1907/pevek-eklentileri",
-          "url": "https://raw.githubusercontent.com/sehmusuner1907/pevek-eklentileri/builds/Filmdozu.cs3",
-          "version": 23011,
-          "result": "provider-unverified",
-          "provider_check": "unverified",
-          "provider_reason": "no-urls"
-        },
         {
           "repository": "salihakln04/pevek-eklentileri",
           "url": "https://raw.githubusercontent.com/salihakln04/pevek-eklentileri/builds/Filmdozu.cs3",
@@ -4185,7 +4177,7 @@
           "version": 110,
           "result": "provider-unverified",
           "provider_check": "unverified",
-          "provider_reason": "www.hdfilmcehennemi.nl:http-451"
+          "provider_reason": "www.hdfilmcehennemi.ws:http-451"
         },
         {
           "repository": "crysisdaye/cloudstream-turkce-repo",
@@ -4193,7 +4185,7 @@
           "version": 97,
           "result": "provider-unverified",
           "provider_check": "unverified",
-          "provider_reason": "www.hdfilmcehennemi.nl:http-451"
+          "provider_reason": "www.hdfilmcehennemi.ws:http-451"
         },
         {
           "repository": "adilem/cs-kraptor",
@@ -7046,9 +7038,9 @@
       "name": "ShowTV",
       "status": "healthy",
       "repository": "MrKonce/ozel-cs-repom",
-      "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/ShowTV.cs3?v=11_1ba5a2b0",
-      "version": 11,
-      "size": 191274,
+      "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/ShowTV.cs3?v=12_5e006d90",
+      "version": 12,
+      "size": 191480,
       "hash_checked": false,
       "provider_check": "reachable",
       "provider_reason": "www.showtv.com.tr:alive",
@@ -7064,8 +7056,8 @@
         },
         {
           "repository": "MrKonce/ozel-cs-repom",
-          "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/ShowTV.cs3?v=11_1ba5a2b0",
-          "version": 11,
+          "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/ShowTV.cs3?v=12_5e006d90",
+          "version": 12,
           "result": "ok",
           "provider_check": "reachable",
           "provider_reason": "www.showtv.com.tr:alive"
@@ -8023,9 +8015,9 @@
       "name": "TRT1",
       "status": "healthy",
       "repository": "MrKonce/ozel-cs-repom",
-      "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TRT1.cs3?v=11_34a7fe6c",
-      "version": 11,
-      "size": 202629,
+      "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TRT1.cs3?v=12_a50fda7d",
+      "version": 12,
+      "size": 204424,
       "hash_checked": false,
       "provider_check": "reachable",
       "provider_reason": "www.trt1.com.tr:alive",
@@ -8041,8 +8033,8 @@
         },
         {
           "repository": "MrKonce/ozel-cs-repom",
-          "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TRT1.cs3?v=11_34a7fe6c",
-          "version": 11,
+          "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TRT1.cs3?v=12_a50fda7d",
+          "version": 12,
           "result": "ok",
           "provider_check": "reachable",
           "provider_reason": "www.trt1.com.tr:alive"
@@ -8137,11 +8129,11 @@
       "internal_name": "turkcedizi",
       "name": "TurkceDizi",
       "status": "healthy",
-      "repository": "F0Rextasy/bigbullapp-cs",
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TurkceDizi.cs3",
+      "repository": "MrKonce/ozel-cs-repom",
+      "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkceDizi.cs3?v=20_063917e1",
       "version": 20,
       "size": 211727,
-      "hash_checked": true,
+      "hash_checked": false,
       "provider_check": "reachable",
       "provider_reason": "turkcedizi.com:alive",
       "fallback_used": false,
@@ -8186,6 +8178,20 @@
       "hash_checked": true,
       "provider_check": "unverified",
       "provider_reason": "dynamic-domain-missing",
+      "fallback_used": false,
+      "attempts": null
+    },
+    {
+      "internal_name": "turkhub",
+      "name": "TurkHub",
+      "status": "healthy",
+      "repository": "crysisdaye/cloudstream-turkce-repo",
+      "url": "https://raw.githubusercontent.com/crysisdaye/cloudstream-turkce-repo/builds/plugins/TurkHub.cs3",
+      "version": 97,
+      "size": 19477,
+      "hash_checked": true,
+      "provider_check": "reachable",
+      "provider_reason": "turkhub154.cfd:alive",
       "fallback_used": false,
       "attempts": null
     },
@@ -11280,20 +11286,6 @@
           "result": "provider-unverified",
           "provider_check": "unverified",
           "provider_reason": "trydrama.net:http-403"
-        }
-      ]
-    },
-    {
-      "internal_name": "turkhub",
-      "status": "rejected",
-      "attempts": [
-        {
-          "repository": "crysisdaye/cloudstream-turkce-repo",
-          "url": "https://raw.githubusercontent.com/crysisdaye/cloudstream-turkce-repo/builds/plugins/TurkHub.cs3",
-          "version": 97,
-          "result": "provider-unverified",
-          "provider_check": "unverified",
-          "provider_reason": "turkhub154.cfd:unreachable"
         }
       ]
     },
