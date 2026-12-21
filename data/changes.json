@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T04:44:06Z",
+  "generated_at": "2026-12-21T14:40:49Z",
   "candidate_count": 340,
   "stale_repo_count": 86,
   "stale_repositories": [
@@ -9,7 +9,7 @@
       "skip_reason": "plugin-lists-not-updated",
       "last_repo_push": "2026-10-25T04:37:59Z",
       "last_plugins_update": "2025-11-25T12:23:19Z",
-      "checked_at": "2026-12-21T04:40:09Z"
+      "checked_at": "2026-12-21T14:35:18Z"
     },
     {
       "repository": "Bymesut1/WebteIzle",
@@ -17,49 +17,49 @@
       "skip_reason": "plugin-lists-not-updated",
       "last_repo_push": "2026-08-15T07:23:04Z",
       "last_plugins_update": "2025-03-24T12:03:12Z",
-      "checked_at": "2026-12-21T04:40:11Z"
+      "checked_at": "2026-12-21T14:35:21Z"
     },
     {
       "repository": "Bymesut1/cloudstream-extensions-hexated",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2024-08-17T23:38:39Z",
-      "checked_at": "2026-12-21T04:40:11Z"
+      "checked_at": "2026-12-21T14:35:21Z"
     },
     {
       "repository": "CennetCehennem/Aybuz",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-08-17T07:34:17Z",
-      "checked_at": "2026-12-21T04:40:12Z"
+      "checked_at": "2026-12-21T14:35:22Z"
     },
     {
       "repository": "CennetCehennem/Cloudstream-Turkce-Eklentiler",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-06-03T14:30:21Z",
-      "checked_at": "2026-12-21T04:40:12Z"
+      "checked_at": "2026-12-21T14:35:23Z"
     },
     {
       "repository": "CennetCehennem/HepsiDepo",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-06-03T13:47:12Z",
-      "checked_at": "2026-12-21T04:40:12Z"
+      "checked_at": "2026-12-21T14:35:23Z"
     },
     {
       "repository": "CennetCehennem/Sinetech",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-05-14T01:01:45Z",
-      "checked_at": "2026-12-21T04:40:12Z"
+      "checked_at": "2026-12-21T14:35:23Z"
     },
     {
       "repository": "CennetCehennem/Xrepo",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-06-03T06:39:09Z",
-      "checked_at": "2026-12-21T04:40:12Z"
+      "checked_at": "2026-12-21T14:35:23Z"
     },
     {
       "repository": "F0Rextasy/TRultra",
@@ -67,148 +67,148 @@
       "skip_reason": "plugin-lists-not-updated",
       "last_repo_push": "2026-10-31T08:13:14Z",
       "last_plugins_update": "2025-07-05T00:28:07Z",
-      "checked_at": "2026-12-21T04:40:14Z"
+      "checked_at": "2026-12-21T14:35:25Z"
     },
     {
       "repository": "Hakanapp1934/hakankekik",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-04-01T11:24:47Z",
-      "checked_at": "2026-12-21T04:40:15Z"
+      "checked_at": "2026-12-21T14:35:27Z"
     },
     {
       "repository": "Hakanapp1934/hdfilmpro",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-04-01T11:42:27Z",
-      "checked_at": "2026-12-21T04:40:15Z"
+      "checked_at": "2026-12-21T14:35:27Z"
     },
     {
       "repository": "Joseflion/josef",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2023-11-26T03:12:51Z",
-      "checked_at": "2026-12-21T04:40:16Z"
+      "checked_at": "2026-12-21T14:35:29Z"
     },
     {
       "repository": "Kaann2567/trkaan-cs-plugin",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-06-10T13:25:15Z",
-      "checked_at": "2026-12-21T04:40:16Z"
+      "checked_at": "2026-12-21T14:35:29Z"
     },
     {
       "repository": "Kaificreation/rahiliptv",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-05-14T06:45:22Z",
-      "checked_at": "2026-12-21T04:40:17Z"
+      "checked_at": "2026-12-21T14:35:30Z"
     },
     {
       "repository": "MKGamer222/MyCloudstreamRepo",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-03-31T21:44:50Z",
-      "checked_at": "2026-12-21T04:40:18Z"
+      "checked_at": "2026-12-21T14:35:31Z"
     },
     {
       "repository": "Npsk698/CloudStream-MyExtension",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-10-18T17:56:47Z",
-      "checked_at": "2026-12-21T04:40:19Z"
+      "checked_at": "2026-12-21T14:35:33Z"
     },
     {
       "repository": "Sertel392/Makotogecici",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-08-17T12:28:07Z",
-      "checked_at": "2026-12-21T04:40:22Z"
+      "checked_at": "2026-12-21T14:35:36Z"
     },
     {
       "repository": "TNB88/filmcinema",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-05-21T14:21:35Z",
-      "checked_at": "2026-12-21T04:40:23Z"
+      "checked_at": "2026-12-21T14:35:37Z"
     },
     {
       "repository": "WaroenkTV/m3u8",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-12-19T13:42:15Z",
-      "checked_at": "2026-12-21T04:40:23Z"
+      "checked_at": "2026-12-21T14:35:38Z"
     },
     {
       "repository": "WellCodeIsDelicious/Cloudstream-IPTV-Extensions",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2024-01-05T16:12:31Z",
-      "checked_at": "2026-12-21T04:40:23Z"
+      "checked_at": "2026-12-21T14:35:38Z"
     },
     {
       "repository": "adilem/repos",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-11-14T20:25:46Z",
-      "checked_at": "2026-12-21T04:40:30Z"
+      "checked_at": "2026-12-21T14:35:49Z"
     },
     {
       "repository": "ahmetsefayuce71-hub/Kekik-cloudstream",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-03-13T01:47:08Z",
-      "checked_at": "2026-12-21T04:40:30Z"
+      "checked_at": "2026-12-21T14:35:49Z"
     },
     {
       "repository": "ailantus/nane",
       "status": "stale",
       "skip_reason": "plugin-lists-not-updated",
-      "last_repo_push": "2026-12-20T21:32:53Z",
+      "last_repo_push": "2026-12-21T05:29:56Z",
       "last_plugins_update": "2025-07-27T09:57:27Z",
-      "checked_at": "2026-12-21T04:40:32Z"
+      "checked_at": "2026-12-21T14:35:52Z"
     },
     {
       "repository": "aliredpr3/KekikCloud-CS",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-04-14T02:07:23Z",
-      "checked_at": "2026-12-21T04:40:32Z"
+      "checked_at": "2026-12-21T14:35:52Z"
     },
     {
       "repository": "aliredpr3/KekikSpatula",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2022-10-17T09:17:58Z",
-      "checked_at": "2026-12-21T04:40:32Z"
+      "checked_at": "2026-12-21T14:35:52Z"
     },
     {
       "repository": "aliredpr3/Sinetech-Latte",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-04-13T18:23:33Z",
-      "checked_at": "2026-12-21T04:40:32Z"
+      "checked_at": "2026-12-21T14:35:52Z"
     },
     {
       "repository": "aliredpr3/cs-repos-maarrem",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-03-13T19:41:08Z",
-      "checked_at": "2026-12-21T04:40:32Z"
+      "checked_at": "2026-12-21T14:35:52Z"
     },
     {
       "repository": "apkbir/Kekik-cloudstream",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2023-10-25T20:26:57Z",
-      "checked_at": "2026-12-21T04:40:33Z"
+      "checked_at": "2026-12-21T14:35:52Z"
     },
     {
       "repository": "apkbir/test",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2024-02-07T17:20:28Z",
-      "checked_at": "2026-12-21T04:40:33Z"
+      "checked_at": "2026-12-21T14:35:52Z"
     },
     {
       "repository": "arcilingir/Kekik",
@@ -216,7 +216,7 @@
       "skip_reason": "plugin-lists-not-updated",
       "last_repo_push": "2026-11-09T19:44:47Z",
       "last_plugins_update": "2025-03-24T12:03:12Z",
-      "checked_at": "2026-12-21T04:40:34Z"
+      "checked_at": "2026-12-21T14:35:55Z"
     },
     {
       "repository": "arcilingir/keyiflerolsun_Kekik-cloudstream",
@@ -224,35 +224,35 @@
       "skip_reason": "plugin-lists-not-updated",
       "last_repo_push": "2026-10-09T17:30:48Z",
       "last_plugins_update": "2025-10-14T14:59:21Z",
-      "checked_at": "2026-12-21T04:40:36Z"
+      "checked_at": "2026-12-21T14:35:57Z"
     },
     {
       "repository": "asistan-emrah/cloudstream",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-02-08T19:31:59Z",
-      "checked_at": "2026-12-21T04:40:36Z"
+      "checked_at": "2026-12-21T14:35:58Z"
     },
     {
       "repository": "asistan-emrah/turkce-cloudstream",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2024-12-27T16:39:07Z",
-      "checked_at": "2026-12-21T04:40:37Z"
+      "checked_at": "2026-12-21T14:35:58Z"
     },
     {
       "repository": "azrailankara/ddizi-extension",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-01-23T12:23:05Z",
-      "checked_at": "2026-12-21T04:40:37Z"
+      "checked_at": "2026-12-21T14:35:59Z"
     },
     {
       "repository": "bektasonline/clouds",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-10-20T11:42:43Z",
-      "checked_at": "2026-12-21T04:40:38Z"
+      "checked_at": "2026-12-21T14:35:59Z"
     },
     {
       "repository": "burak-ayd/cs-Kekik-old",
@@ -260,245 +260,245 @@
       "skip_reason": "plugin-lists-not-updated",
       "last_repo_push": "2026-09-14T17:31:38Z",
       "last_plugins_update": "2025-11-25T12:23:19Z",
-      "checked_at": "2026-12-21T04:40:41Z"
+      "checked_at": "2026-12-21T14:36:05Z"
     },
     {
       "repository": "cugucugu/Arabico",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2024-11-04T21:06:18Z",
-      "checked_at": "2026-12-21T04:40:43Z"
+      "checked_at": "2026-12-21T14:36:07Z"
     },
     {
       "repository": "cugucugu/CuxPlug",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-05-25T19:11:09Z",
-      "checked_at": "2026-12-21T04:40:43Z"
+      "checked_at": "2026-12-21T14:36:07Z"
     },
     {
       "repository": "cugucugu/GermanProviders",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-06-09T11:10:29Z",
-      "checked_at": "2026-12-21T04:40:43Z"
+      "checked_at": "2026-12-21T14:36:08Z"
     },
     {
       "repository": "cugucugu/IndoStream",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-04-03T03:26:29Z",
-      "checked_at": "2026-12-21T04:40:43Z"
+      "checked_at": "2026-12-21T14:36:08Z"
     },
     {
       "repository": "cugucugu/Pitipitii",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-06-17T06:45:58Z",
-      "checked_at": "2026-12-21T04:40:44Z"
+      "checked_at": "2026-12-21T14:36:08Z"
     },
     {
       "repository": "cugucugu/Sinetech",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-06-17T03:50:47Z",
-      "checked_at": "2026-12-21T04:40:44Z"
+      "checked_at": "2026-12-21T14:36:08Z"
     },
     {
       "repository": "cugucugu/Sinetech-Latte",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-04-13T18:23:33Z",
-      "checked_at": "2026-12-21T04:40:44Z"
+      "checked_at": "2026-12-21T14:36:09Z"
     },
     {
       "repository": "cugucugu/cloudstream",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-05-23T06:38:32Z",
-      "checked_at": "2026-12-21T04:40:44Z"
+      "checked_at": "2026-12-21T14:36:09Z"
     },
     {
       "repository": "cugucugu/cloudstream-deneme",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-05-08T11:18:54Z",
-      "checked_at": "2026-12-21T04:40:44Z"
+      "checked_at": "2026-12-21T14:36:09Z"
     },
     {
       "repository": "cugucugu/cloudstream-dizifun",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-04-26T02:59:12Z",
-      "checked_at": "2026-12-21T04:40:44Z"
+      "checked_at": "2026-12-21T14:36:09Z"
     },
     {
       "repository": "cugucugu/cloudstream-extensions",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-03-10T07:13:34Z",
-      "checked_at": "2026-12-21T04:40:44Z"
+      "checked_at": "2026-12-21T14:36:09Z"
     },
     {
       "repository": "cugucugu/cloudstream-extensions-arabic",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2024-08-07T05:19:29Z",
-      "checked_at": "2026-12-21T04:40:44Z"
+      "checked_at": "2026-12-21T14:36:09Z"
     },
     {
       "repository": "cugucugu/cloudstream-extensions-hexated",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2024-08-17T23:38:39Z",
-      "checked_at": "2026-12-21T04:40:44Z"
+      "checked_at": "2026-12-21T14:36:09Z"
     },
     {
       "repository": "cugucugu/cloudstream-extensions-phisher",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-06-08T12:37:59Z",
-      "checked_at": "2026-12-21T04:40:44Z"
+      "checked_at": "2026-12-21T14:36:09Z"
     },
     {
       "repository": "cugucugu/cloudstream-netup-m3u-addon",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-04-06T15:24:10Z",
-      "checked_at": "2026-12-21T04:40:44Z"
+      "checked_at": "2026-12-21T14:36:09Z"
     },
     {
       "repository": "cugucugu/cloudstream-working",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-04-05T14:20:31Z",
-      "checked_at": "2026-12-21T04:40:44Z"
+      "checked_at": "2026-12-21T14:36:09Z"
     },
     {
       "repository": "cugucugu/cs",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-06-05T21:32:08Z",
-      "checked_at": "2026-12-21T04:40:45Z"
+      "checked_at": "2026-12-21T14:36:09Z"
     },
     {
       "repository": "cugucugu/cs3-phisher-modded",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-06-11T01:15:02Z",
-      "checked_at": "2026-12-21T04:40:44Z"
+      "checked_at": "2026-12-21T14:36:10Z"
     },
     {
       "repository": "cugucugu/cstr",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-06-27T12:19:50Z",
-      "checked_at": "2026-12-21T04:40:45Z"
+      "checked_at": "2026-12-21T14:36:10Z"
     },
     {
       "repository": "cugucugu/kekikcanli",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-03-15T13:51:43Z",
-      "checked_at": "2026-12-21T04:40:45Z"
+      "checked_at": "2026-12-21T14:36:10Z"
     },
     {
       "repository": "cugucugu/keyiflerolsun_KekikStream",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-02-27T08:17:42Z",
-      "checked_at": "2026-12-21T04:40:45Z"
+      "checked_at": "2026-12-21T14:36:10Z"
     },
     {
       "repository": "cugucugu/keyiflerolsun_KekikStreamAPI",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-02-27T10:01:04Z",
-      "checked_at": "2026-12-21T04:40:45Z"
+      "checked_at": "2026-12-21T14:36:10Z"
     },
     {
       "repository": "cugucugu/latterepos",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-06-11T03:19:05Z",
-      "checked_at": "2026-12-21T04:40:45Z"
+      "checked_at": "2026-12-21T14:36:10Z"
     },
     {
       "repository": "cugucugu/mixue",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-07-03T12:29:14Z",
-      "checked_at": "2026-12-21T04:40:45Z"
+      "checked_at": "2026-12-21T14:36:10Z"
     },
     {
       "repository": "cugucugu/rahiliptv",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-05-14T06:45:22Z",
-      "checked_at": "2026-12-21T04:40:45Z"
+      "checked_at": "2026-12-21T14:36:10Z"
     },
     {
       "repository": "eycommas/Kekik-cloudstream-b",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2024-02-09T08:42:48Z",
-      "checked_at": "2026-12-21T04:40:47Z"
+      "checked_at": "2026-12-21T14:36:13Z"
     },
     {
       "repository": "eycommas/kekikmod",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-10-12T19:23:11Z",
-      "checked_at": "2026-12-21T04:40:47Z"
+      "checked_at": "2026-12-21T14:36:13Z"
     },
     {
       "repository": "feroxx/cloudstream",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-05-16T11:47:32Z",
-      "checked_at": "2026-12-21T04:40:48Z"
+      "checked_at": "2026-12-21T14:36:15Z"
     },
     {
       "repository": "feroxx/cloudstreamnew",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-05-20T20:58:13Z",
-      "checked_at": "2026-12-21T04:40:48Z"
+      "checked_at": "2026-12-21T14:36:15Z"
     },
     {
       "repository": "fsamet/Aybuz",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-06-03T16:10:37Z",
-      "checked_at": "2026-12-21T04:40:49Z"
+      "checked_at": "2026-12-21T14:36:16Z"
     },
     {
       "repository": "fsamet/Cloudstream-Turkce-Eklentiler",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-05-28T16:29:53Z",
-      "checked_at": "2026-12-21T04:40:49Z"
+      "checked_at": "2026-12-21T14:36:16Z"
     },
     {
       "repository": "fsamet/cs-Kekik",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-05-21T16:26:59Z",
-      "checked_at": "2026-12-21T04:40:49Z"
+      "checked_at": "2026-12-21T14:36:16Z"
     },
     {
       "repository": "fsamet/fs",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-06-24T15:27:32Z",
-      "checked_at": "2026-12-21T04:40:49Z"
+      "checked_at": "2026-12-21T14:36:16Z"
     },
     {
       "repository": "ibawova/lexe",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-12-20T12:05:34Z",
-      "checked_at": "2026-12-21T04:40:51Z"
+      "checked_at": "2026-12-21T14:36:20Z"
     },
     {
       "repository": "leeshin5757/cloudstream-plugin-vn",
@@ -506,91 +506,91 @@
       "skip_reason": "plugin-lists-not-updated",
       "last_repo_push": "2026-07-11T12:44:43Z",
       "last_plugins_update": "2025-10-07T09:45:59Z",
-      "checked_at": "2026-12-21T04:40:53Z"
+      "checked_at": "2026-12-21T14:36:24Z"
     },
     {
       "repository": "nad72644/sabo",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-02-24T17:52:27Z",
-      "checked_at": "2026-12-21T04:40:58Z"
+      "checked_at": "2026-12-21T14:36:31Z"
     },
     {
       "repository": "pisovo-5031/Cs-Karma",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-08-20T20:59:43Z",
-      "checked_at": "2026-12-21T04:40:59Z"
+      "checked_at": "2026-12-21T14:36:34Z"
     },
     {
       "repository": "pisovo-5031/Makotogecici",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-08-17T12:28:07Z",
-      "checked_at": "2026-12-21T04:41:00Z"
+      "checked_at": "2026-12-21T14:36:34Z"
     },
     {
       "repository": "pisovo-5031/UmayTv2",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-08-20T21:04:25Z",
-      "checked_at": "2026-12-21T04:41:00Z"
+      "checked_at": "2026-12-21T14:36:35Z"
     },
     {
       "repository": "pisovo-5031/cs-kraptor",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-08-24T01:15:25Z",
-      "checked_at": "2026-12-21T04:41:01Z"
+      "checked_at": "2026-12-21T14:36:36Z"
     },
     {
       "repository": "spywebphp/spywebphp",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-11-15T08:57:41Z",
-      "checked_at": "2026-12-21T04:41:05Z"
+      "checked_at": "2026-12-21T14:36:43Z"
     },
     {
       "repository": "tar-cloudstr/ufo",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-02-14T20:21:54Z",
-      "checked_at": "2026-12-21T04:41:05Z"
+      "checked_at": "2026-12-21T14:36:44Z"
     },
     {
       "repository": "tecobaba/Cloudstream-Turkce-Eklentiler",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-05-04T17:14:47Z",
-      "checked_at": "2026-12-21T04:41:06Z"
+      "checked_at": "2026-12-21T14:36:44Z"
     },
     {
       "repository": "tecobaba/cs-tecotv",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-06-17T11:38:44Z",
-      "checked_at": "2026-12-21T04:41:06Z"
+      "checked_at": "2026-12-21T14:36:44Z"
     },
     {
       "repository": "tommebp/aquaman",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2024-11-15T02:46:00Z",
-      "checked_at": "2026-12-21T04:41:06Z"
+      "checked_at": "2026-12-21T14:36:44Z"
     },
     {
       "repository": "tongbinhnguyen/filmtnb",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2024-11-25T16:27:10Z",
-      "checked_at": "2026-12-21T04:41:06Z"
+      "checked_at": "2026-12-21T14:36:44Z"
     },
     {
       "repository": "tongnguyenbinh/FILM-CINEMAX",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2024-12-07T18:09:42Z",
-      "checked_at": "2026-12-21T04:41:06Z"
+      "checked_at": "2026-12-21T14:36:45Z"
     },
     {
       "repository": "tongnguyenbinh/film",
@@ -598,86 +598,74 @@
       "skip_reason": "plugin-lists-not-updated",
       "last_repo_push": "2026-01-17T08:27:25Z",
       "last_plugins_update": "2024-12-07T15:10:41Z",
-      "checked_at": "2026-12-21T04:41:07Z"
+      "checked_at": "2026-12-21T14:36:46Z"
     },
     {
       "repository": "wanderspecter/cloudstream-providers-repo",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2024-06-03T15:35:09Z",
-      "checked_at": "2026-12-21T04:41:09Z"
+      "checked_at": "2026-12-21T14:36:50Z"
     },
     {
       "repository": "yunus60/cloudstream-providers",
       "status": "stale",
       "skip_reason": "repository-not-updated",
       "last_repo_push": "2025-04-14T21:39:01Z",
-      "checked_at": "2026-12-21T04:41:10Z"
+      "checked_at": "2026-12-21T14:36:51Z"
     }
   ],
   "verified_count": 186,
   "turkish_count": 122,
   "app_ready_count": 116,
-  "published_plugin_count": 442,
-  "live_plugin_count": 83,
-  "rejected_plugin_count": 80,
+  "published_plugin_count": 441,
+  "live_plugin_count": 82,
+  "rejected_plugin_count": 81,
   "plugin_fallback_count": 72,
   "catalog_repo_count": 116,
   "global_count": 64,
   "changes": [
     {
-      "type": "plugin_count",
-      "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
-      "old": 326,
-      "new": 329
-    },
-    {
       "type": "plugins_updated",
       "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
-      "old": "2026-12-20T18:57:27Z",
-      "new": "2026-12-21T01:39:47Z"
+      "old": "2026-12-21T01:39:47Z",
+      "new": "2026-12-21T13:16:26Z"
     },
     {
       "type": "plugins_updated",
       "repository": "Bymesut1/Kartaloglu-cs",
-      "old": "2026-12-20T04:15:49Z",
-      "new": "2026-12-21T04:21:42Z"
-    },
-    {
-      "type": "plugin_count",
-      "repository": "F0Rextasy/bigbullapp-cs",
-      "old": 135,
-      "new": 139
+      "old": "2026-12-21T04:21:42Z",
+      "new": "2026-12-21T09:40:39Z"
     },
     {
       "type": "plugins_updated",
       "repository": "F0Rextasy/bigbullapp-cs",
-      "old": "2026-12-20T17:30:19Z",
-      "new": "2026-12-20T23:47:47Z"
-    },
-    {
-      "type": "plugin_count",
-      "repository": "MrKonce/ozel-cs-repom",
-      "old": 111,
-      "new": 112
+      "old": "2026-12-20T23:47:47Z",
+      "new": "2026-12-21T14:23:14Z"
     },
     {
       "type": "plugins_updated",
       "repository": "MrKonce/ozel-cs-repom",
-      "old": "2026-12-20T20:58:32Z",
-      "new": "2026-12-21T03:23:33Z"
-    },
-    {
-      "type": "plugin_count",
-      "repository": "gugulimonta/guray",
-      "old": 7,
-      "new": 11
+      "old": "2026-12-21T03:23:33Z",
+      "new": "2026-12-21T13:55:54Z"
     },
     {
       "type": "plugins_updated",
-      "repository": "gugulimonta/guray",
-      "old": "2026-12-17T11:55:06Z",
-      "new": "2026-12-21T03:50:16Z"
+      "repository": "berkdemir18/BerkStream-Hub",
+      "old": "2026-12-14T20:57:45Z",
+      "new": "2026-12-21T11:53:27Z"
+    },
+    {
+      "type": "plugins_updated",
+      "repository": "dr-octagon/BronzeCloud",
+      "old": "2026-12-20T15:44:30Z",
+      "new": "2026-12-21T14:31:23Z"
+    },
+    {
+      "type": "plugins_updated",
+      "repository": "eren19055/pevek-eklentileri",
+      "old": "2026-12-18T10:01:43Z",
+      "new": "2026-12-21T14:12:06Z"
     }
   ]
 }
