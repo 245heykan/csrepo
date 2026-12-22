@@ -375,6 +375,7 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-4d76299ce8f421260a1984ee44953ee316582134a18f01945dacc819cebc6dbd",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
     "fileSize": 212390,
@@ -388,10 +389,9 @@
     ],
     "version": 25,
     "internalName": "AsyaAnimeleri",
-    "description": "🟢 [TR Doğrudan Açık: https://asyaanimeleri.top] Türkçe altyazılı anime ve donghua arşivi.",
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/AsyaAnimeleri.cs3?v=25_4d76299c",
-    "name": "AsyaAnimeleri",
-    "fileHash": "sha256-4d76299ce8f421260a1984ee44953ee316582134a18f01945dacc819cebc6dbd"
+    "description": "Türkçe altyazılı anime ve donghua arşivi.",
+    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaAnimeleri.cs3",
+    "name": "AsyaAnimeleri"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=128",
@@ -432,26 +432,6 @@
     "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/AsyaDizi.cs3?v=17_6bea8872",
     "name": "AsyaDizi",
     "fileHash": "sha256-6bea8872311d754b8ceb67fb15ec8ce8c8ef420333db26ef54085344b84a2246"
-  },
-  {
-    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 216215,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "F0Rextasy"
-    ],
-    "tvTypes": [
-      "AsianDrama"
-    ],
-    "version": 21,
-    "internalName": "Asyadizileriizle",
-    "description": "🟡 [TR Açık • Cloudflare Korumalı: https://asyadizileriizle.com] Türkçe altyazılı Kore ve Asya dizileri arşivi.",
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/Asyadizileriizle.cs3?v=21_88807e59",
-    "name": "Asyadizileriizle",
-    "fileHash": "sha256-88807e5944941e3e4df65d96678edc53aeb0304e90a9d6b82236308a9a489aab"
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
@@ -709,24 +689,25 @@
     "fileHash": "sha256-0da2517019e31d55552be473765b50ffc56833e3481ef8ff36bd67af531c4617"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?sz=128&domain=belgeselx.com",
-    "fileHash": "sha256-44a7a5e2f4898e6412b983be7e5f8d9421af8dc59e2730400708edd565f2ddf7",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=belgeselx.com&sz=128",
+    "fileHash": "sha256-e5f9b95b09ba4a24d648d6ebcfd753aac6de18ebf887b772af3f0b61cf8ff7c6",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Emre-Kahveci/CloudStreamHub",
-    "fileSize": 151758,
+    "repositoryUrl": "https://github.com/sadoremi/pevek-eklentileri",
+    "fileSize": 132589,
     "status": 1,
     "language": "tr",
     "authors": [
-      "CloudStreamTR",
-      "keyiflerolsun"
+      "sadoremi"
     ],
     "tvTypes": [
+      "Movie",
+      "TvSeries",
       "Documentary"
     ],
-    "version": 110,
+    "version": 12016,
     "internalName": "BelgeselX",
-    "description": "BelgeselX - Türkçe dublaj ve altyazılı belgesel arşivi",
-    "url": "https://raw.githubusercontent.com/Emre-Kahveci/CloudStreamHub/builds/BelgeselX.cs3",
+    "description": "BelgeselX (belgeselx.com) — Pêvek ile üretildi",
+    "url": "https://raw.githubusercontent.com/sadoremi/pevek-eklentileri/builds/BelgeselX.cs3",
     "name": "BelgeselX"
   },
   {
@@ -900,9 +881,9 @@
     "name": "BloombergHT"
   },
   {
-    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v114.cs3",
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v115.cs3",
     "status": 1,
-    "version": 114,
+    "version": 115,
     "name": "BOAT",
     "internalName": "BOAT",
     "authors": [
@@ -922,7 +903,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/logos/boat_v2.png",
     "apiVersion": 1,
-    "fileHash": "sha256-9e2ef2c07154188a092b8634ae2ca40caa360d7c4deadf2d5c33fdf756a47416"
+    "fileHash": "sha256-dbb98f25d6dd3c812c24d2185b1fd703debd2aa0ab578c499ec6a7f03ccf05c4"
   },
   {
     "iconUrl": "https://www.buzfilmizle3.com/wp-content/uploads/cropped-unnamed-192x192.png",
@@ -1032,7 +1013,7 @@
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 323843,
+    "fileSize": 325219,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1041,12 +1022,12 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 38,
+    "version": 39,
     "internalName": "CanliTV",
     "description": "🟢 [TR Doğrudan Açık: https://canli.edessatv.com] Türkiye canlı TV kanalları.",
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/CanliTV.cs3?v=38_304d9484",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/CanliTV.cs3?v=39_5b53cc18",
     "name": "CanliTV",
-    "fileHash": "sha256-304d9484910b82a13dbb6a693bd7cdbaf9ce5cb7f03104638750500f27adaa48"
+    "fileHash": "sha256-5b53cc187287bb8c854049210d611a20cc515c7eb3acbf908ddb0bfe7d5c0849"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/Catcast.cs3",
@@ -1114,6 +1095,28 @@
     "fileHash": "sha256-24ee8de629379b568e99e719114638a63086932bb2292ee2deab5a1b940a582c"
   },
   {
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioKids/builds/CizgiDiziNet.cs3?v=32f05da2f9e1",
+    "status": 3,
+    "version": 7,
+    "name": "CizgiDiziNet",
+    "internalName": "CizgiDiziNet",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "WioKids · ÇizgiDizi.net çizgi dizi arşivi",
+    "fileSize": 140000,
+    "repositoryUrl": "https://github.com/Wiojelt/WioKids",
+    "language": "tr",
+    "tvTypes": [
+      "Cartoon",
+      "TvSeries"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=cizgidizi.net&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-c93c277087db9c676d75bed6ff92997166244f12466ca7998b838a76722b443f",
+    "hash": "c93c277087db9c676d75bed6ff92997166244f12466ca7998b838a76722b443f"
+  },
+  {
     "url": "https://raw.githubusercontent.com/Wiojelt/WioKids/builds/CizgiFilmIzleInfo.cs3?v=920e4ba209a7",
     "status": 3,
     "version": 3,
@@ -1135,29 +1138,6 @@
     "apiVersion": 1,
     "fileHash": "sha256-920e4ba209a722233db05b6b4620deb779afda46964331cd61f987b36de3b11b",
     "hash": "920e4ba209a722233db05b6b4620deb779afda46964331cd61f987b36de3b11b"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioKids/builds/CizgiFilmTv.cs3?v=f79fbf793139",
-    "status": 3,
-    "version": 3,
-    "name": "CizgiFilmTv",
-    "internalName": "CizgiFilmTv",
-    "authors": [
-      "Wiojelt"
-    ],
-    "description": "WioKids · Cizgifilm.tv çizgi film kataloğu",
-    "fileSize": 107818,
-    "repositoryUrl": "https://github.com/Wiojelt/WioKids",
-    "language": "tr",
-    "tvTypes": [
-      "Cartoon",
-      "TvSeries",
-      "Movie"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=cizgifilm.tv&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-f79fbf79313915f019c93aa99e9cfb982e22a00953965b90ba956d4128d192af",
-    "hash": "f79fbf79313915f019c93aa99e9cfb982e22a00953965b90ba956d4128d192af"
   },
   {
     "url": "https://raw.githubusercontent.com/aytzey/cs-kraptor/builds/CizgiMax.cs3",
@@ -1224,24 +1204,32 @@
     "fileHash": "sha256-ab2529acb021719ae9dfc614a6ede3a1b92d088c1425553cea491344497d53d6"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=cizgivedizi.net&sz=128",
-    "fileHash": "sha256-07b3212b8fcd7f21ec31fe85bc6048c1f1be30d50f10705ba6c84d7d71b467e8",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
-    "fileSize": 291487,
-    "status": 1,
-    "language": "tr",
+    "name": "CizgiveDizi",
+    "internalName": "CizgiveDizi",
+    "version": 50,
+    "url": "https://raw.githubusercontent.com/crysisdaye/cloudstream-turkce-repo/builds/plugins/CizgiveDizi.cs3",
+    "description": "Ücretsiz bir şekilde çizgi dizi, dizi, anime ve daha fazlasını eski-yeni demeden izleyebilirsiniz.",
     "authors": [
-      "SAMUELVANUNU"
+      "kraptor",
+      "ByAyzen",
+      "Makoto Tokioki"
     ],
     "tvTypes": [
-      "TvSeries"
+      "Cartoon",
+      "Cartoon, TvSeries"
     ],
-    "version": 23001,
-    "internalName": "CizgiVeDizi",
-    "description": "Çizgi ve Dizi (cizgivedizi.net) — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-    "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/CizgiVeDizi.cs3",
-    "name": "CizgiVeDizi"
+    "language": "tr",
+    "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cizgivedizi.com",
+    "fileSize": 43326,
+    "fileHash": "sha256-4d0020ce5ceb10a7e07cb18c42c28dcbc3120426a112d413454edf2345b79d59",
+    "status": 1,
+    "apiVersion": 1,
+    "requiresVpn": false,
+    "repositoryUrl": "https://github.com/crysisdaye/cloudstream-turkce-repo",
+    "sourceRepos": [
+      "CS-Kraptor",
+      "Makoto2"
+    ]
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/ClipBox.cs3",
@@ -3367,6 +3355,27 @@
     "fileHash": "sha256-545dab9311cc8536761a02d499f32c3b5bb64852cc9248bc732cc8b1450715de"
   },
   {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=filmmakinesi.to&sz=128",
+    "fileHash": "sha256-4f39e4e445f1a73674f2f1211cafeebbd0bdef01a62711a1762242b2bd7248d7",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/gugulimonta/guray",
+    "fileSize": 355921,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "gugulimonta"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 35001,
+    "internalName": "Filmmakinesi3",
+    "description": "Filmmakinesi 3 (filmmakinesi.to) — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+    "url": "https://raw.githubusercontent.com/gugulimonta/guray/builds/Filmmakinesi3.cs3",
+    "name": "Filmmakinesi3"
+  },
+  {
     "iconUrl": "https://www.google.com/s2/favicons?domain=filmakinesi.cafe&sz=%size%",
     "fileHash": "sha256-54f9036da4ce08278f534421025bbd73fd9cd48958c1f530fde2be032a48b60e",
     "apiVersion": 1,
@@ -4793,28 +4802,6 @@
     "fileHash": "sha256-f631179e7773bade5b8b06e1aec63701f602d0ae7e0805409f059286a3421a5e"
   },
   {
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/IzleOyna.cs3?v=3_aaea1ad4",
-    "status": 1,
-    "version": 3,
-    "name": "IzleOyna",
-    "internalName": "IzleOyna",
-    "authors": [
-      "Wiojelt"
-    ],
-    "description": "🟢 [TR Doğrudan Açık: https://www.izleoyna.com] WioKids · IzleOyna çizgi film kaynağı",
-    "fileSize": 109556,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Cartoon",
-      "TvSeries",
-      "Movie"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=izleoyna.com&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-aaea1ad40d359bd4c378e77325f9993b4ccf7791f553842fa4738815d77ae812"
-  },
-  {
     "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/JestYayin.cs3?v=b42b08a9105f",
     "status": 3,
     "version": 4,
@@ -4854,6 +4841,26 @@
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://jetfilmizle.de&size=128",
     "apiVersion": 1,
     "fileHash": "sha256-c1685d599eab24faf67ec7ee019701eacf6c1e7db21039e87b892d14d9f4585e"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/KacakSpor.cs3?v=7932cf040989",
+    "status": 3,
+    "version": 1,
+    "name": "KacakSpor",
+    "internalName": "KacakSpor",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "Kacakspor canli spor kanallari ve kesintisiz mac yayinlari",
+    "fileSize": 158964,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSpor",
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-7932cf04098961f00c646efd54e4ab6fa564d8cad6bb08fba7d2f6754d17fdf0",
+    "hash": "7932cf04098961f00c646efd54e4ab6fa564d8cad6bb08fba7d2f6754d17fdf0"
   },
   {
     "name": "Kalite18",
@@ -6529,7 +6536,7 @@
     ],
     "iconUrl": "https://rectv.org.tr/wp-content/uploads/2024/11/rectv-modified.webp",
     "apiVersion": 1,
-    "fileHash": "sha256-5f606daa92e03bee067b9a25567964e9c42a96d4fc8102ee94f6a54403b14f2e"
+    "fileHash": "sha256-cb24970ac6edbb8addeb79603eda9e65ef347e1a7e7428789ca7a4ebe8b9e6a0"
   },
   {
     "iconUrl": "https://rectv.org.tr/wp-content/uploads/2024/11/rectv-modified.webp",
