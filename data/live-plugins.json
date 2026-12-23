@@ -1042,7 +1042,7 @@
     ],
     "iconUrl": "https://rectv.org.tr/wp-content/uploads/2024/11/rectv-modified.webp",
     "apiVersion": 1,
-    "fileHash": "sha256-906f780451aff27434b0bbeefe956c62c6489354fb05a4ddbe5279e7db2d97ce"
+    "fileHash": "sha256-087ad4c98fede0fe1783605e0dbb2c3837ec038e8c9d2b7002ee6910dc44402f"
   },
   {
     "iconUrl": "https://rectv.org.tr/wp-content/uploads/2024/11/rectv-modified.webp",
@@ -1697,10 +1697,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=youtube.com&sz=128",
-    "fileHash": "sha256-66e19f5d83edef97cdb75ba8c984038c00bb88f706368cd3f4e2f89b3e646b45",
+    "fileHash": "sha256-2a94556793e4cea135218c711636cba3f73599b392aba7ca95d01d61fcca0ba4",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/Bymesut1/Kartaloglu-cs",
-    "fileSize": 26391,
+    "fileSize": 26392,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1710,7 +1710,7 @@
       "Others",
       "Live"
     ],
-    "version": 1,
+    "version": 4,
     "internalName": "YouTubeOriginal",
     "description": "NewPipe altyapısıyla YouTube: ana sayfa (Canlı dahil), arama, video ve canlı yayın",
     "url": "https://raw.githubusercontent.com/Bymesut1/Kartaloglu-cs/builds/YouTubeOriginal.cs3",
