@@ -194,7 +194,7 @@
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 341756,
+    "fileSize": 348542,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -206,9 +206,9 @@
     "version": 40,
     "internalName": "CanliTV",
     "description": "🟢 [TR Doğrudan Açık: https://canli.edessatv.com] Türkiye canlı TV kanalları.",
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/CanliTV.cs3?v=40_4f2f5265",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/CanliTV.cs3?v=40_92d4794a",
     "name": "CanliTV",
-    "fileHash": "sha256-4f2f5265fea6b44b16cf4169d26836a6515bfc750d49bc9d6e2c98cd6f3647a2"
+    "fileHash": "sha256-92d4794a96bbd842e665d2ffcf0aa84e4e8bcedef9beab3ba34daefb636b0293"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/Catcast.cs3",
@@ -271,26 +271,6 @@
     "apiVersion": 1,
     "fileHash": "sha256-dcdfb3739406909993b67bfb532495f087f1524028e1cc0cd6445415ffbaced8",
     "hash": "dcdfb3739406909993b67bfb532495f087f1524028e1cc0cd6445415ffbaced8"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/hrtestingx/hrcsrepofull/builds/Dmax.cs3",
-    "status": 1,
-    "version": 5,
-    "name": "Dmax",
-    "internalName": "Dmax",
-    "authors": [
-      "kerimmkirac"
-    ],
-    "description": "Dmax canlı yayın ve dizi/program içerikleri.",
-    "fileSize": 18105,
-    "repositoryUrl": "https://github.com/hrtestingx/hrcsrepofull",
-    "language": "tr",
-    "tvTypes": [
-      "Live"
-    ],
-    "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.dmax.com&size=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-2fb97964ae5f4d536c074a0ad71bad7a6bb436b48b2c2c49954e648edd9531eb"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/DomatesTV.cs3?v=a458f3331ff4",
@@ -1042,7 +1022,7 @@
     ],
     "iconUrl": "https://rectv.org.tr/wp-content/uploads/2024/11/rectv-modified.webp",
     "apiVersion": 1,
-    "fileHash": "sha256-043c5ba45f17d8daa2c100af78e211daf2f38d781d66d16ee69a327155784f10"
+    "fileHash": "sha256-b5c1b251a66b14453202e26d56d83de451162cc831e17734cbd53ca6c2224baa"
   },
   {
     "iconUrl": "https://rectv.org.tr/wp-content/uploads/2024/11/rectv-modified.webp",
