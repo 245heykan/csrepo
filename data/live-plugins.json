@@ -1022,7 +1022,7 @@
     ],
     "iconUrl": "https://rectv.org.tr/wp-content/uploads/2024/11/rectv-modified.webp",
     "apiVersion": 1,
-    "fileHash": "sha256-051a6892db7e09f43bdf3b7c5db1cd94c316cb01aadb83a61bbc248b68e8b29e"
+    "fileHash": "sha256-4e273477fbebc5c07d46a7a02e091569f80beb5bd49f727e283a1bd79cd2dff9"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/SelcukSports.cs3?v=2c7813632c35",
@@ -1066,6 +1066,26 @@
     "apiVersion": 1,
     "fileHash": "sha256-d67d136d887adfb38463a402ed2bb9890cc4226200d74002def1aa16f30290d4",
     "hash": "d67d136d887adfb38463a402ed2bb9890cc4226200d74002def1aa16f30290d4"
+  },
+  {
+    "url": "https://gitlab.com/ulgenzade/ulgencs3/-/raw/79bb39f54d7e14f112610b7e7420fac91e77d6d8/CanliSporProvider.cs3",
+    "status": 1,
+    "version": 12,
+    "apiVersion": 1,
+    "name": "Spor · Canlı Spor",
+    "internalName": "CanliSporProvider",
+    "authors": [
+      "ulgenzade"
+    ],
+    "description": "CanliSporProvider · UlgenCS3 v12 · Görüntü doğrulandı",
+    "repositoryUrl": "https://gitlab.com/ulgenzade/ulgencs3",
+    "tvTypes": [
+      "Live"
+    ],
+    "language": "tr",
+    "iconUrl": "https://gitlab.com/ulgenzade/ulgencs3/-/raw/master/assets/ulgen.ico",
+    "fileSize": 64672,
+    "fileHash": "sha256-f71d2575659f8b60cd4ecc14ce2cad435142b02757344d0f46855ba235a926e6"
   },
   {
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/RecTVBC.cs3",
@@ -1425,7 +1445,7 @@
   {
     "url": "https://raw.githubusercontent.com/ctnkyaumt/cstest/builds/TurkishW.cs3",
     "status": 1,
-    "version": 94,
+    "version": 103,
     "name": "TurkishW",
     "internalName": "TurkishW",
     "authors": [
@@ -1436,7 +1456,7 @@
       "nikyokki"
     ],
     "description": "Tek arama sonucu (TurkishW); bir içeriğe girince tüm kaynaklardan linkleri toplar. Film, Dizi, Anime + Canlı TV.",
-    "fileSize": 543071,
+    "fileSize": 543090,
     "repositoryUrl": "https://github.com/ctnkyaumt/cstest",
     "language": "tr",
     "tvTypes": [
@@ -1447,7 +1467,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=themoviedb.org",
     "apiVersion": 1,
-    "fileHash": "sha256-59ed9c4f560eadbb92bbbab56f572eb6265ace16cbdfa922e8a874df92556749"
+    "fileHash": "sha256-475db0c9810a67b0e83ccafaed0373e9fc7b5e1b6be34b6f7a86f414523ac01b"
   },
   {
     "fileHash": "sha256-75efe917d508687f65e6ba3cbbe34b3ac246d7c3c80edc8bbace005dcdc2e662",
