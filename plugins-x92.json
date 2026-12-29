@@ -859,9 +859,9 @@
     "name": "BloombergHT"
   },
   {
-    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v122.cs3",
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v123.cs3",
     "status": 1,
-    "version": 122,
+    "version": 123,
     "name": "BOAT",
     "internalName": "BOAT",
     "authors": [
@@ -881,7 +881,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/logos/boat_v2.png",
     "apiVersion": 1,
-    "fileHash": "sha256-dc252465b70daa1d91ef4e9fa98090ec4bd92f9532e37b276468eafdfab5d04c"
+    "fileHash": "sha256-db33eeda05a6fd84d49e2fb79bae18c05e88e94e5ce39531986781b56466f218"
   },
   {
     "iconUrl": "https://www.buzfilmizle3.com/wp-content/uploads/cropped-unnamed-192x192.png",
@@ -1182,29 +1182,6 @@
     "fileHash": "sha256-b99aa1c2b6c1c73264c4769786a15bba41c9fb6444a2ce18bab60a809a785161"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioKids/builds/CizgiPortal.cs3?v=5cc9e719367b",
-    "status": 3,
-    "version": 4,
-    "name": "CizgiPortal",
-    "internalName": "CizgiPortal",
-    "authors": [
-      "Wiojelt"
-    ],
-    "description": "WioKids · Çizgi Portal çizgi dizi ve film kaynağı",
-    "fileSize": 107088,
-    "repositoryUrl": "https://github.com/Wiojelt/WioKids",
-    "language": "tr",
-    "tvTypes": [
-      "Cartoon",
-      "TvSeries",
-      "Movie"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=cizgiportal.net&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-5cc9e719367b1126f22e5d0bf3c6202fd75c400e5c15fce89c5776b010ece5cd",
-    "hash": "5cc9e719367b1126f22e5d0bf3c6202fd75c400e5c15fce89c5776b010ece5cd"
-  },
-  {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/cizgisite.webp",
     "fileHash": "sha256-b88b85b06b2ad3ab284c72a73835f0cb49f26bf057108fff1fa10230e61c79e2",
     "apiVersion": 1,
@@ -1407,10 +1384,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/daoban.webp",
-    "fileHash": "sha256-b4d36e5e28d90c9beaa1fbed6aacffccd9ab9e6d271b7377f815179ac6517dd9",
+    "fileHash": "sha256-087d1f96637861c5452930fd53f23ec7733fe4d10b49bc9bd72ff53a474bd5fd",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 262313,
+    "fileSize": 262007,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1420,7 +1397,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 4,
+    "version": 5,
     "internalName": "Daoban",
     "description": "Daoban — Türkçe yapım film ve diziler (Türkçe ses).",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Daoban.cs3",
@@ -1597,27 +1574,6 @@
     "description": "Dızcı - Türkçe dublaj ve altyazılı film/dizi",
     "url": "https://raw.githubusercontent.com/Bymesut1/Kartaloglu-cs/builds/Dizci.cs3",
     "name": "Dizci"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/DiziGom.cs3",
-    "status": 1,
-    "version": 19,
-    "apiVersion": 1,
-    "name": "Dizi · DiziGom",
-    "internalName": "DiziGom",
-    "authors": [
-      "MRC"
-    ],
-    "description": "DiziGom · MRC v19 · Görüntü doğrulandı",
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "tvTypes": [
-      "TvSeries",
-      "Movie"
-    ],
-    "language": "tr",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=dizigom1.co&sz=%size%",
-    "fileSize": 46357,
-    "fileHash": "sha256-fa6b3cab3c95ff75fcbc23309f51e9b78bd47b7f4d2749bbf86ea27e817125ee"
   },
   {
     "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/Dizi77_v2.cs3",
@@ -1933,27 +1889,6 @@
     "name": "DiziFilmIzle"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/dizifilmnow.webp",
-    "fileHash": "sha256-ec6e1dac887b6a33c442c6dbced43cce543bb38aec86624d430c29d8766f927e",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 259198,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "F0Rextasy"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 5,
-    "internalName": "DiziFilmNow",
-    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziFilmNow.cs3",
-    "name": "DiziFilmNow"
-  },
-  {
     "url": "https://raw.githubusercontent.com/aytzey/cs-kraptor/builds/DiziFilmORG.cs3",
     "status": 1,
     "version": 23,
@@ -2015,6 +1950,27 @@
     "description": "Dizigecesi - Yabancı Dizi ve Film İzle",
     "url": "https://raw.githubusercontent.com/Emre-Kahveci/CloudStreamHub/builds/Dizigecesi.cs3",
     "name": "Dizigecesi"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=dizigom1.co&sz=%size%",
+    "fileHash": "sha256-fa6b3cab3c95ff75fcbc23309f51e9b78bd47b7f4d2749bbf86ea27e817125ee",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "fileSize": 46357,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "MRC"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 19,
+    "internalName": "DiziGom",
+    "description": "DiziGom - Türkçe altyazılı yabancı, Kore ve popüler diziler.",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziGom.cs3",
+    "name": "DiziGom"
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/diziizle.webp",
@@ -2701,6 +2657,29 @@
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/donkey.png",
     "apiVersion": 1,
     "fileHash": "sha256-bac4b1428572916d3b30723cd449862a56ac4f4dcfcf5591829ab5a173aef293"
+  },
+  {
+    "name": "DramaBox",
+    "internalName": "DramaBox",
+    "version": 23,
+    "description": "DramaBox · Türkçe dublajlı & altyazılı dikey kısa drama dizileri.",
+    "authors": [
+      "Wiojelt"
+    ],
+    "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/DramaBox.cs3?v=3f215dab7dfa",
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/dboxDRAMA.png",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "language": "tr",
+    "status": 3,
+    "fileSize": 121426,
+    "fileHash": "sha256-3f215dab7dfa8e9adcf43f7fb47e1176872d9f632a0ac7d8e413347111c5af87",
+    "apiVersion": 1,
+    "filesize": 121426,
+    "hash": "3f215dab7dfa8e9adcf43f7fb47e1176872d9f632a0ac7d8e413347111c5af87"
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dramadizilerim.webp",
@@ -4251,6 +4230,47 @@
     "fileHash": "sha256-b24c5fe8b23fd83357d76b96c8f6f1756fee1b39bff3e4aef7bb770386fcbb31"
   },
   {
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-7ef00d307ae3a120d6f254c79dffb8ba0885feb8d3c576901bede52bc5236c2d",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 267798,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "F0Rextasy"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 5,
+    "internalName": "HDFilmIzleseneNet",
+    "description": "Türkçe dublaj ve altyazılı film arşivi.",
+    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmIzleseneNet.cs3",
+    "name": "HDFilmIzleseneNet"
+  },
+  {
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-550dbfde68c6b40fda30a2f76ff746968ff47bdbdb639f6307d29fcbed21ed19",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 270304,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "F0Rextasy"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 5,
+    "internalName": "HDFilmizlet",
+    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmizlet.cs3",
+    "name": "HDFilmizlet"
+  },
+  {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/HDFilmIzleVip.cs3",
     "status": 1,
     "version": 11,
@@ -4972,25 +4992,25 @@
     "fileHash": "sha256-b42b08a9105f61305057fa928f01f7eff94e95fba04fd4dbaba7a37d990aacfa"
   },
   {
-    "url": "https://raw.githubusercontent.com/aytzey/cs-kraptor/builds/JetFilmizle.cs3",
+    "url": "https://raw.githubusercontent.com/arcilingir/Dizi_Film_2/builds/JetFilmizle.cs3",
     "status": 1,
-    "version": 63,
+    "version": 32,
     "name": "JetFilmizle",
     "internalName": "JetFilmizle",
     "authors": [
-      "kraptor",
-      "ByAyzen"
+      "keyiflerolsun",
+      "nikyokki"
     ],
     "description": "Binlerce Film İzleme Seçeneğiyle En İyi Film İzleme Sitesi",
-    "fileSize": 64337,
-    "repositoryUrl": "https://github.com/aytzey/cs-kraptor",
+    "fileSize": 27610,
+    "repositoryUrl": "https://github.com/arcilingir/Dizi_Film_2",
     "language": "tr",
     "tvTypes": [
       "Movie"
     ],
-    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://jetfilmizle.de&size=128",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://jetfilmizle.de&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-c1685d599eab24faf67ec7ee019701eacf6c1e7db21039e87b892d14d9f4585e"
+    "fileHash": "sha256-28840899fa97b698b38f6a9d2d2b391474c28933d2cb540282a9a190339e22fb"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/KacakSpor.cs3?v=7932cf040989",
@@ -6707,7 +6727,7 @@
     ],
     "iconUrl": "https://rectv.org.tr/wp-content/uploads/2024/11/rectv-modified.webp",
     "apiVersion": 1,
-    "fileHash": "sha256-3edaf076f452d317959b094de2725f00ce686a43ed61ab8688711939c9b3a63c"
+    "fileHash": "sha256-8095592cc2eaf604708acdb6306247c438c956c120e569deaf9bb548298738f0"
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/roketdizi.webp",
@@ -6953,6 +6973,26 @@
     "description": "Sezonluk Dizi izle (sezonlukdizi.cc) — Pêvek ile üretildi",
     "url": "https://raw.githubusercontent.com/ertugruldemiral9-lgtm/pevek-eklentileri/builds/SezonlukDiziIzle.cs3",
     "name": "SezonlukDiziIzle"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=sezonlukdizi.one&sz=%size%",
+    "fileHash": "sha256-7bb2443d50102679b10f01acd29e1f356fc2ea517c3c4ab8d428b348c732fa39",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/JustSadY/Cloudstream-Lykia",
+    "fileSize": 19978,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "JustSadY"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 1,
+    "internalName": "SezonlukFilm",
+    "description": "SezonlukFilm - Türkçe dublaj ve altyazılı film arşivi",
+    "url": "https://raw.githubusercontent.com/JustSadY/Cloudstream-Lykia/builds/SezonlukFilm.cs3",
+    "name": "SezonlukFilm"
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/shortizle.webp",
