@@ -231,7 +231,7 @@
     "name": "CanliTV"
   },
   {
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/fb2393b3c3ea0b0d836c9d600dab77525b18b30e/MRC-Live.cs3",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/63c015900795744bf504b475b6b19909b22f596d/MRC-Live.cs3",
     "status": 1,
     "version": 9,
     "apiVersion": 1,
@@ -240,7 +240,7 @@
     "authors": [
       "MRC"
     ],
-    "description": "MRC-Live · Son başarılı ölçüm korundu · Yeni ölçüm bekleniyor",
+    "description": "MRC-Live · MRC v9 · Görüntü doğrulandı",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "Live"
@@ -1083,7 +1083,7 @@
     ],
     "iconUrl": "https://rectv.org.tr/wp-content/uploads/2024/11/rectv-modified.webp",
     "apiVersion": 1,
-    "fileHash": "sha256-bd7efca49d366beede1380b064783edbc0d72e5ac695179c811b564638792ac6"
+    "fileHash": "sha256-37224b39b7d85521bbce6a71340fe027b0eead9301c2e6c73b10761862aa11a7"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/SelcukSports.cs3?v=2c7813632c35",
@@ -1129,7 +1129,7 @@
     "hash": "d67d136d887adfb38463a402ed2bb9890cc4226200d74002def1aa16f30290d4"
   },
   {
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/fb2393b3c3ea0b0d836c9d600dab77525b18b30e/RecTVBC.cs3",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/63c015900795744bf504b475b6b19909b22f596d/RecTVBC.cs3",
     "status": 1,
     "version": 8,
     "apiVersion": 1,
@@ -1138,7 +1138,7 @@
     "authors": [
       "MRC"
     ],
-    "description": "RecTVBC · Son başarılı ölçüm korundu · Yeni ölçüm bekleniyor",
+    "description": "RecTVBC · MRC v8 · Görüntü doğrulandı",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "Movie",
@@ -1151,7 +1151,7 @@
     "fileHash": "sha256-b384b1eece2a6781e7a888904b4c5bb37b10033bda9c673ee6f6acc2bd66b331"
   },
   {
-    "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/a449173bf36ebeb6bc8f755e19bc472ee733a00e/vavooSpor.cs3",
+    "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/7cd433394c36fb4c696cda3daa5bc982c0f3f90b/vavooSpor.cs3",
     "status": 1,
     "version": 3,
     "apiVersion": 1,
@@ -1160,7 +1160,7 @@
     "authors": [
       "BTcozum"
     ],
-    "description": "vavooSpor · Son başarılı ölçüm korundu · Yeni ölçüm bekleniyor",
+    "description": "vavooSpor · BTVault v3 · Görüntü doğrulandı",
     "repositoryUrl": "https://github.com/baristomruk-max/BTVault",
     "tvTypes": [
       "Live"
