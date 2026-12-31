@@ -212,10 +212,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/canlitv.webp",
-    "fileHash": "sha256-831877fc43c8a322bec2232ea4664cf54091833a8c0459f5cba008b1f1d69dac",
+    "fileHash": "sha256-7adcee07f01e5ef7c257ba9957079641826b4a6fca8ac2063aedbde06c316684",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 386911,
+    "fileSize": 392833,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -224,14 +224,14 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 45,
+    "version": 46,
     "internalName": "CanliTV",
     "description": "Türkiye canlı TV kanalları.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/CanliTV.cs3",
     "name": "CanliTV"
   },
   {
-    "url": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/packages/Catcast.cs3",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/Catcast.cs3",
     "status": 1,
     "version": 3,
     "name": "Catcast",
@@ -241,12 +241,12 @@
     ],
     "description": "Catcast TV · Sadece Türkçe Canlı Kanallar (Ulusal, Haber, Sinema, Dizi, Spor, Müzik, Çocuk, Belgesel)",
     "fileSize": 129464,
-    "repositoryUrl": "https://github.com/mehmetalin1970-bit/TurkSinema-Plus",
+    "repositoryUrl": "https://github.com/Wiojelt/test",
     "language": "tr",
     "tvTypes": [
       "Live"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/862bb2d5cb7cadfaf84f.png",
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/assets/catcast.png",
     "apiVersion": 1,
     "fileHash": "sha256-402ec976101d70a8c89f9e0bd2407e99342ad3da18590675ce2202480d965253"
   },
@@ -642,6 +642,26 @@
     "hash": "62c6cd0bd05570fa39c84f529de619ac61fe2b2d7fab83603311ab4af35ebb29"
   },
   {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/LeoTV.cs3?v=dbce2939ae71",
+    "status": 3,
+    "version": 2,
+    "name": "LeoTV",
+    "internalName": "LeoTV",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "LeoTV / LeoGrand canlı spor ve TV yayınları (Dinamik AES-CBC akış çözücü).",
+    "fileSize": 157849,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSpor",
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-dbce2939ae71d3d7e2f3ba69eab4e09a36689050eca6e5a91202280afddb9b3e",
+    "hash": "dbce2939ae71d3d7e2f3ba69eab4e09a36689050eca6e5a91202280afddb9b3e"
+  },
+  {
     "name": "LiveIptvProvider",
     "internalName": "LiveIptvProvider",
     "version": 2,
@@ -810,7 +830,7 @@
     "hash": "2fce527406e70253ffced09a8d5fe9eac077fb15884c0b3160a90e23969fd51f"
   },
   {
-    "url": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/packages/NetTV.cs3",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/NetTV.cs3",
     "status": 1,
     "version": 1,
     "name": "NetTV",
@@ -821,14 +841,14 @@
     ],
     "description": "Net TV · Canlı TV, Ulusal, Spor, Sinema ve popüler diziler (Adnan4161 & Aksaçlı).",
     "fileSize": 118830,
-    "repositoryUrl": "https://github.com/mehmetalin1970-bit/TurkSinema-Plus",
+    "repositoryUrl": "https://github.com/Wiojelt/test",
     "language": "tr",
     "tvTypes": [
       "Live",
       "TvSeries",
       "Movie"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/9c60c288d9f7275ffbc8.png",
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/assets/nettv.png",
     "apiVersion": 1,
     "fileHash": "sha256-d5c63bcf58b0ff575002405fc63ec51a9ae5f6c240e9c814902c6eae90e2e770"
   },
@@ -1150,7 +1170,7 @@
     "name": "SporPaketi"
   },
   {
-    "url": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/packages/SportsReplay.cs3",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/SportsReplay.cs3",
     "status": 1,
     "version": 2,
     "name": "SportsReplay",
@@ -1160,14 +1180,14 @@
     ],
     "description": "Sports Replay · Formula 1, MotoGP, Futbol, NFL ve Spor Arşivi maç ve yarış tekrarları.",
     "fileSize": 145474,
-    "repositoryUrl": "https://github.com/mehmetalin1970-bit/TurkSinema-Plus",
+    "repositoryUrl": "https://github.com/Wiojelt/test",
     "language": "tr",
     "tvTypes": [
       "Live",
       "TvSeries",
       "Movie"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/1a4d93b4081a47bbbb31.png",
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/sports.png",
     "apiVersion": 1,
     "fileHash": "sha256-917fec572c32daf5ac0b94b1f2fda9e5a4bb8ea56efcf905846afcc57cd79762"
   },
