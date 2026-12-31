@@ -128,23 +128,23 @@
     "name": "AnimeciXEmre"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/animetr.webp",
-    "fileHash": "sha256-1416810f2eb692f71989a67a9d6e0f43a17c9ef4790d5557cf8bb08bbc7aaf2e",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=animetr.co&sz=128",
+    "fileHash": "sha256-5a12161908ef5bd285ba2c31635a755f1c8deea19debc2d1ea48c9326ab5514f",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 274045,
+    "repositoryUrl": "https://github.com/pharabius/pharabius",
+    "fileSize": 331116,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "pharabius"
     ],
     "tvTypes": [
       "Anime"
     ],
-    "version": 20,
+    "version": 28003,
     "internalName": "AnimeTR",
-    "description": "Türkçe altyazılı anime ve donghua arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AnimeTR.cs3",
+    "description": "AnimeTR (animetr.co) — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+    "url": "https://raw.githubusercontent.com/pharabius/pharabius/builds/AnimeTR.cs3",
     "name": "AnimeTR"
   },
   {
@@ -355,24 +355,24 @@
     "hash": "c7ad4d0ca6544c5897ef13dbe5740af167c465d00b38eb09ec7d667aef8ed739"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/asyaanimeleri.webp",
-    "fileHash": "sha256-7f3c2365d1e7cdba436a25176e708f621888d42dc32c9bc6b23e112408e6f0ac",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 274270,
+    "url": "https://raw.githubusercontent.com/hrtestingx/hrcsrepofull/builds/AsyaAnimeleri.cs3",
     "status": 1,
-    "language": "tr",
+    "version": 21,
+    "name": "AsyaAnimeleri",
+    "internalName": "AsyaAnimeleri",
     "authors": [
-      "F0Rextasy"
+      "kraptor"
     ],
+    "description": "Asya Animeleri – Anime izle | Donghua izle | Animeler | Donghuantr | Türkanime | Donghua Anime, Türkçe Altyazılı Anime izle , Türkçe Anime, animeizle.",
+    "fileSize": 28074,
+    "repositoryUrl": "https://github.com/hrtestingx/hrcsrepofull",
+    "language": "tr",
     "tvTypes": [
       "Anime"
     ],
-    "version": 31,
-    "internalName": "AsyaAnimeleri",
-    "description": "Türkçe altyazılı anime ve donghua arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaAnimeleri.cs3",
-    "name": "AsyaAnimeleri"
+    "iconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://asyaanimeleri.top/&size=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-b3f79532a5c0b35d109e5d5bdbb4f2bc37ad50e8928b5b40f5dcde3a0744df0f"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=128",
@@ -1071,6 +1071,26 @@
     "name": "CanliTV"
   },
   {
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/fb2393b3c3ea0b0d836c9d600dab77525b18b30e/MRC-Live.cs3",
+    "status": 1,
+    "version": 9,
+    "apiVersion": 1,
+    "name": "Canlı TV · MRC-Live",
+    "internalName": "MRC-Live",
+    "authors": [
+      "MRC"
+    ],
+    "description": "MRC-Live · Son başarılı ölçüm korundu · Yeni ölçüm bekleniyor",
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "tvTypes": [
+      "Live"
+    ],
+    "language": "tr",
+    "iconUrl": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/icon.png",
+    "fileSize": 71551,
+    "fileHash": "sha256-764071d3aa827f4dc03d6495453ea51c29abaf8ec77a9a831b64dad281720079"
+  },
+  {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/Catcast.cs3",
     "status": 1,
     "version": 3,
@@ -1223,6 +1243,29 @@
     "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cizgimax.online",
     "apiVersion": 1,
     "fileHash": "sha256-b99aa1c2b6c1c73264c4769786a15bba41c9fb6444a2ce18bab60a809a785161"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioKids/builds/CizgiPortal.cs3?v=5cc9e719367b",
+    "status": 3,
+    "version": 4,
+    "name": "CizgiPortal",
+    "internalName": "CizgiPortal",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "WioKids · Çizgi Portal çizgi dizi ve film kaynağı",
+    "fileSize": 107088,
+    "repositoryUrl": "https://github.com/Wiojelt/WioKids",
+    "language": "tr",
+    "tvTypes": [
+      "Cartoon",
+      "TvSeries",
+      "Movie"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=cizgiportal.net&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-5cc9e719367b1126f22e5d0bf3c6202fd75c400e5c15fce89c5776b010ece5cd",
+    "hash": "5cc9e719367b1126f22e5d0bf3c6202fd75c400e5c15fce89c5776b010ece5cd"
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/cizgisite.webp",
@@ -1531,6 +1574,26 @@
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DDiziBox.cs3",
     "name": "DDiziBox"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=ddizi.tel&sz=%size%",
+    "fileHash": "sha256-885b144432b8c34797c816327fa4a03aa49bd7db9b572130fc3ac850621adeb0",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/mehmetalin1970-bit/deneme",
+    "fileSize": 27266,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "JustSadY"
+    ],
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "DDiziEski",
+    "description": "DDizi eski çalışan sürüm - orijinal kaynak korunarak ayrı test için paketlenmiştir.",
+    "url": "https://raw.githubusercontent.com/mehmetalin1970-bit/deneme/builds/DDiziEski.cs3",
+    "name": "DDiziEski"
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/ddizimag.webp",
@@ -2015,25 +2078,25 @@
     "fileHash": "sha256-f4902a5c5e7d021832d2f9c335d67e80be971958c5f77d1283f4f248578cc696"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/dizigom.webp",
-    "fileHash": "sha256-82782506ff1ae21c3cdb2955de629811360e35b01f71c7294825099d302c520a",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=dizigom1.co&sz=%size%",
+    "fileHash": "sha256-a420c2cd80d7544cc5d9d8450ba493d58dcb3ae49e283c8b1d4e1d73a642044d",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 268495,
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "fileSize": 48936,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "MRC"
     ],
     "tvTypes": [
-      "Movie",
-      "TvSeries"
+      "TvSeries",
+      "Movie"
     ],
-    "version": 20,
-    "internalName": "Dizigom",
-    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizigom.cs3",
-    "name": "Dizigom"
+    "version": 21,
+    "internalName": "DiziGom",
+    "description": "DiziGom - Türkçe altyazılı yabancı, Kore ve popüler diziler.",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziGom.cs3",
+    "name": "DiziGom"
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/diziizle.webp",
@@ -2294,10 +2357,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=https://dizipal2142.com&sz=%size%",
-    "fileHash": "sha256-93c42668080b27a0c6b4d03d92022fd1a3aad0c2a1411b8c1ab4e7f6a7a6b19c",
+    "fileHash": "sha256-cf7f6d92fd5d2530eab4e3c54f04a70e07da0288ff00cd0dc3a6c2cf1ea6d94f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 40969,
+    "fileSize": 41762,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2307,7 +2370,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 9,
+    "version": 10,
     "internalName": "DiziPal2",
     "description": "DiziPal2 - En yeni yabancı dizi ve filmler için hızlı erişim.",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziPal2.cs3",
@@ -2403,24 +2466,23 @@
     "apiVersion": 1
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-74ba899b36da79c2d4b9812af45a15b9eabf449a741113be323233297c5c41bd",
+    "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://dizipal1581.com&size=128",
+    "fileHash": "sha256-c49231483409673d51274b54331519a72217f3ce782f4cced5f89784b13197c0",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 266490,
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "fileSize": 67953,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "MRC"
     ],
     "tvTypes": [
-      "TvSeries",
-      "Movie"
+      "TvSeries"
     ],
-    "version": 7,
+    "version": 19,
     "internalName": "DiziPalOrijinal",
-    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziPalOrijinal.cs3",
+    "description": "DiziPal Orijinal - Güncel dizi ve film arşivi.",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziPalOrijinal.cs3",
     "name": "DiziPalOrijinal"
   },
   {
@@ -2587,24 +2649,24 @@
     "fileHash": "sha256-aa14dbbb0c2e40a530a6a25de829f953ef1253c05ef1ca531c5b74137ad822b3"
   },
   {
-    "iconUrl": "https://raw.githubusercontent.com/PobloMert/PobloStream/master/assets/ikonlar/DMax.png",
-    "fileHash": "sha256-23220d1fea4fbcbc4db7ab22a34c481cff2cfa297074d51cee9ebbf26ea103ef",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=www.dmax.com.tr&sz=%size%",
+    "fileHash": "sha256-164cc7cb7777404f2f416fac912aa0189f40494848044bddf653ba4f6b2f1f84",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/PobloMert/PobloStream",
-    "fileSize": 110832,
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "fileSize": 21446,
     "status": 1,
     "language": "tr",
     "authors": [
-      "nikyokki",
-      "Ahmet"
+      "MRC"
     ],
     "tvTypes": [
-      "TvSeries"
+      "Documentary",
+      "Live"
     ],
-    "version": 11,
+    "version": 3,
     "internalName": "DMax",
-    "description": "DMAX dizi ve programlarını takip etmek için ziyaret edin. DMAX dizi ve programlarını tek parça ve hd kalitesiyle izleyin. Son değişiklik (23.12.2026): TV'de de açılıyor. Android, eklentinin içindeki sertifikayı okuyamadığı için bilgisayarda çalışan düzeltme TV'de işe yaramıyordu.",
-    "url": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/DMax.cs3",
+    "description": "DMAX - Belgeseller, programlar ve canlı yayın.",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DMax.cs3",
     "name": "DMax"
   },
   {
@@ -2893,6 +2955,27 @@
     "sourceRepos": [
       "Gizli-Keyif"
     ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/fb2393b3c3ea0b0d836c9d600dab77525b18b30e/HDFilmCehennemi.cs3",
+    "status": 1,
+    "version": 12,
+    "apiVersion": 1,
+    "name": "Film · HDFilmCehennemi",
+    "internalName": "HDFilmCehennemi",
+    "authors": [
+      "MRC"
+    ],
+    "description": "HDFilmCehennemi · Son başarılı ölçüm korundu · Yeni ölçüm bekleniyor",
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "language": "tr",
+    "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=hdfilmcehennemi.nl",
+    "fileSize": 43290,
+    "fileHash": "sha256-698518a732f88a78f9b375d66ca21a6a103d852b1dbd89cfc388a3bbc7f4fbd6"
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/filmania.webp",
@@ -4167,27 +4250,6 @@
     "name": "HDCehennemi"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=hdfilmcehennemi.nl",
-    "fileHash": "sha256-698518a732f88a78f9b375d66ca21a6a103d852b1dbd89cfc388a3bbc7f4fbd6",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 43290,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "MRC"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 12,
-    "internalName": "HDFilmCehennemi",
-    "description": "HDFilmCehennemi - HD film ve dizi izleme (19 dogrulanmis kategori HTML'inden beslenir).",
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/HDFilmCehennemi.cs3",
-    "name": "HDFilmCehennemi"
-  },
-  {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/hdfilmcehennemi2.webp",
     "fileHash": "sha256-a7e21b22eec5926e2aa24f3b2ed46305af0999ea2e5c26306a7541346faec5c1",
     "apiVersion": 1,
@@ -4334,47 +4396,6 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmizle.ink&sz=128",
     "apiVersion": 1,
     "fileHash": "sha256-b24c5fe8b23fd83357d76b96c8f6f1756fee1b39bff3e4aef7bb770386fcbb31"
-  },
-  {
-    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-fcd43f7b0ab14bf35e82998f3e71ad47723958fce78e41a5c4191b86dc110aa8",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 273919,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "F0Rextasy"
-    ],
-    "tvTypes": [
-      "Movie"
-    ],
-    "version": 6,
-    "internalName": "HDFilmIzleseneNet",
-    "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmIzleseneNet.cs3",
-    "name": "HDFilmIzleseneNet"
-  },
-  {
-    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-d7b45a45d4589858a874f58ebb83040b0ccdb4a9e2411a15548364893ebaa999",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 276225,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "F0Rextasy"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 6,
-    "internalName": "HDFilmizlet",
-    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmizlet.cs3",
-    "name": "HDFilmizlet"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/HDFilmIzleVip.cs3",
@@ -5015,7 +5036,7 @@
   {
     "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/IzleAI.cs3",
     "status": 1,
-    "version": 8,
+    "version": 10,
     "name": "IzleAI",
     "internalName": "IzleAI",
     "authors": [
@@ -5023,7 +5044,7 @@
       "keyiflerolsun"
     ],
     "description": "1080P yabancı film izle, Türkçe dublaj ve Türkçe altyazılı film seçenekleri ile Türkiye'nin en geniş film arşivi 720pizle Full hd film izle.",
-    "fileSize": 33056,
+    "fileSize": 34296,
     "repositoryUrl": "https://github.com/baristomruk-max/BTVault",
     "language": "tr",
     "tvTypes": [
@@ -5032,7 +5053,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=selcukflix.app&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-94d07fc94653f9634d92cbd519de941c4123104f01fa4c06d2955eb4ae6cf61d"
+    "fileHash": "sha256-a61b4e3878595d94eb1b2ad8560e03ac0a8f3f93f0ad4e79dbb9d693a4b69bea"
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/izlefilm.webp",
@@ -6007,26 +6028,6 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/icon.png",
-    "fileHash": "sha256-764071d3aa827f4dc03d6495453ea51c29abaf8ec77a9a831b64dad281720079",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 71551,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "MRC"
-    ],
-    "tvTypes": [
-      "Live"
-    ],
-    "version": 9,
-    "internalName": "MRC-Live",
-    "description": "MRC-Live ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â canlÃƒÆ’Ã¢â‚¬ÂÃƒâ€šÃ‚Â± TV / IPTV kanallarÃƒÆ’Ã¢â‚¬ÂÃƒâ€šÃ‚Â± (TÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¼rkiye ve dÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¼nya).",
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/MRC-Live.cs3",
-    "name": "MRC-Live"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/icon.png",
     "fileHash": "sha256-91e48fbb806d8b647552d36da7d03c1faccd30915b8cc2c713a7680f3ff5f2c2",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
@@ -6047,10 +6048,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/icon.png",
-    "fileHash": "sha256-ecdbee2cbcc53519fb390e7b6120d43712accd0a8b0ea5388110ae2b0301a6af",
+    "fileHash": "sha256-130e62ab2fdb5cc7dc84522447fcfc575d7fdd279dc2500aa114ca9ae2be96b9",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 217604,
+    "fileSize": 217675,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -6060,7 +6061,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 7,
+    "version": 8,
     "internalName": "MRC-Plus",
     "description": "MRC-Plus - Çok kaynaklı Türkçe film ve dizi kataloğu.",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/MRC-Plus.cs3",
@@ -6878,28 +6879,6 @@
     "fileHash": "sha256-bd7efca49d366beede1380b064783edbc0d72e5ac695179c811b564638792ac6"
   },
   {
-    "iconUrl": "https://rectv.org.tr/wp-content/uploads/2024/11/rectv-modified.webp",
-    "fileHash": "sha256-44a7bf5726e9b48768060319e43183fcc3fbd33670efb7d56e00a8e149755eff",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 45786,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "MRC"
-    ],
-    "tvTypes": [
-      "Movie",
-      "Live",
-      "TvSeries"
-    ],
-    "version": 7,
-    "internalName": "RecTVBC",
-    "description": "RecTV BC - Canlı kanallar, spor yayınları, film ve diziler (API tabanlı).",
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/RecTVBC.cs3",
-    "name": "RecTVBC"
-  },
-  {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/roketdizi.webp",
     "fileHash": "sha256-44b76dd863b9adc4462523de00546fb494307c254e22d39d88c92c76478b52d9",
     "apiVersion": 1,
@@ -6919,6 +6898,27 @@
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/RoketDizi.cs3",
     "name": "RoketDizi"
+  },
+  {
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-16d3e4c5e596c47951a03084785ead3a3998305a7db36778838752a5b00e23ef",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 264547,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "F0Rextasy"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 7,
+    "internalName": "RoketFilm",
+    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/RoketFilm.cs3",
+    "name": "RoketFilm"
   },
   {
     "url": "https://raw.githubusercontent.com/aytzey/cs-kraptor/builds/SeiCode.cs3",
@@ -7274,10 +7274,10 @@
   },
   {
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://sinefy3.com/&size=128",
-    "fileHash": "sha256-86b71e60d2e529167f05d891cf7131b3b900fa8437c43e829e07e62f22b049e1",
+    "fileHash": "sha256-cce96a7e94c7ffc07a9563c8152a6c2fb969c57445b95798c9ef0d48343c6232",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 62563,
+    "fileSize": 75831,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -7287,7 +7287,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 6,
+    "version": 7,
     "internalName": "Sinefy",
     "description": "Sinefy - Vizyondaki yabancı filmler ve diziler Türkçe dublaj ve altyazılı (selcukflix/dizilla platformu).",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/Sinefy.cs3",
@@ -7543,6 +7543,28 @@
     "name": "SonAnime"
   },
   {
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/fb2393b3c3ea0b0d836c9d600dab77525b18b30e/RecTVBC.cs3",
+    "status": 1,
+    "version": 8,
+    "apiVersion": 1,
+    "name": "Spor · RecTV BC",
+    "internalName": "RecTVBC",
+    "authors": [
+      "MRC"
+    ],
+    "description": "RecTVBC · Son başarılı ölçüm korundu · Yeni ölçüm bekleniyor",
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "tvTypes": [
+      "Movie",
+      "Live",
+      "TvSeries"
+    ],
+    "language": "tr",
+    "iconUrl": null,
+    "fileSize": 45906,
+    "fileHash": "sha256-b384b1eece2a6781e7a888904b4c5bb37b10033bda9c673ee6f6acc2bd66b331"
+  },
+  {
     "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/a449173bf36ebeb6bc8f755e19bc472ee733a00e/vavooSpor.cs3",
     "status": 1,
     "version": 3,
@@ -7552,7 +7574,7 @@
     "authors": [
       "BTcozum"
     ],
-    "description": "vavooSpor · BTVault v3 · Görüntü doğrulandı",
+    "description": "vavooSpor · Son başarılı ölçüm korundu · Yeni ölçüm bekleniyor",
     "repositoryUrl": "https://github.com/baristomruk-max/BTVault",
     "tvTypes": [
       "Live"
@@ -7956,26 +7978,25 @@
     "name": "TLC"
   },
   {
-    "iconUrl": "https://raw.githubusercontent.com/PobloMert/PobloStream/master/assets/ikonlar/TLCtr.png",
-    "fileHash": "sha256-2aa95af5aba5d4b3f6e12b2e05b2b720efa362f1f433882900421e44e5e910dc",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/PobloMert/PobloStream",
-    "fileSize": 105607,
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/TLCtr_v23.cs3",
     "status": 1,
-    "language": "tr",
+    "version": 23,
+    "name": "TLCtr",
+    "internalName": "TLCtr",
     "authors": [
       "keyiflerolsun",
-      "feroxx",
-      "Ahmet"
+      "Dr.Octagon"
     ],
+    "description": "TLC tr",
+    "fileSize": 23086,
+    "repositoryUrl": "https://github.com/dr-octagon/Cloudstream-BronzeCloud",
+    "language": "tr",
     "tvTypes": [
-      "Movie"
+      "TvSeries"
     ],
-    "version": 25,
-    "internalName": "TLCtr",
-    "description": "TLC tr. Son değişiklik (23.12.2026): kartlarda program adı var. Site adı vermediği için adresten türetiliyor; Türkçe harfler eksik görünebilir.",
-    "url": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/TLCtr.cs3",
-    "name": "TLCtr"
+    "iconUrl": "https://www.google.com/s2/favicons?domain=www.tlctv.com.tr&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-13ff0af3ebacf59c453ff554de55af1054513435ed38b54d8708c3407f159053"
   },
   {
     "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/New_qBittorrent_Logo.svg/2048px-New_qBittorrent_Logo.svg.png",
