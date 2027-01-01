@@ -1063,7 +1063,29 @@
     ],
     "iconUrl": "https://rectv.org.tr/wp-content/uploads/2024/11/rectv-modified.webp",
     "apiVersion": 1,
-    "fileHash": "sha256-069cda3889cfe23091e835492a19262f1dcfae2802dfd353364fa5053c88a955"
+    "fileHash": "sha256-43438f314f6cda1c7f86e4f4e1ea6c0db09bbcbbb02818e380cd62430532b1be"
+  },
+  {
+    "iconUrl": "https://rectv.org.tr/wp-content/uploads/2024/11/rectv-modified.webp",
+    "fileHash": "sha256-b384b1eece2a6781e7a888904b4c5bb37b10033bda9c673ee6f6acc2bd66b331",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "fileSize": 45906,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "MRC"
+    ],
+    "tvTypes": [
+      "Movie",
+      "Live",
+      "TvSeries"
+    ],
+    "version": 8,
+    "internalName": "RecTVBC",
+    "description": "RecTV BC - Canlı kanallar, spor yayınları, film ve diziler (API tabanlı).",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/RecTVBC.cs3",
+    "name": "RecTVBC"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/SelcukSports.cs3?v=2c7813632c35",
@@ -1107,6 +1129,26 @@
     "apiVersion": 1,
     "fileHash": "sha256-d67d136d887adfb38463a402ed2bb9890cc4226200d74002def1aa16f30290d4",
     "hash": "d67d136d887adfb38463a402ed2bb9890cc4226200d74002def1aa16f30290d4"
+  },
+  {
+    "url": "https://gitlab.com/ulgenzade/ulgencs3/-/raw/79bb39f54d7e14f112610b7e7420fac91e77d6d8/CanliSporProvider.cs3",
+    "status": 1,
+    "version": 12,
+    "apiVersion": 1,
+    "name": "Spor · Canlı Spor",
+    "internalName": "CanliSporProvider",
+    "authors": [
+      "ulgenzade"
+    ],
+    "description": "CanliSporProvider · UlgenCS3 v12 · Görüntü doğrulandı",
+    "repositoryUrl": "https://gitlab.com/ulgenzade/ulgencs3",
+    "tvTypes": [
+      "Live"
+    ],
+    "language": "tr",
+    "iconUrl": "https://gitlab.com/ulgenzade/ulgencs3/-/raw/master/assets/ulgen.ico",
+    "fileSize": 64672,
+    "fileHash": "sha256-f71d2575659f8b60cd4ecc14ce2cad435142b02757344d0f46855ba235a926e6"
   },
   {
     "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/7cd433394c36fb4c696cda3daa5bc982c0f3f90b/vavooSpor.cs3",
