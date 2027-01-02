@@ -1,18 +1,18 @@
 {
-  "generated_at": "2027-01-01T23:27:14Z",
+  "generated_at": "2027-01-02T05:25:28Z",
   "candidate_plugin_count": 563,
-  "healthy_plugin_count": 458,
-  "rejected_plugin_count": 105,
-  "fallback_used_count": 63,
+  "healthy_plugin_count": 456,
+  "rejected_plugin_count": 107,
+  "fallback_used_count": 62,
   "provider_unverified_count": 103,
   "rejection_attempt_counts": {
     "bad-zip-file": 8,
     "blacklisted": 33,
     "corrupted-cs3-missing-dex": 1,
-    "hash-mismatch": 25,
-    "http-404": 87,
+    "hash-mismatch": 27,
+    "http-404": 85,
     "invalid-status": 6,
-    "provider-unverified": 677,
+    "provider-unverified": 678,
     "status-down": 34
   },
   "checks": {
@@ -1950,20 +1950,6 @@
       "hash_checked": true,
       "provider_check": "reachable",
       "provider_reason": "dizifilmizle.cc:alive-tr",
-      "fallback_used": false,
-      "attempts": null
-    },
-    {
-      "internal_name": "dizifilmnow",
-      "name": "DiziFilmNow",
-      "status": "healthy",
-      "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziFilmNow.cs3",
-      "version": 7,
-      "size": 265986,
-      "hash_checked": true,
-      "provider_check": "reachable",
-      "provider_reason": "dizifilmnow.com:alive",
       "fallback_used": false,
       "attempts": null
     },
@@ -4667,20 +4653,6 @@
       "attempts": null
     },
     {
-      "internal_name": "hdfilmizlet",
-      "name": "HDFilmizlet",
-      "status": "healthy",
-      "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmizlet.cs3",
-      "version": 6,
-      "size": 276225,
-      "hash_checked": true,
-      "provider_check": "reachable",
-      "provider_reason": "hdfilmizlet.com:alive",
-      "fallback_used": false,
-      "attempts": null
-    },
-    {
       "internal_name": "hdfilmizlevip",
       "name": "HDFilmIzleVip",
       "status": "healthy",
@@ -6662,14 +6634,6 @@
       "fallback_used": true,
       "attempts": [
         {
-          "repository": "dizifilmcloud/seyir-tr",
-          "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/63c015900795744bf504b475b6b19909b22f596d/RareFilmm.cs3",
-          "version": 7,
-          "result": "provider-unverified",
-          "provider_check": "unverified",
-          "provider_reason": "no-urls"
-        },
-        {
           "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
           "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/RareFilmm.cs3",
           "version": 7,
@@ -6720,20 +6684,6 @@
       "hash_checked": false,
       "provider_check": "reachable",
       "provider_reason": "floral-star-55c8.cloudflareaccess.com:alive",
-      "fallback_used": false,
-      "attempts": null
-    },
-    {
-      "internal_name": "rectvbc",
-      "name": "RecTVBC",
-      "status": "healthy",
-      "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
-      "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/RecTVBC.cs3",
-      "version": 8,
-      "size": 45906,
-      "hash_checked": true,
-      "provider_check": "reachable",
-      "provider_reason": "m.prectv72.lol:alive",
       "fallback_used": false,
       "attempts": null
     },
@@ -7042,7 +6992,7 @@
           "version": 14,
           "result": "provider-unverified",
           "provider_check": "unverified",
-          "provider_reason": "sinefy3.com:http-401"
+          "provider_reason": "sinefy3.com:unreachable"
         },
         {
           "repository": "Bymesut1/Eklenti",
@@ -7050,7 +7000,7 @@
           "version": 14,
           "result": "provider-unverified",
           "provider_check": "unverified",
-          "provider_reason": "sinefy3.com:http-401"
+          "provider_reason": "sinefy3.com:unreachable"
         },
         {
           "repository": "adilem/MyTV",
@@ -7058,7 +7008,7 @@
           "version": 14,
           "result": "provider-unverified",
           "provider_check": "unverified",
-          "provider_reason": "sinefy3.com:http-401"
+          "provider_reason": "sinefy3.com:unreachable"
         },
         {
           "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
@@ -7232,6 +7182,20 @@
       "url": "https://gitlab.com/ulgenzade/ulgencs3/-/raw/79bb39f54d7e14f112610b7e7420fac91e77d6d8/CanliSporProvider.cs3",
       "version": 12,
       "size": 64672,
+      "hash_checked": true,
+      "provider_check": "reachable",
+      "provider_reason": "m.prectv72.lol:alive",
+      "fallback_used": false,
+      "attempts": null
+    },
+    {
+      "internal_name": "rectvbc",
+      "name": "Spor · RecTV BC",
+      "status": "healthy",
+      "repository": "dizifilmcloud/seyir-tr",
+      "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/63c015900795744bf504b475b6b19909b22f596d/RecTVBC.cs3",
+      "version": 8,
+      "size": 45906,
       "hash_checked": true,
       "provider_check": "reachable",
       "provider_reason": "m.prectv72.lol:alive",
@@ -8033,56 +7997,15 @@
       "internal_name": "turkanime",
       "name": "TurkAnime",
       "status": "healthy",
-      "repository": "PobloMert/PobloStream",
-      "url": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/TurkAnime.cs3",
-      "version": 24,
-      "size": 108962,
+      "repository": "crysisdaye/cloudstream-turkce-repo",
+      "url": "https://raw.githubusercontent.com/crysisdaye/cloudstream-turkce-repo/builds/plugins/TurkAnime.cs3",
+      "version": 34,
+      "size": 19087,
       "hash_checked": true,
       "provider_check": "reachable",
-      "provider_reason": "turkanime.to:alive",
-      "fallback_used": true,
-      "attempts": [
-        {
-          "repository": "crysisdaye/cloudstream-turkce-repo",
-          "url": "https://raw.githubusercontent.com/crysisdaye/cloudstream-turkce-repo/builds/plugins/TurkAnime.cs3",
-          "version": 34,
-          "result": "provider-unverified",
-          "provider_check": "unverified",
-          "provider_reason": "www.turkanime.tv:unreachable"
-        },
-        {
-          "repository": "adilem/cs-kraptor",
-          "url": "https://raw.githubusercontent.com/Kraptor123/cs-kraptor/builds/TurkAnime.cs3",
-          "version": 34,
-          "result": "http-404",
-          "provider_check": "not-checked",
-          "provider_reason": null
-        },
-        {
-          "repository": "qera18/cs-kraptor",
-          "url": "https://raw.githubusercontent.com/Kraptor123/cs-kraptor/builds/TurkAnime.cs3",
-          "version": 34,
-          "result": "http-404",
-          "provider_check": "not-checked",
-          "provider_reason": null
-        },
-        {
-          "repository": "hrtestingx/hrcsrepofull",
-          "url": "https://raw.githubusercontent.com/hrtestingx/hrcsrepofull/builds/TurkAnime.cs3",
-          "version": 30,
-          "result": "provider-unverified",
-          "provider_check": "unverified",
-          "provider_reason": "dynamic-domain-missing"
-        },
-        {
-          "repository": "PobloMert/PobloStream",
-          "url": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/TurkAnime.cs3",
-          "version": 24,
-          "result": "ok",
-          "provider_check": "reachable",
-          "provider_reason": "turkanime.to:alive"
-        }
-      ]
+      "provider_reason": "www.turkanime.tv:alive",
+      "fallback_used": false,
+      "attempts": null
     },
     {
       "internal_name": "turkanimelist",
@@ -10450,6 +10373,36 @@
       ]
     },
     {
+      "internal_name": "dizifilmnow",
+      "status": "rejected",
+      "attempts": [
+        {
+          "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
+          "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziFilmNow.cs3",
+          "version": 7,
+          "result": "provider-unverified",
+          "provider_check": "unverified",
+          "provider_reason": "dizifilmnow.com:unreachable"
+        },
+        {
+          "repository": "F0Rextasy/bigbullapp-cs",
+          "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziFilmNow.cs3",
+          "version": 7,
+          "result": "provider-unverified",
+          "provider_check": "unverified",
+          "provider_reason": "dizifilmnow.com:unreachable"
+        },
+        {
+          "repository": "ptmy53/nuvio-ptmy53",
+          "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziFilmNow.cs3",
+          "version": 5,
+          "result": "hash-mismatch",
+          "provider_check": "not-checked",
+          "provider_reason": null
+        }
+      ]
+    },
+    {
       "internal_name": "dizifun",
       "status": "rejected",
       "attempts": [
@@ -11310,6 +11263,36 @@
         {
           "repository": "ptmy53/nuvio-ptmy53",
           "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmIzleseneNet.cs3",
+          "version": 5,
+          "result": "hash-mismatch",
+          "provider_check": "not-checked",
+          "provider_reason": null
+        }
+      ]
+    },
+    {
+      "internal_name": "hdfilmizlet",
+      "status": "rejected",
+      "attempts": [
+        {
+          "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
+          "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmizlet.cs3",
+          "version": 6,
+          "result": "provider-unverified",
+          "provider_check": "unverified",
+          "provider_reason": "hdfilmizlet.com:unreachable"
+        },
+        {
+          "repository": "F0Rextasy/bigbullapp-cs",
+          "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmizlet.cs3",
+          "version": 6,
+          "result": "provider-unverified",
+          "provider_check": "unverified",
+          "provider_reason": "hdfilmizlet.com:unreachable"
+        },
+        {
+          "repository": "ptmy53/nuvio-ptmy53",
+          "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmizlet.cs3",
           "version": 5,
           "result": "hash-mismatch",
           "provider_check": "not-checked",
